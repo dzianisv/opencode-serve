@@ -1,0 +1,280 @@
+{
+  "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115",
+  "archive": "/home/engineer/.local/share/openclaw-legacy-skills-20261115",
+  "files": [
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/product-lead-agentpod/AGENTS.md",
+      "before_sha256": "b527a5d71eafa6df787ac2721d512d60105e6a19687885f70ee5f077af84691b",
+      "after_sha256": "5182055ef405b588e7c16991a7613e9c0bc3505516394589e6c4b41e21a3f49f"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/product-lead-agentpod/SOUL.md",
+      "before_sha256": "8591434e352a48570f3271b815ba8c457c1a5d671941a96c55187ee801a62089",
+      "after_sha256": "7f65accbb8ab74289058c3c574f49ec4f4159d9edaf2e1b9db3269cda97038c2"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/skills/pi-cli/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/software-engineer/skills/pi-cli/SKILL.md",
+      "before_sha256": "5e4ac8043e5a5b720cf6f251c228de0ceafb9e989b72d7dc184fd6b849c63c9a",
+      "after_sha256": "5b7053f7f16bc86b18f86b842ee7e945b30cbd656d0f6e3f51bed2d7c4530f80"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/skills/sdlc-review/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/software-engineer/skills/sdlc-review/SKILL.md",
+      "before_sha256": "ce90e8a3e145cce69c62880dc85921700110879f9290952d6cec28218503155f",
+      "after_sha256": "937dfb5026be8dd4ef2b9f48e4876b4aa3f25276e74f0b6e14590381d7d0244b"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/skills/github-auth/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/software-engineer/skills/github-auth/SKILL.md",
+      "before_sha256": "83d908a495c34477a88e7a11bdba80179483e71d070278d23323586cc0883ff0",
+      "after_sha256": "c61967799d9eaa2609b0ae5ea39238d2e0b8f5e1573d1856142b2aa6afb697cb"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/github-auth/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/product-lead-agentpod/skills/github-auth/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/github/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/product-lead-agentpod/skills/github/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/github-auth/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/product-lead-vibebrowser/skills/github-auth/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/github/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/product-lead-vibebrowser/skills/github/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/skills/github-auth/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/software-engineer/skills/github-auth/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/skills/github/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/software-engineer/skills/github/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/skills/github-auth/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/support-engineer/skills/github-auth/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/skills/github/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/support-engineer/skills/github/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/github-auth/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/corporate-lawyer/skills/github-auth/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/github/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/corporate-lawyer/skills/github/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/github-auth/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/marketing-manager/skills/github-auth/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/github/scripts/gh-env.sh",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-final-20261115/marketing-manager/skills/github/scripts/gh-env.sh",
+      "before_sha256": "eb04179d859635b56cdd0da71da59cd5d94d7a69c9a856f9f562d1cd5cb9412f",
+      "after_sha256": "1076c353f4e7d25da9d85b9e51616dadcb1e8fd138bf277d87082967c91bd98a"
+    }
+  ],
+  "archived_skills": [
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/hermes-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-agentpod/hermes-agent",
+      "file_count": 23
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/hermes-agent-skill-authoring",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-agentpod/hermes-agent-skill-authoring",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/hermes-cron-delivery",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-agentpod/hermes-cron-delivery",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/hermes-model-provider-config",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-agentpod/hermes-model-provider-config",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/hermes-multi-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-agentpod/hermes-multi-agent",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/inspecting-hermes-desktop-dom",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-agentpod/inspecting-hermes-desktop-dom",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/kanban-default-board-lifecycle",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-agentpod/kanban-default-board-lifecycle",
+      "file_count": 4
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/kanban-wake-event-triage",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-agentpod/kanban-wake-event-triage",
+      "file_count": 28
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/hermes-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-vibebrowser/hermes-agent",
+      "file_count": 34
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/hermes-agent-skill-authoring",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-vibebrowser/hermes-agent-skill-authoring",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/hermes-desktop-plugins",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-vibebrowser/hermes-desktop-plugins",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/hermes-multi-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-vibebrowser/hermes-multi-agent",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/inspecting-hermes-desktop-dom",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-vibebrowser/inspecting-hermes-desktop-dom",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/hermes-kanban-notifications",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-vibebrowser/hermes-kanban-notifications",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/kanban-lead-decisions",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/product-lead-vibebrowser/kanban-lead-decisions",
+      "file_count": 32
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/software-engineer/skills/hermes-agent-skill-authoring",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/software-engineer/hermes-agent-skill-authoring",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/software-engineer/skills/hermes-desktop-plugins",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/software-engineer/hermes-desktop-plugins",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/software-engineer/skills/hermes-multi-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/software-engineer/hermes-multi-agent",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/software-engineer/skills/inspecting-hermes-desktop-dom",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/software-engineer/inspecting-hermes-desktop-dom",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/support-engineer/skills/hermes-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/support-engineer/hermes-agent",
+      "file_count": 22
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/support-engineer/skills/hermes-agent-skill-authoring",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/support-engineer/hermes-agent-skill-authoring",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/support-engineer/skills/hermes-desktop-plugins",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/support-engineer/hermes-desktop-plugins",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/support-engineer/skills/hermes-multi-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/support-engineer/hermes-multi-agent",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/support-engineer/skills/inspecting-hermes-desktop-dom",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/support-engineer/inspecting-hermes-desktop-dom",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/hermes-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/corporate-lawyer/hermes-agent",
+      "file_count": 22
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/hermes-agent-skill-authoring",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/corporate-lawyer/hermes-agent-skill-authoring",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/hermes-desktop-plugins",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/corporate-lawyer/hermes-desktop-plugins",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/hermes-multi-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/corporate-lawyer/hermes-multi-agent",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/inspecting-hermes-desktop-dom",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/corporate-lawyer/inspecting-hermes-desktop-dom",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/hermes-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/marketing-manager/hermes-agent",
+      "file_count": 22
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/hermes-agent-skill-authoring",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/marketing-manager/hermes-agent-skill-authoring",
+      "file_count": 1
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/hermes-desktop-plugins",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/marketing-manager/hermes-desktop-plugins",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/hermes-multi-agent",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/marketing-manager/hermes-multi-agent",
+      "file_count": 2
+    },
+    {
+      "source": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/inspecting-hermes-desktop-dom",
+      "destination": "/home/engineer/.local/share/openclaw-legacy-skills-20261115/marketing-manager/inspecting-hermes-desktop-dom",
+      "file_count": 1
+    }
+  ]
+}

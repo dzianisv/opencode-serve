@@ -1,0 +1,228 @@
+{
+  "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115",
+  "files_changed": 37,
+  "files": [
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/software-engineer/SOUL.md",
+      "before_sha256": "0c853d91840f1308674e3f347435fa678435b5a13a3c1e3f6a08a778cd7b7333",
+      "after_sha256": "d3bb7d3121100d934c44bb922b8ec3c27c0b2ab91e92f2c22c73189daa03f59b"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/support-engineer/SOUL.md",
+      "before_sha256": "2862a55c4346db5f1f3eb6bf9c325af0aa599c4e31432471931217b5cbe3ab16",
+      "after_sha256": "dd99d4938d2b9ec3cfa771c80b5279bfe7e1a0389f728719e3c928c41c48a74a"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/corporate-lawyer/SOUL.md",
+      "before_sha256": "9141864be79c06b255617e470eea7dd52429696ac8a33c96393fcbc0ed4188a9",
+      "after_sha256": "0a90240e828aa9b96700cd8bc5f16601d42cf46a0a56cd198e80e570a9aaa3db"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/marketing-manager/SOUL.md",
+      "before_sha256": "8f437322d5a37fca598f10c23cf1ffbced4aa97b9a67caf0d1a5046138d989a7",
+      "after_sha256": "ffa17963a54b263027438feae04bd133d706b45e12a63c924ff38f2459f9324c"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/USER.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/software-engineer/USER.md",
+      "before_sha256": "60b074eb5d9d33a50bea5a736794092c1f0b7de49247620ae59868ff8d491847",
+      "after_sha256": "45efe686c52084ebbde899e4fed80d513f3718df764a77de16ad72c39bea25f9"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/USER.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/support-engineer/USER.md",
+      "before_sha256": "7f865509caebaf340a426bbeb2caad00263327484a426ba47f7dba1585bf0271",
+      "after_sha256": "4fd12d655ba4dfeced656d02e7b5b41622556ac1f2dd652c41e277f7e6418388"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/USER.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/corporate-lawyer/USER.md",
+      "before_sha256": "0282720305264eb5823bbd9ba5273945179a44e91466a811b66269dd2690a438",
+      "after_sha256": "97321b49be150730a164195ed564466c073f65b240b0502aa991f43aa27a8aad"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/USER.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/marketing-manager/USER.md",
+      "before_sha256": "0282720305264eb5823bbd9ba5273945179a44e91466a811b66269dd2690a438",
+      "after_sha256": "97321b49be150730a164195ed564466c073f65b240b0502aa991f43aa27a8aad"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/USER.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/product-lead-vibebrowser/USER.md",
+      "before_sha256": "e97a2845c636d559c57d091a64684c15e135c32ea541d07721442605a6ad7149",
+      "after_sha256": "3d30ff53501f00482a11f617e48b51d9484df35dc856c4f282bfa443fb8a1053"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/reviewer/USER.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/reviewer/USER.md",
+      "before_sha256": "ebc5faff5c5566cc0ca885f09cc58c5c75fef29f418c2d684415fb6e0f5a27f5",
+      "after_sha256": "c13c60c0242f44757f9924670139eb10a5d2d762d4f405682873b7aa4cba9cc1"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/swe-architect/USER.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/swe-architect/USER.md",
+      "before_sha256": "ebc5faff5c5566cc0ca885f09cc58c5c75fef29f418c2d684415fb6e0f5a27f5",
+      "after_sha256": "c13c60c0242f44757f9924670139eb10a5d2d762d4f405682873b7aa4cba9cc1"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/swe-architect-reviewer/USER.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/swe-architect-reviewer/USER.md",
+      "before_sha256": "ebc5faff5c5566cc0ca885f09cc58c5c75fef29f418c2d684415fb6e0f5a27f5",
+      "after_sha256": "c13c60c0242f44757f9924670139eb10a5d2d762d4f405682873b7aa4cba9cc1"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/reviewer/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/reviewer/SOUL.md",
+      "before_sha256": "50844d21a7433803fff821eeb96ac747f5f8a37a637c771f48be2f5f5e3867c4",
+      "after_sha256": "04f8fb0324672a560ee6fe1a5a4e2732bb756308612fffd0bb3905f867fa8d25"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/github-code-review/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/product-lead-agentpod/skills/github-code-review/SKILL.md",
+      "before_sha256": "fc279f463c1cac461bb7977ca58a14fa87dbea83b6d57b15090c3b76d6e67a60",
+      "after_sha256": "9b488b13adf256e5c44319480580911e2e774252696e5b8cd505e718742a4980"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/github-issues/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/product-lead-agentpod/skills/github-issues/SKILL.md",
+      "before_sha256": "3e278a457786a741b439155e9d846257a4c6a0fc70324e2ab968800438e7bf8a",
+      "after_sha256": "db2b7c40f376a0646c7fb4b8a15a710182160578c9272b9b5cb31ea371691ec8"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/github-pr-workflow/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/product-lead-agentpod/skills/github-pr-workflow/SKILL.md",
+      "before_sha256": "660323be576a15ed809df3114032cca53561136760725787e27f364ed3ac7523",
+      "after_sha256": "ec40afb69a9ee30e6c61e96f4f62fe2184497c92850c5b4806efd0e99753b6a2"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/github-repo-management/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/product-lead-agentpod/skills/github-repo-management/SKILL.md",
+      "before_sha256": "7b528746118c94d2d468f5d805ed3266b16bc97054dde80f57411cbea9ef1d7b",
+      "after_sha256": "45c40872977dccb5a19567b41cf7df48e886a16c4f1240739f8eabec36d337f2"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/github-code-review/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/product-lead-vibebrowser/skills/github-code-review/SKILL.md",
+      "before_sha256": "957c4d454ca71d7d62f05ef04aaf0e346e623e7f8be2eb718498a07e6d17139f",
+      "after_sha256": "eed2ccea86ca50d9491ced1a1013d7d86bf2d1b49b7b8cd86d7354443110276b"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/github-issues/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/product-lead-vibebrowser/skills/github-issues/SKILL.md",
+      "before_sha256": "3e278a457786a741b439155e9d846257a4c6a0fc70324e2ab968800438e7bf8a",
+      "after_sha256": "db2b7c40f376a0646c7fb4b8a15a710182160578c9272b9b5cb31ea371691ec8"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/github-pr-workflow/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/product-lead-vibebrowser/skills/github-pr-workflow/SKILL.md",
+      "before_sha256": "253476d4c943dd580084c6fc458979d9cf0ad90ee4981ebf7d48bb929d33890d",
+      "after_sha256": "d5c86e23fb762144c6be8ad212d4844387ffabcc5f4535f914d4c4c32f729de6"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/github-repo-management/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/product-lead-vibebrowser/skills/github-repo-management/SKILL.md",
+      "before_sha256": "7b528746118c94d2d468f5d805ed3266b16bc97054dde80f57411cbea9ef1d7b",
+      "after_sha256": "45c40872977dccb5a19567b41cf7df48e886a16c4f1240739f8eabec36d337f2"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/skills/github-code-review/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/software-engineer/skills/github-code-review/SKILL.md",
+      "before_sha256": "957c4d454ca71d7d62f05ef04aaf0e346e623e7f8be2eb718498a07e6d17139f",
+      "after_sha256": "eed2ccea86ca50d9491ced1a1013d7d86bf2d1b49b7b8cd86d7354443110276b"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/skills/github-issues/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/software-engineer/skills/github-issues/SKILL.md",
+      "before_sha256": "3e278a457786a741b439155e9d846257a4c6a0fc70324e2ab968800438e7bf8a",
+      "after_sha256": "db2b7c40f376a0646c7fb4b8a15a710182160578c9272b9b5cb31ea371691ec8"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/skills/github-pr-workflow/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/software-engineer/skills/github-pr-workflow/SKILL.md",
+      "before_sha256": "d752ffa2993cb64edee12b5be89030e007aaebffc5bdd0032466ef7a57dd1c8c",
+      "after_sha256": "3575bf5ca1c171f31a81da91408bae184d55e152af56c0d9677bfd78c84b1be1"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/skills/github-repo-management/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/software-engineer/skills/github-repo-management/SKILL.md",
+      "before_sha256": "7b528746118c94d2d468f5d805ed3266b16bc97054dde80f57411cbea9ef1d7b",
+      "after_sha256": "45c40872977dccb5a19567b41cf7df48e886a16c4f1240739f8eabec36d337f2"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/skills/github-code-review/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/support-engineer/skills/github-code-review/SKILL.md",
+      "before_sha256": "957c4d454ca71d7d62f05ef04aaf0e346e623e7f8be2eb718498a07e6d17139f",
+      "after_sha256": "eed2ccea86ca50d9491ced1a1013d7d86bf2d1b49b7b8cd86d7354443110276b"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/skills/github-issues/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/support-engineer/skills/github-issues/SKILL.md",
+      "before_sha256": "3e278a457786a741b439155e9d846257a4c6a0fc70324e2ab968800438e7bf8a",
+      "after_sha256": "db2b7c40f376a0646c7fb4b8a15a710182160578c9272b9b5cb31ea371691ec8"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/skills/github-pr-workflow/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/support-engineer/skills/github-pr-workflow/SKILL.md",
+      "before_sha256": "d752ffa2993cb64edee12b5be89030e007aaebffc5bdd0032466ef7a57dd1c8c",
+      "after_sha256": "3575bf5ca1c171f31a81da91408bae184d55e152af56c0d9677bfd78c84b1be1"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/skills/github-repo-management/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/support-engineer/skills/github-repo-management/SKILL.md",
+      "before_sha256": "7b528746118c94d2d468f5d805ed3266b16bc97054dde80f57411cbea9ef1d7b",
+      "after_sha256": "45c40872977dccb5a19567b41cf7df48e886a16c4f1240739f8eabec36d337f2"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/github-code-review/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/corporate-lawyer/skills/github-code-review/SKILL.md",
+      "before_sha256": "957c4d454ca71d7d62f05ef04aaf0e346e623e7f8be2eb718498a07e6d17139f",
+      "after_sha256": "eed2ccea86ca50d9491ced1a1013d7d86bf2d1b49b7b8cd86d7354443110276b"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/github-issues/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/corporate-lawyer/skills/github-issues/SKILL.md",
+      "before_sha256": "3e278a457786a741b439155e9d846257a4c6a0fc70324e2ab968800438e7bf8a",
+      "after_sha256": "db2b7c40f376a0646c7fb4b8a15a710182160578c9272b9b5cb31ea371691ec8"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/github-pr-workflow/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/corporate-lawyer/skills/github-pr-workflow/SKILL.md",
+      "before_sha256": "d752ffa2993cb64edee12b5be89030e007aaebffc5bdd0032466ef7a57dd1c8c",
+      "after_sha256": "3575bf5ca1c171f31a81da91408bae184d55e152af56c0d9677bfd78c84b1be1"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/github-repo-management/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/corporate-lawyer/skills/github-repo-management/SKILL.md",
+      "before_sha256": "7b528746118c94d2d468f5d805ed3266b16bc97054dde80f57411cbea9ef1d7b",
+      "after_sha256": "45c40872977dccb5a19567b41cf7df48e886a16c4f1240739f8eabec36d337f2"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/github-code-review/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/marketing-manager/skills/github-code-review/SKILL.md",
+      "before_sha256": "957c4d454ca71d7d62f05ef04aaf0e346e623e7f8be2eb718498a07e6d17139f",
+      "after_sha256": "eed2ccea86ca50d9491ced1a1013d7d86bf2d1b49b7b8cd86d7354443110276b"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/github-issues/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/marketing-manager/skills/github-issues/SKILL.md",
+      "before_sha256": "3e278a457786a741b439155e9d846257a4c6a0fc70324e2ab968800438e7bf8a",
+      "after_sha256": "db2b7c40f376a0646c7fb4b8a15a710182160578c9272b9b5cb31ea371691ec8"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/github-pr-workflow/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/marketing-manager/skills/github-pr-workflow/SKILL.md",
+      "before_sha256": "d752ffa2993cb64edee12b5be89030e007aaebffc5bdd0032466ef7a57dd1c8c",
+      "after_sha256": "3575bf5ca1c171f31a81da91408bae184d55e152af56c0d9677bfd78c84b1be1"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/github-repo-management/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-followup-20261115/marketing-manager/skills/github-repo-management/SKILL.md",
+      "before_sha256": "7b528746118c94d2d468f5d805ed3266b16bc97054dde80f57411cbea9ef1d7b",
+      "after_sha256": "45c40872977dccb5a19567b41cf7df48e886a16c4f1240739f8eabec36d337f2"
+    }
+  ]
+}

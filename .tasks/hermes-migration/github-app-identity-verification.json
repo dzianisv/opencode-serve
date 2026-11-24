@@ -1,0 +1,51 @@
+{
+  "verified_at": "2026-11-16T16:55:40.056510+00:00",
+  "operation": "App-JWT authenticated GET metadata only; no credential changes or installation-token mint",
+  "results": [
+    {
+      "role": "software-engineer",
+      "exit": 0,
+      "installation_token_minted": false,
+      "metadata": {
+        "role": "software-engineer",
+        "appId": "4995903",
+        "slug": "agentpodsoftwareengineer",
+        "login": "agentpodsoftwareengineer[bot]",
+        "installationId": "162888241",
+        "account": "VibeTechnologies",
+        "fingerprint": "SHA256:Nu6uJJ9FMJYJw5nOJBNO0hj16KiZOUV2QIa6ybP+51E"
+      },
+      "passed": true
+    },
+    {
+      "role": "reviewer",
+      "exit": 0,
+      "installation_token_minted": false,
+      "metadata": {
+        "role": "reviewer",
+        "appId": "4995920",
+        "slug": "agentpodreviewer",
+        "login": "agentpodreviewer[bot]",
+        "installationId": "162888493",
+        "account": "VibeTechnologies",
+        "fingerprint": "SHA256:YC4WHLl4pOG86Dlj5RkoRy19OtjHLJSLd7J6+B7La0s"
+      },
+      "passed": true
+    },
+    {
+      "role": "vibesoftwareengineer",
+      "exit": 0,
+      "installation_token_minted": false,
+      "metadata": {
+        "role": "vibesoftwareengineer",
+        "appId": "3012386",
+        "slug": "vibesoftwareengineer",
+        "login": "vibesoftwareengineer[bot]",
+        "installationId": "114152785",
+        "account": "VibeTechnologies",
+        "fingerprint": "SHA256:rU/JlLHgS/kV7Ff+3Nf6HrTY4YUe5dqFqycDPbRrwms"
+      },
+      "passed": true
+    }
+  ]
+}

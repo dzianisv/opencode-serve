@@ -1,0 +1,181 @@
+{
+  "timestamp": "2026-11-15T15:51:04.984775+00:00",
+  "results": [
+    {
+      "agent": "alfred",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_alfred_a006356e",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "agent": "product-lead-agentpod",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_product_lead_agentpod_584f1de5",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "agent": "product-lead-vibebrowser",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_product_lead_vibebrowser_990b2c32",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "agent": "software-engineer",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_software_engineer_bfc3eabb",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "agent": "support-engineer",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_support_engineer_554ac1a9",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "agent": "corporate-lawyer",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_corporate_lawyer_e5f6f102",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "agent": "marketing-manager",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_marketing_manager_4f54c9de",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "agent": "financial-advisor",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_financial_advisor_f2a0820d",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "agent": "swe-architect",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_swe_architect_7ff1d470",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "agent": "swe-architect-reviewer",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_swe_architect_reviewer_fc64553d",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "agent": "reviewer",
+      "exit": 0,
+      "reply_exact": true,
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "thinking": "high",
+      "nonce": "FLEET_reviewer_9ef6a451",
+      "passed": true,
+      "attempts": [
+        {
+          "provider": "openai",
+          "model": "gpt-6.1-sol"
+        }
+      ]
+    }
+  ]
+}

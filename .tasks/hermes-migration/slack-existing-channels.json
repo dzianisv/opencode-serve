@@ -1,0 +1,176 @@
+{
+  "bot_public_channels": [
+    {
+      "account_id": "software-engineer",
+      "channels": [
+        {
+          "id": "C0C81EV5ZJT",
+          "name": "vibebrowser"
+        },
+        {
+          "id": "C0C9B7N2GHE",
+          "name": "agentpod"
+        },
+        {
+          "id": "C0CDXDJP70S",
+          "name": "alerts"
+        }
+      ],
+      "list_complete": true
+    },
+    {
+      "account_id": "marketing-manager",
+      "channels": [
+        {
+          "id": "C0C81EV5ZJT",
+          "name": "vibebrowser"
+        },
+        {
+          "id": "C0C9B7N2GHE",
+          "name": "agentpod"
+        }
+      ],
+      "list_complete": true
+    },
+    {
+      "account_id": "support-engineer",
+      "channels": [
+        {
+          "id": "C0AATPSADB8",
+          "name": "all-vibetechnologies"
+        },
+        {
+          "id": "C0C81EV5ZJT",
+          "name": "vibebrowser"
+        },
+        {
+          "id": "C0CDXDJP70S",
+          "name": "alerts"
+        }
+      ],
+      "list_complete": true
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "channels": [
+        {
+          "id": "C0C81EV5ZJT",
+          "name": "vibebrowser"
+        }
+      ],
+      "list_complete": true
+    },
+    {
+      "account_id": "corporate-lawyer",
+      "channels": [
+        {
+          "id": "C0C81EV5ZJT",
+          "name": "vibebrowser"
+        },
+        {
+          "id": "C0C9B7N2GHE",
+          "name": "agentpod"
+        }
+      ],
+      "list_complete": true
+    },
+    {
+      "account_id": "product-lead-agentpod",
+      "channels": [
+        {
+          "id": "C0AATPSADB8",
+          "name": "all-vibetechnologies"
+        },
+        {
+          "id": "C0C9B7N2GHE",
+          "name": "agentpod"
+        },
+        {
+          "id": "C0CDXDJP70S",
+          "name": "alerts"
+        }
+      ],
+      "list_complete": true
+    }
+  ],
+  "candidate_memberships": [
+    {
+      "bot_members": [
+        {
+          "account_id": "support-engineer",
+          "bot_user_id": "U0AKE0SAWH1"
+        },
+        {
+          "account_id": "product-lead-agentpod",
+          "bot_user_id": "U0C9ABK06JC"
+        }
+      ],
+      "id": "C0AATPSADB8",
+      "is_archived": false,
+      "is_general": true,
+      "is_read_only": false,
+      "name": "all-vibetechnologies",
+      "real_user_is_member": true
+    },
+    {
+      "bot_members": [
+        {
+          "account_id": "software-engineer",
+          "bot_user_id": "U0AK4QJ90QP"
+        },
+        {
+          "account_id": "marketing-manager",
+          "bot_user_id": "U0AK4RYDHJT"
+        },
+        {
+          "account_id": "support-engineer",
+          "bot_user_id": "U0AKE0SAWH1"
+        },
+        {
+          "account_id": "product-lead-vibebrowser",
+          "bot_user_id": "U0AKYF1BQF6"
+        },
+        {
+          "account_id": "corporate-lawyer",
+          "bot_user_id": "U0BNKQD1JP4"
+        }
+      ],
+      "id": "C0C81EV5ZJT",
+      "is_archived": false,
+      "is_general": false,
+      "name": "vibebrowser",
+      "real_user_is_member": true
+    },
+    {
+      "bot_members": [
+        {
+          "account_id": "software-engineer",
+          "bot_user_id": "U0AK4QJ90QP"
+        },
+        {
+          "account_id": "marketing-manager",
+          "bot_user_id": "U0AK4RYDHJT"
+        },
+        {
+          "account_id": "corporate-lawyer",
+          "bot_user_id": "U0BNKQD1JP4"
+        },
+        {
+          "account_id": "product-lead-agentpod",
+          "bot_user_id": "U0C9ABK06JC"
+        }
+      ],
+      "id": "C0C9B7N2GHE",
+      "is_archived": false,
+      "is_general": false,
+      "name": "agentpod",
+      "real_user_is_member": true
+    }
+  ],
+  "channel_list_complete": true,
+  "checked_at": "2026-11-15T15:41:59.789Z",
+  "messages_sent": 0,
+  "real_user_id": "U0ABQ4MC1NC",
+  "state": "complete",
+  "workspace_id": "T0AAEBU7831"
+}

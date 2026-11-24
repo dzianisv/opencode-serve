@@ -1,0 +1,160 @@
+{
+  "account_id": "product-lead-agentpod",
+  "idle_checks": {
+    "running_session_windows": 0,
+    "pending_inputs": 0,
+    "active_tasks": 0,
+    "pending_slack_deliveries": 0
+  },
+  "rpc_params": {
+    "channel": "slack",
+    "accountId": "product-lead-agentpod"
+  },
+  "stop_result": {
+    "channel": "slack",
+    "accountId": "product-lead-agentpod",
+    "stopped": false
+  },
+  "stop_error": null,
+  "start_result": {
+    "channel": "slack",
+    "accountId": "product-lead-agentpod",
+    "started": true
+  },
+  "before_accounts": [
+    {
+      "accountId": "corporate-lawyer",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447152,
+      "lastStopAt": null,
+      "lastInboundAt": null,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "corporate-lawyer",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447152,
+      "lastStopAt": null,
+      "lastInboundAt": null,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "marketing-manager",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447153,
+      "lastStopAt": null,
+      "lastInboundAt": null,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "product-lead-agentpod",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447160,
+      "lastStopAt": null,
+      "lastInboundAt": 1794762941374,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "product-lead-vibebrowser",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447579,
+      "lastStopAt": null,
+      "lastInboundAt": null,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "software-engineer",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447617,
+      "lastStopAt": null,
+      "lastInboundAt": 1794762938310,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "support-engineer",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447617,
+      "lastStopAt": null,
+      "lastInboundAt": null,
+      "lastOutboundAt": null
+    }
+  ],
+  "after_accounts": [
+    {
+      "accountId": "corporate-lawyer",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447152,
+      "lastStopAt": null,
+      "lastInboundAt": null,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "corporate-lawyer",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447152,
+      "lastStopAt": null,
+      "lastInboundAt": null,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "marketing-manager",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447153,
+      "lastStopAt": null,
+      "lastInboundAt": null,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "product-lead-agentpod",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762969382,
+      "lastStopAt": null,
+      "lastInboundAt": 1794762973370,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "product-lead-vibebrowser",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447579,
+      "lastStopAt": null,
+      "lastInboundAt": null,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "software-engineer",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447617,
+      "lastStopAt": null,
+      "lastInboundAt": 1794762938310,
+      "lastOutboundAt": null
+    },
+    {
+      "accountId": "support-engineer",
+      "running": true,
+      "connected": true,
+      "lastStartAt": 1794762447617,
+      "lastStopAt": null,
+      "lastInboundAt": null,
+      "lastOutboundAt": null
+    }
+  ],
+  "gateway_pid_before": 3678028,
+  "gateway_pid_after": 3678028,
+  "gateway_pid_unchanged": true,
+  "other_slack_account_start_times_unchanged": true,
+  "only_account_reconnect_requested": true,
+  "config_or_service_restart_requested": false
+}

@@ -1,0 +1,61 @@
+{
+  "method": "SQLite URI mode=ro plus PRAGMA query_only=ON; exact nonce searches; metadata-only output",
+  "scope": "OpenClaw only; no Hermes access",
+  "results": [
+    {
+      "account_id": "corporate-lawyer",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-corporate-lawyer",
+      "matching_ingress_metadata": [],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [],
+      "matching_plain_transcript_metadata": [],
+      "matching_delivery_metadata": []
+    },
+    {
+      "account_id": "marketing-manager",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-marketing-manager",
+      "matching_ingress_metadata": [],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [],
+      "matching_plain_transcript_metadata": [],
+      "matching_delivery_metadata": []
+    },
+    {
+      "account_id": "product-lead-agentpod",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-agentpod",
+      "matching_ingress_metadata": [],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [],
+      "matching_plain_transcript_metadata": [],
+      "matching_delivery_metadata": []
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-vibebrowser",
+      "matching_ingress_metadata": [],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [],
+      "matching_plain_transcript_metadata": [],
+      "matching_delivery_metadata": []
+    },
+    {
+      "account_id": "software-engineer",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-software-engineer",
+      "matching_ingress_metadata": [],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [],
+      "matching_plain_transcript_metadata": [],
+      "matching_delivery_metadata": []
+    },
+    {
+      "account_id": "support-engineer",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-support-engineer",
+      "matching_ingress_metadata": [],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [],
+      "matching_plain_transcript_metadata": [],
+      "matching_delivery_metadata": []
+    }
+  ],
+  "unrelated_message_bodies_output": 0
+}

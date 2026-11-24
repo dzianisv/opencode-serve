@@ -1,0 +1,882 @@
+{
+  "kind": "early-diagnostic-baseline-not-final-post-restart-proof",
+  "started_at": "2026-11-15T15:45:41.523436+00:00",
+  "task_page_id": "1033244632",
+  "workspace_id": "T0AAEBU7831",
+  "real_user_id": "U0ABQ4MC1NC",
+  "max_concurrent_bots": 2,
+  "route_kind": "channel",
+  "authorized_one_send_per_account": true,
+  "accounts": [
+    {
+      "account_id": "corporate-lawyer",
+      "nonce": "migration-slack-20261115T154544Z-99bdee-corporate-lawyer",
+      "validated_route": {
+        "account_id": "corporate-lawyer",
+        "channel_id": "C0C81EV5ZJT",
+        "channel_name": "vibebrowser",
+        "bot_user_id": "U0BNKQD1JP4",
+        "kind": "channel"
+      },
+      "prepare": {
+        "account_id": "corporate-lawyer",
+        "action": "prepare",
+        "bot_id": "B0BNMNUQ11P",
+        "bot_user_id": "U0BNKQD1JP4",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:45:50.056Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-corporate-lawyer",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:45:51.577526+00:00",
+      "send_dispatch": {
+        "account_id": "corporate-lawyer",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T154544Z-99bdee-corporate-lawyer",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T154544Z-99bdee-corporate-lawyer\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "corporate-lawyer",
+        "action": "send-authorized",
+        "attempted_request": {
+          "channel_id": "C0C81EV5ZJT",
+          "client_msg_id": "e5abc747-d3c0-4437-aad2-6b31b49cdd36",
+          "text": "<@U0BNKQD1JP4> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0BNMNUQ11P",
+        "bot_user_id": "U0BNKQD1JP4",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:45:54.890Z",
+        "client_msg_id": "e5abc747-d3c0-4437-aad2-6b31b49cdd36",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-corporate-lawyer",
+        "outgoing": {
+          "channel_id": "C0C81EV5ZJT",
+          "text": "<@U0BNKQD1JP4> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757555.115059",
+          "user": "U0ABQ4MC1NC"
+        },
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "waiting-for-reply"
+      },
+      "attempted_request": {
+        "channel_id": "C0C81EV5ZJT",
+        "client_msg_id": "e5abc747-d3c0-4437-aad2-6b31b49cdd36",
+        "text": "<@U0BNKQD1JP4> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+        "unfurl_links": false,
+        "unfurl_media": false,
+        "user": "U0ABQ4MC1NC"
+      },
+      "outgoing": {
+        "channel_id": "C0C81EV5ZJT",
+        "text": "<@U0BNKQD1JP4> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757555.115059",
+        "user": "U0ABQ4MC1NC"
+      },
+      "latest_state": {
+        "account_id": "corporate-lawyer",
+        "action": "read",
+        "attempted_request": {
+          "channel_id": "C0C81EV5ZJT",
+          "client_msg_id": "e5abc747-d3c0-4437-aad2-6b31b49cdd36",
+          "text": "<@U0BNKQD1JP4> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0BNMNUQ11P",
+        "bot_user_id": "U0BNKQD1JP4",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:46:33.243Z",
+        "client_msg_id": "e5abc747-d3c0-4437-aad2-6b31b49cdd36",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-corporate-lawyer",
+        "outgoing": {
+          "channel_id": "C0C81EV5ZJT",
+          "text": "<@U0BNKQD1JP4> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757555.115059",
+          "user": "U0ABQ4MC1NC"
+        },
+        "read_more_available": false,
+        "real_user_id": "U0ABQ4MC1NC",
+        "replies": [
+          {
+            "bot_id": "B0BNMNUQ11P",
+            "contains_nonce": true,
+            "correlation": "request-thread",
+            "text": "migration-slack-20261115T154544Z-99bdee-corporate-lawyer",
+            "thread_ts": "1794757555.115059",
+            "ts": "1794757567.312249",
+            "user": "U0BNKQD1JP4"
+          }
+        ],
+        "state": "correlated-reply-received"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-11-15T15:46:01.499788+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T15:46:11.603704+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0BNMNUQ11P",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T154544Z-99bdee-corporate-lawyer",
+              "thread_ts": "1794757555.115059",
+              "ts": "1794757567.312249",
+              "user": "U0BNKQD1JP4"
+            }
+          ]
+        }
+      ],
+      "result": "PASS_EXACT_NONCE",
+      "final_reply": {
+        "bot_id": "B0BNMNUQ11P",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T154544Z-99bdee-corporate-lawyer",
+        "thread_ts": "1794757555.115059",
+        "ts": "1794757567.312249",
+        "user": "U0BNKQD1JP4"
+      },
+      "settled_seconds": 23.1,
+      "completed_at": "2026-11-15T15:46:34.729733+00:00"
+    },
+    {
+      "account_id": "marketing-manager",
+      "nonce": "migration-slack-20261115T154544Z-99bdee-marketing-manager",
+      "validated_route": {
+        "account_id": "marketing-manager",
+        "channel_id": "C0C81EV5ZJT",
+        "channel_name": "vibebrowser",
+        "bot_user_id": "U0AK4RYDHJT",
+        "kind": "channel"
+      },
+      "prepare": {
+        "account_id": "marketing-manager",
+        "action": "prepare",
+        "bot_id": "B0AKZ78N75F",
+        "bot_user_id": "U0AK4RYDHJT",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:45:50.538Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-marketing-manager",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:45:52.033163+00:00",
+      "send_dispatch": {
+        "account_id": "marketing-manager",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T154544Z-99bdee-marketing-manager",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T154544Z-99bdee-marketing-manager\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "marketing-manager",
+        "action": "send-authorized",
+        "attempted_request": {
+          "channel_id": "C0C81EV5ZJT",
+          "client_msg_id": "274b6a16-fe6b-4688-b6f8-307f9261e43c",
+          "text": "<@U0AK4RYDHJT> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0AKZ78N75F",
+        "bot_user_id": "U0AK4RYDHJT",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:45:55.294Z",
+        "client_msg_id": "274b6a16-fe6b-4688-b6f8-307f9261e43c",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-marketing-manager",
+        "outgoing": {
+          "channel_id": "C0C81EV5ZJT",
+          "text": "<@U0AK4RYDHJT> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757555.522969",
+          "user": "U0ABQ4MC1NC"
+        },
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "waiting-for-reply"
+      },
+      "attempted_request": {
+        "channel_id": "C0C81EV5ZJT",
+        "client_msg_id": "274b6a16-fe6b-4688-b6f8-307f9261e43c",
+        "text": "<@U0AK4RYDHJT> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+        "unfurl_links": false,
+        "unfurl_media": false,
+        "user": "U0ABQ4MC1NC"
+      },
+      "outgoing": {
+        "channel_id": "C0C81EV5ZJT",
+        "text": "<@U0AK4RYDHJT> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757555.522969",
+        "user": "U0ABQ4MC1NC"
+      },
+      "latest_state": {
+        "account_id": "marketing-manager",
+        "action": "read",
+        "attempted_request": {
+          "channel_id": "C0C81EV5ZJT",
+          "client_msg_id": "274b6a16-fe6b-4688-b6f8-307f9261e43c",
+          "text": "<@U0AK4RYDHJT> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0AKZ78N75F",
+        "bot_user_id": "U0AK4RYDHJT",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:46:32.103Z",
+        "client_msg_id": "274b6a16-fe6b-4688-b6f8-307f9261e43c",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-marketing-manager",
+        "outgoing": {
+          "channel_id": "C0C81EV5ZJT",
+          "text": "<@U0AK4RYDHJT> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757555.522969",
+          "user": "U0ABQ4MC1NC"
+        },
+        "read_more_available": false,
+        "real_user_id": "U0ABQ4MC1NC",
+        "replies": [
+          {
+            "bot_id": "B0AKZ78N75F",
+            "contains_nonce": true,
+            "correlation": "request-thread",
+            "text": "migration-slack-20261115T154544Z-99bdee-marketing-manager",
+            "thread_ts": "1794757555.522969",
+            "ts": "1794757568.453789",
+            "user": "U0AK4RYDHJT"
+          }
+        ],
+        "state": "correlated-reply-received"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-11-15T15:46:02.138956+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T15:46:12.122087+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0AKZ78N75F",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T154544Z-99bdee-marketing-manager",
+              "thread_ts": "1794757555.522969",
+              "ts": "1794757568.453789",
+              "user": "U0AK4RYDHJT"
+            }
+          ]
+        }
+      ],
+      "result": "PASS_EXACT_NONCE",
+      "final_reply": {
+        "bot_id": "B0AKZ78N75F",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T154544Z-99bdee-marketing-manager",
+        "thread_ts": "1794757555.522969",
+        "ts": "1794757568.453789",
+        "user": "U0AK4RYDHJT"
+      },
+      "settled_seconds": 21.5,
+      "completed_at": "2026-11-15T15:46:33.573044+00:00"
+    },
+    {
+      "account_id": "product-lead-agentpod",
+      "nonce": "migration-slack-20261115T154544Z-99bdee-product-lead-agentpod",
+      "validated_route": {
+        "account_id": "product-lead-agentpod",
+        "channel_id": "C0C9B7N2GHE",
+        "channel_name": "agentpod",
+        "bot_user_id": "U0C9ABK06JC",
+        "kind": "channel"
+      },
+      "prepare": {
+        "account_id": "product-lead-agentpod",
+        "action": "prepare",
+        "bot_id": "B0C8KLKUSH2",
+        "bot_user_id": "U0C9ABK06JC",
+        "channel_id": "C0C9B7N2GHE",
+        "checked_at": "2026-11-15T15:46:36.774Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-product-lead-agentpod",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:46:38.365638+00:00",
+      "send_dispatch": {
+        "account_id": "product-lead-agentpod",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T154544Z-99bdee-product-lead-agentpod",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T154544Z-99bdee-product-lead-agentpod\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "product-lead-agentpod",
+        "action": "send-authorized",
+        "attempted_request": {
+          "channel_id": "C0C9B7N2GHE",
+          "client_msg_id": "d2cae42d-b95b-4d2b-81cb-9f7c3d4abbd5",
+          "text": "<@U0C9ABK06JC> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0C8KLKUSH2",
+        "bot_user_id": "U0C9ABK06JC",
+        "channel_id": "C0C9B7N2GHE",
+        "checked_at": "2026-11-15T15:46:41.624Z",
+        "client_msg_id": "d2cae42d-b95b-4d2b-81cb-9f7c3d4abbd5",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-product-lead-agentpod",
+        "outgoing": {
+          "channel_id": "C0C9B7N2GHE",
+          "text": "<@U0C9ABK06JC> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757601.859089",
+          "user": "U0ABQ4MC1NC"
+        },
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "waiting-for-reply"
+      },
+      "attempted_request": {
+        "channel_id": "C0C9B7N2GHE",
+        "client_msg_id": "d2cae42d-b95b-4d2b-81cb-9f7c3d4abbd5",
+        "text": "<@U0C9ABK06JC> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+        "unfurl_links": false,
+        "unfurl_media": false,
+        "user": "U0ABQ4MC1NC"
+      },
+      "outgoing": {
+        "channel_id": "C0C9B7N2GHE",
+        "text": "<@U0C9ABK06JC> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757601.859089",
+        "user": "U0ABQ4MC1NC"
+      },
+      "latest_state": {
+        "account_id": "product-lead-agentpod",
+        "action": "read",
+        "attempted_request": {
+          "channel_id": "C0C9B7N2GHE",
+          "client_msg_id": "d2cae42d-b95b-4d2b-81cb-9f7c3d4abbd5",
+          "text": "<@U0C9ABK06JC> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0C8KLKUSH2",
+        "bot_user_id": "U0C9ABK06JC",
+        "channel_id": "C0C9B7N2GHE",
+        "checked_at": "2026-11-15T15:47:40.963Z",
+        "client_msg_id": "d2cae42d-b95b-4d2b-81cb-9f7c3d4abbd5",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-product-lead-agentpod",
+        "outgoing": {
+          "channel_id": "C0C9B7N2GHE",
+          "text": "<@U0C9ABK06JC> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757601.859089",
+          "user": "U0ABQ4MC1NC"
+        },
+        "read_more_available": false,
+        "real_user_id": "U0ABQ4MC1NC",
+        "replies": [
+          {
+            "bot_id": "B0C8KLKUSH2",
+            "contains_nonce": true,
+            "correlation": "request-thread",
+            "text": "migration-slack-20261115T154544Z-99bdee-product-lead-agentpod",
+            "thread_ts": "1794757601.859089",
+            "ts": "1794757624.758289",
+            "user": "U0C9ABK06JC"
+          }
+        ],
+        "state": "correlated-reply-received"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-11-15T15:46:48.149879+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T15:47:12.852542+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0C8KLKUSH2",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T154544Z-99bdee-product-lead-agentpod",
+              "thread_ts": "1794757601.859089",
+              "ts": "1794757624.758289",
+              "user": "U0C9ABK06JC"
+            }
+          ]
+        }
+      ],
+      "result": "PASS_EXACT_NONCE",
+      "final_reply": {
+        "bot_id": "B0C8KLKUSH2",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T154544Z-99bdee-product-lead-agentpod",
+        "thread_ts": "1794757601.859089",
+        "ts": "1794757624.758289",
+        "user": "U0C9ABK06JC"
+      },
+      "settled_seconds": 29.6,
+      "completed_at": "2026-11-15T15:47:42.438542+00:00"
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "nonce": "migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser",
+      "validated_route": {
+        "account_id": "product-lead-vibebrowser",
+        "channel_id": "C0C81EV5ZJT",
+        "channel_name": "vibebrowser",
+        "bot_user_id": "U0AKYF1BQF6",
+        "kind": "channel"
+      },
+      "prepare": {
+        "account_id": "product-lead-vibebrowser",
+        "action": "prepare",
+        "bot_id": "B0AL7QDAKH7",
+        "bot_user_id": "U0AKYF1BQF6",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:46:38.137Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:46:39.785501+00:00",
+      "send_dispatch": {
+        "account_id": "product-lead-vibebrowser",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "product-lead-vibebrowser",
+        "action": "send-authorized",
+        "attempted_request": {
+          "channel_id": "C0C81EV5ZJT",
+          "client_msg_id": "a90a1277-5a21-4e8e-9456-2d6ae89e410a",
+          "text": "<@U0AKYF1BQF6> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0AL7QDAKH7",
+        "bot_user_id": "U0AKYF1BQF6",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:46:43.144Z",
+        "client_msg_id": "a90a1277-5a21-4e8e-9456-2d6ae89e410a",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser",
+        "outgoing": {
+          "channel_id": "C0C81EV5ZJT",
+          "text": "<@U0AKYF1BQF6> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757603.370819",
+          "user": "U0ABQ4MC1NC"
+        },
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "waiting-for-reply"
+      },
+      "attempted_request": {
+        "channel_id": "C0C81EV5ZJT",
+        "client_msg_id": "a90a1277-5a21-4e8e-9456-2d6ae89e410a",
+        "text": "<@U0AKYF1BQF6> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser. Do not use tools, schedule work, change files, or contact anyone.",
+        "unfurl_links": false,
+        "unfurl_media": false,
+        "user": "U0ABQ4MC1NC"
+      },
+      "outgoing": {
+        "channel_id": "C0C81EV5ZJT",
+        "text": "<@U0AKYF1BQF6> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757603.370819",
+        "user": "U0ABQ4MC1NC"
+      },
+      "latest_state": {
+        "account_id": "product-lead-vibebrowser",
+        "action": "read",
+        "attempted_request": {
+          "channel_id": "C0C81EV5ZJT",
+          "client_msg_id": "a90a1277-5a21-4e8e-9456-2d6ae89e410a",
+          "text": "<@U0AKYF1BQF6> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0AL7QDAKH7",
+        "bot_user_id": "U0AKYF1BQF6",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:47:27.715Z",
+        "client_msg_id": "a90a1277-5a21-4e8e-9456-2d6ae89e410a",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser",
+        "outgoing": {
+          "channel_id": "C0C81EV5ZJT",
+          "text": "<@U0AKYF1BQF6> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757603.370819",
+          "user": "U0ABQ4MC1NC"
+        },
+        "read_more_available": false,
+        "real_user_id": "U0ABQ4MC1NC",
+        "replies": [
+          {
+            "bot_id": "B0AL7QDAKH7",
+            "contains_nonce": true,
+            "correlation": "request-thread",
+            "text": "migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser",
+            "thread_ts": "1794757603.370819",
+            "ts": "1794757617.693889",
+            "user": "U0AKYF1BQF6"
+          }
+        ],
+        "state": "correlated-reply-received"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-11-15T15:46:49.575916+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T15:46:59.444743+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0AL7QDAKH7",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser",
+              "thread_ts": "1794757603.370819",
+              "ts": "1794757617.693889",
+              "user": "U0AKYF1BQF6"
+            }
+          ]
+        }
+      ],
+      "result": "PASS_EXACT_NONCE",
+      "final_reply": {
+        "bot_id": "B0AL7QDAKH7",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T154544Z-99bdee-product-lead-vibebrowser",
+        "thread_ts": "1794757603.370819",
+        "ts": "1794757617.693889",
+        "user": "U0AKYF1BQF6"
+      },
+      "settled_seconds": 29.8,
+      "completed_at": "2026-11-15T15:47:29.238064+00:00"
+    },
+    {
+      "account_id": "software-engineer",
+      "nonce": "migration-slack-20261115T154544Z-99bdee-software-engineer",
+      "validated_route": {
+        "account_id": "software-engineer",
+        "channel_id": "C0C81EV5ZJT",
+        "channel_name": "vibebrowser",
+        "bot_user_id": "U0AK4QJ90QP",
+        "kind": "channel"
+      },
+      "prepare": {
+        "account_id": "software-engineer",
+        "action": "prepare",
+        "bot_id": "B0ALEG6UD32",
+        "bot_user_id": "U0AK4QJ90QP",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:47:32.478Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-software-engineer",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:47:34.059635+00:00",
+      "send_dispatch": {
+        "account_id": "software-engineer",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T154544Z-99bdee-software-engineer",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T154544Z-99bdee-software-engineer\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "software-engineer",
+        "action": "send-authorized",
+        "attempted_request": {
+          "channel_id": "C0C81EV5ZJT",
+          "client_msg_id": "4fc6cd02-91fd-4a1f-8fcb-e7471a54c0b4",
+          "text": "<@U0AK4QJ90QP> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-software-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0ALEG6UD32",
+        "bot_user_id": "U0AK4QJ90QP",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:47:37.342Z",
+        "client_msg_id": "4fc6cd02-91fd-4a1f-8fcb-e7471a54c0b4",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-software-engineer",
+        "outgoing": {
+          "channel_id": "C0C81EV5ZJT",
+          "text": "<@U0AK4QJ90QP> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-software-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757657.574879",
+          "user": "U0ABQ4MC1NC"
+        },
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "waiting-for-reply"
+      },
+      "attempted_request": {
+        "channel_id": "C0C81EV5ZJT",
+        "client_msg_id": "4fc6cd02-91fd-4a1f-8fcb-e7471a54c0b4",
+        "text": "<@U0AK4QJ90QP> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-software-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+        "unfurl_links": false,
+        "unfurl_media": false,
+        "user": "U0ABQ4MC1NC"
+      },
+      "outgoing": {
+        "channel_id": "C0C81EV5ZJT",
+        "text": "<@U0AK4QJ90QP> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-software-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757657.574879",
+        "user": "U0ABQ4MC1NC"
+      },
+      "latest_state": {
+        "account_id": "software-engineer",
+        "action": "read",
+        "attempted_request": {
+          "channel_id": "C0C81EV5ZJT",
+          "client_msg_id": "4fc6cd02-91fd-4a1f-8fcb-e7471a54c0b4",
+          "text": "<@U0AK4QJ90QP> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-software-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0ALEG6UD32",
+        "bot_user_id": "U0AK4QJ90QP",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:48:12.823Z",
+        "client_msg_id": "4fc6cd02-91fd-4a1f-8fcb-e7471a54c0b4",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-software-engineer",
+        "outgoing": {
+          "channel_id": "C0C81EV5ZJT",
+          "text": "<@U0AK4QJ90QP> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-software-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757657.574879",
+          "user": "U0ABQ4MC1NC"
+        },
+        "read_more_available": false,
+        "real_user_id": "U0ABQ4MC1NC",
+        "replies": [
+          {
+            "bot_id": "B0ALEG6UD32",
+            "contains_nonce": true,
+            "correlation": "request-thread",
+            "text": "migration-slack-20261115T154544Z-99bdee-software-engineer",
+            "thread_ts": "1794757657.574879",
+            "ts": "1794757666.201949"
+          }
+        ],
+        "state": "correlated-reply-received"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-11-15T15:47:43.657818+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T15:47:53.485704+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0ALEG6UD32",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T154544Z-99bdee-software-engineer",
+              "thread_ts": "1794757657.574879",
+              "ts": "1794757666.201949"
+            }
+          ]
+        }
+      ],
+      "result": "PASS_EXACT_NONCE",
+      "final_reply": {
+        "bot_id": "B0ALEG6UD32",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T154544Z-99bdee-software-engineer",
+        "thread_ts": "1794757657.574879",
+        "ts": "1794757666.201949"
+      },
+      "settled_seconds": 20.8,
+      "completed_at": "2026-11-15T15:48:14.325962+00:00"
+    },
+    {
+      "account_id": "support-engineer",
+      "nonce": "migration-slack-20261115T154544Z-99bdee-support-engineer",
+      "validated_route": {
+        "account_id": "support-engineer",
+        "channel_id": "C0C81EV5ZJT",
+        "channel_name": "vibebrowser",
+        "bot_user_id": "U0AKE0SAWH1",
+        "kind": "channel"
+      },
+      "prepare": {
+        "account_id": "support-engineer",
+        "action": "prepare",
+        "bot_id": "B0AKQ0BLHFE",
+        "bot_user_id": "U0AKE0SAWH1",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:47:45.796Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-support-engineer",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:47:47.306800+00:00",
+      "send_dispatch": {
+        "account_id": "support-engineer",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T154544Z-99bdee-support-engineer",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T154544Z-99bdee-support-engineer\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "support-engineer",
+        "action": "send-authorized",
+        "attempted_request": {
+          "channel_id": "C0C81EV5ZJT",
+          "client_msg_id": "c03658aa-6c0d-4c8a-a0c6-d854ac7bd1ed",
+          "text": "<@U0AKE0SAWH1> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-support-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0AKQ0BLHFE",
+        "bot_user_id": "U0AKE0SAWH1",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:47:50.601Z",
+        "client_msg_id": "c03658aa-6c0d-4c8a-a0c6-d854ac7bd1ed",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-support-engineer",
+        "outgoing": {
+          "channel_id": "C0C81EV5ZJT",
+          "text": "<@U0AKE0SAWH1> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-support-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757670.836879",
+          "user": "U0ABQ4MC1NC"
+        },
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "waiting-for-reply"
+      },
+      "attempted_request": {
+        "channel_id": "C0C81EV5ZJT",
+        "client_msg_id": "c03658aa-6c0d-4c8a-a0c6-d854ac7bd1ed",
+        "text": "<@U0AKE0SAWH1> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-support-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+        "unfurl_links": false,
+        "unfurl_media": false,
+        "user": "U0ABQ4MC1NC"
+      },
+      "outgoing": {
+        "channel_id": "C0C81EV5ZJT",
+        "text": "<@U0AKE0SAWH1> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-support-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757670.836879",
+        "user": "U0ABQ4MC1NC"
+      },
+      "latest_state": {
+        "account_id": "support-engineer",
+        "action": "read",
+        "attempted_request": {
+          "channel_id": "C0C81EV5ZJT",
+          "client_msg_id": "c03658aa-6c0d-4c8a-a0c6-d854ac7bd1ed",
+          "text": "<@U0AKE0SAWH1> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-support-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0AKQ0BLHFE",
+        "bot_user_id": "U0AKE0SAWH1",
+        "channel_id": "C0C81EV5ZJT",
+        "checked_at": "2026-11-15T15:48:35.322Z",
+        "client_msg_id": "c03658aa-6c0d-4c8a-a0c6-d854ac7bd1ed",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154544Z-99bdee-support-engineer",
+        "outgoing": {
+          "channel_id": "C0C81EV5ZJT",
+          "text": "<@U0AKE0SAWH1> Connectivity check only. Reply exactly with migration-slack-20261115T154544Z-99bdee-support-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757670.836879",
+          "user": "U0ABQ4MC1NC"
+        },
+        "read_more_available": false,
+        "real_user_id": "U0ABQ4MC1NC",
+        "replies": [
+          {
+            "bot_id": "B0AKQ0BLHFE",
+            "contains_nonce": true,
+            "correlation": "request-thread",
+            "text": "migration-slack-20261115T154544Z-99bdee-support-engineer",
+            "thread_ts": "1794757670.836879",
+            "ts": "1794757678.253729",
+            "user": "U0AKE0SAWH1"
+          }
+        ],
+        "state": "correlated-reply-received"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-11-15T15:47:56.770865+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T15:48:07.088178+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0AKQ0BLHFE",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T154544Z-99bdee-support-engineer",
+              "thread_ts": "1794757670.836879",
+              "ts": "1794757678.253729",
+              "user": "U0AKE0SAWH1"
+            }
+          ]
+        }
+      ],
+      "result": "PASS_EXACT_NONCE",
+      "final_reply": {
+        "bot_id": "B0AKQ0BLHFE",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T154544Z-99bdee-support-engineer",
+        "thread_ts": "1794757670.836879",
+        "ts": "1794757678.253729",
+        "user": "U0AKE0SAWH1"
+      },
+      "settled_seconds": 29.8,
+      "completed_at": "2026-11-15T15:48:36.891156+00:00"
+    }
+  ],
+  "completed_at": "2026-11-15T15:48:36.891925+00:00",
+  "exact_nonce_pass_count": 6,
+  "confirmed_outgoing_count": 6
+}

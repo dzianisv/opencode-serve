@@ -1,0 +1,74 @@
+{
+  "migration-slack-readiness-20261115-corporate-lawyer": {
+    "account_id": "corporate-lawyer",
+    "action": "prepare",
+    "bot_id": "B0BNMNUQ11P",
+    "bot_user_id": "U0BNKQD1JP4",
+    "channel_id": "D0BNGB1SSG5",
+    "checked_at": "2026-11-15T15:25:42.102Z",
+    "messages_sent": 0,
+    "nonce": "migration-slack-readiness-20261115-corporate-lawyer",
+    "real_user_id": "U0ABQ4MC1NC",
+    "state": "prepared"
+  },
+  "migration-slack-readiness-20261115-marketing-manager": {
+    "account_id": "marketing-manager",
+    "action": "prepare",
+    "bot_id": "B0AKZ78N75F",
+    "bot_user_id": "U0AK4RYDHJT",
+    "channel_id": "D0ALEHQ92Q0",
+    "checked_at": "2026-11-15T15:25:42.101Z",
+    "messages_sent": 0,
+    "nonce": "migration-slack-readiness-20261115-marketing-manager",
+    "real_user_id": "U0ABQ4MC1NC",
+    "state": "prepared"
+  },
+  "migration-slack-readiness-20261115-product-lead-agentpod": {
+    "account_id": "product-lead-agentpod",
+    "action": "prepare",
+    "bot_id": "B0C8KLKUSH2",
+    "bot_user_id": "U0C9ABK06JC",
+    "channel_id": "D0C8FQUH8CA",
+    "checked_at": "2026-11-15T15:25:42.095Z",
+    "messages_sent": 0,
+    "nonce": "migration-slack-readiness-20261115-product-lead-agentpod",
+    "real_user_id": "U0ABQ4MC1NC",
+    "state": "prepared"
+  },
+  "migration-slack-readiness-20261115-product-lead-vibebrowser": {
+    "account_id": "product-lead-vibebrowser",
+    "action": "prepare",
+    "bot_id": "B0AL7QDAKH7",
+    "bot_user_id": "U0AKYF1BQF6",
+    "channel_id": "D0AKUT2DJ58",
+    "checked_at": "2026-11-15T15:25:42.094Z",
+    "messages_sent": 0,
+    "nonce": "migration-slack-readiness-20261115-product-lead-vibebrowser",
+    "real_user_id": "U0ABQ4MC1NC",
+    "state": "prepared"
+  },
+  "migration-slack-readiness-20261115-software-engineer": {
+    "account_id": "software-engineer",
+    "action": "prepare",
+    "bot_id": "B0ALEG6UD32",
+    "bot_user_id": "U0AK4QJ90QP",
+    "channel_id": "D0AKGR7SA3F",
+    "checked_at": "2026-11-15T15:25:42.093Z",
+    "messages_sent": 0,
+    "nonce": "migration-slack-readiness-20261115-software-engineer",
+    "real_user_id": "U0ABQ4MC1NC",
+    "state": "prepared"
+  },
+  "migration-slack-readiness-20261115-support-engineer": {
+    "account_id": "support-engineer",
+    "action": "prepare",
+    "bot_id": "B0AKQ0BLHFE",
+    "bot_user_id": "U0AKE0SAWH1",
+    "channel_id": "D0AKJAG75NJ",
+    "checked_at": "2026-11-15T15:25:42.099Z",
+    "messages_sent": 0,
+    "nonce": "migration-slack-readiness-20261115-support-engineer",
+    "real_user_id": "U0ABQ4MC1NC",
+    "state": "prepared"
+  }
+}

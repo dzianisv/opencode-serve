@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-16T18:01:38.321818+00:00",
+  "quick_check": "ok",
+  "main_db_bytes": 76034048,
+  "main_db_sha256": "52d2e5cbf78eb51469cb5faf48f4f20c206a61d7dcc2aef60e38ab4f3cb2559b",
+  "wal_bytes": 0,
+  "row_counts": {
+    "tasks": 2365,
+    "task_comments": 13363,
+    "task_events": 223608,
+    "task_runs": 8484,
+    "task_links": 1356,
+    "task_attachments": 97,
+    "kanban_notify_subs": 162,
+    "task_review_records": 0
+  },
+  "max_event_id": 224093,
+  "wake_file_sha256": {
+    "cursor.json": "8025a134ea75b5137b746e2bd80fc522fbd7f7bffce1c3b285ab427ab7d0f81a",
+    "delivered.json": "870d0625c66153280e67ab1595fdc3fe6fc54eb857aeadaef84b1191ba06b864"
+  }
+}

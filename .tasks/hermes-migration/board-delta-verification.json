@@ -1,0 +1,20 @@
+{
+  "sha256": "e974063785931fd08f3acc2d7359cf91099aa53d12382d9e2e6b7d4fc737328d",
+  "identity": {
+    "dev": 2049,
+    "ino": 2782,
+    "size": 15599289,
+    "mtime_ns": 1794852111910732956
+  },
+  "verified_at": "2026-11-16T18:03:43.616850+00:00",
+  "archive_host": "root@169.58.222.249",
+  "archive_path": "/var/backups/hermes/dev-1/hermes-native-board-20261116-final.tar.bz2.age",
+  "entries": 7,
+  "regular_data_bytes": 76066874,
+  "before_manifest": "/var/backups/hermes/dev-1/run-j1q0zlfh/before.jsonl",
+  "after_manifest": "/var/backups/hermes/dev-1/run-j1q0zlfh/after.jsonl",
+  "remote_full_content_authentication_verified": true,
+  "permanent_laptop_key_full_archive_verified": true,
+  "sqlite_quick_check": "ok",
+  "current_db_and_wake_state_hashes_match": true
+}

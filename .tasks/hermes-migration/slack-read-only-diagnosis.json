@@ -1,0 +1,217 @@
+{
+  "checked_at": "2026-11-15T15:35:44.835Z",
+  "messages_sent": 0,
+  "real_user_role_flags": {
+    "deleted": false,
+    "id": "U0ABQ4MC1NC",
+    "is_admin": true,
+    "is_bot": false,
+    "is_owner": true,
+    "is_primary_owner": true,
+    "is_restricted": false,
+    "is_ultra_restricted": false
+  },
+  "routes": [
+    {
+      "account_id": "software-engineer",
+      "channel_key_names": [
+        "id",
+        "created",
+        "is_org_shared",
+        "is_im",
+        "is_archived",
+        "context_team_id",
+        "updated",
+        "is_frozen",
+        "is_slackbot_channel_enabled",
+        "is_slackbot_channel_eligible",
+        "user",
+        "last_read",
+        "is_open",
+        "priority",
+        "unread_count",
+        "unread_count_display",
+        "properties",
+        "latest"
+      ],
+      "channel_metadata": {
+        "context_team_id": "T0AAEBU7831",
+        "id": "D0AKGR7SA3F",
+        "is_archived": false,
+        "is_frozen": false,
+        "is_im": true,
+        "is_open": true,
+        "user": "U0AK4QJ90QP"
+      },
+      "http": 200,
+      "ok": true
+    },
+    {
+      "account_id": "marketing-manager",
+      "channel_key_names": [
+        "id",
+        "created",
+        "is_org_shared",
+        "is_im",
+        "is_archived",
+        "context_team_id",
+        "updated",
+        "is_frozen",
+        "is_slackbot_channel_enabled",
+        "is_slackbot_channel_eligible",
+        "user",
+        "last_read",
+        "is_open",
+        "priority",
+        "unread_count",
+        "unread_count_display",
+        "latest"
+      ],
+      "channel_metadata": {
+        "context_team_id": "T0AAEBU7831",
+        "id": "D0ALEHQ92Q0",
+        "is_archived": false,
+        "is_frozen": false,
+        "is_im": true,
+        "is_open": false,
+        "user": "U0AK4RYDHJT"
+      },
+      "http": 200,
+      "ok": true
+    },
+    {
+      "account_id": "support-engineer",
+      "channel_key_names": [
+        "id",
+        "created",
+        "is_org_shared",
+        "is_im",
+        "is_archived",
+        "context_team_id",
+        "updated",
+        "is_frozen",
+        "is_slackbot_channel_enabled",
+        "is_slackbot_channel_eligible",
+        "user",
+        "last_read",
+        "is_open",
+        "priority",
+        "unread_count",
+        "unread_count_display",
+        "latest"
+      ],
+      "channel_metadata": {
+        "context_team_id": "T0AAEBU7831",
+        "id": "D0AKJAG75NJ",
+        "is_archived": false,
+        "is_frozen": false,
+        "is_im": true,
+        "is_open": false,
+        "user": "U0AKE0SAWH1"
+      },
+      "http": 200,
+      "ok": true
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "channel_key_names": [
+        "id",
+        "created",
+        "is_org_shared",
+        "is_im",
+        "is_archived",
+        "context_team_id",
+        "updated",
+        "is_frozen",
+        "is_slackbot_channel_enabled",
+        "is_slackbot_channel_eligible",
+        "user",
+        "last_read",
+        "is_open",
+        "priority",
+        "unread_count",
+        "unread_count_display",
+        "latest"
+      ],
+      "channel_metadata": {
+        "context_team_id": "T0AAEBU7831",
+        "id": "D0AKUT2DJ58",
+        "is_archived": false,
+        "is_frozen": false,
+        "is_im": true,
+        "is_open": false,
+        "user": "U0AKYF1BQF6"
+      },
+      "http": 200,
+      "ok": true
+    },
+    {
+      "account_id": "corporate-lawyer",
+      "channel_key_names": [
+        "id",
+        "created",
+        "is_org_shared",
+        "is_im",
+        "is_archived",
+        "context_team_id",
+        "updated",
+        "is_frozen",
+        "is_slackbot_channel_enabled",
+        "is_slackbot_channel_eligible",
+        "user",
+        "last_read",
+        "is_open",
+        "priority",
+        "unread_count",
+        "unread_count_display",
+        "latest"
+      ],
+      "channel_metadata": {
+        "context_team_id": "T0AAEBU7831",
+        "id": "D0BNGB1SSG5",
+        "is_archived": false,
+        "is_frozen": false,
+        "is_im": true,
+        "is_open": true,
+        "user": "U0BNKQD1JP4"
+      },
+      "http": 200,
+      "ok": true
+    },
+    {
+      "account_id": "product-lead-agentpod",
+      "channel_key_names": [
+        "id",
+        "created",
+        "is_org_shared",
+        "is_im",
+        "is_archived",
+        "context_team_id",
+        "updated",
+        "is_frozen",
+        "is_slackbot_channel_enabled",
+        "is_slackbot_channel_eligible",
+        "user",
+        "last_read",
+        "is_open",
+        "priority",
+        "unread_count",
+        "unread_count_display",
+        "properties",
+        "latest"
+      ],
+      "channel_metadata": {
+        "context_team_id": "T0AAEBU7831",
+        "id": "D0C8FQUH8CA",
+        "is_archived": false,
+        "is_frozen": false,
+        "is_im": true,
+        "is_open": true,
+        "user": "U0C9ABK06JC"
+      },
+      "http": 200,
+      "ok": true
+    }
+  ],
+  "state": "complete"
+}

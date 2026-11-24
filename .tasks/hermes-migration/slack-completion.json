@@ -1,0 +1,745 @@
+{
+  "scope": "Worker 2: real-user Slack DMs only; before parent cutover",
+  "status": "ALL_SIX_BASELINE_DM_PAIRS_VERIFIED_WITH_OPEN_DELIVERY_FOLLOWUP",
+  "reported_at": "2026-11-15T17:53:09.085356+00:00",
+  "workspace_id": "T0AAEBU7831",
+  "real_user_id": "U0ABQ4MC1NC",
+  "pinned_task_page_id": "1033244676",
+  "verified_dm_count": 6,
+  "dm_accounts": [
+    {
+      "account_id": "corporate-lawyer",
+      "nonce": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+      "dm_id": "D0BNGB1SSG5",
+      "bot_user_id": "U0BNKQD1JP4",
+      "request": {
+        "channel_id": "D0BNGB1SSG5",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757753.526029",
+        "user": "U0ABQ4MC1NC"
+      },
+      "reply": {
+        "bot_id": "B0BNMNUQ11P",
+        "text": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+        "thread_ts": "1794757753.526029",
+        "ts": "1794757767.082339",
+        "user": "U0BNKQD1JP4"
+      },
+      "reused_existing_message": true,
+      "verified_exact_pair": true,
+      "status": "VERIFIED",
+      "model_source": {
+        "database": "/home/engineer/.openclaw/agents/corporate-lawyer/agent/openclaw-agent.sqlite",
+        "session_id": "888fac91-dfd8-41d2-9b08-c3cbe8c5e0b3",
+        "session_key": "agent:corporate-lawyer:main",
+        "account_id": "corporate-lawyer",
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "assistant_event_id": "7b0f8c40-29e5-47ef-942e-a7bcd8a230f2",
+        "assistant_stop_reason": "stop",
+        "user_nonce_event_id": "14797a16-2538-4ea9-be35-a489bda7ebf7",
+        "assistant_text_sha256": "c25aa31c383cbac9de33f3e4011b0d3ad28c59ec08f44fe9bac38f6ff71fabf3",
+        "slack_reply_text_sha256": "c25aa31c383cbac9de33f3e4011b0d3ad28c59ec08f44fe9bac38f6ff71fabf3"
+      }
+    },
+    {
+      "account_id": "marketing-manager",
+      "nonce": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+      "dm_id": "D0ALEHQ92Q0",
+      "bot_user_id": "U0AK4RYDHJT",
+      "request": {
+        "channel_id": "D0ALEHQ92Q0",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757753.226869",
+        "user": "U0ABQ4MC1NC"
+      },
+      "reply": {
+        "bot_id": "B0AKZ78N75F",
+        "text": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+        "thread_ts": "1794757753.226869",
+        "ts": "1794757762.621419",
+        "user": "U0AK4RYDHJT"
+      },
+      "reused_existing_message": true,
+      "verified_exact_pair": true,
+      "status": "VERIFIED",
+      "model_source": {
+        "database": "/home/engineer/.openclaw/agents/marketing-manager/agent/openclaw-agent.sqlite",
+        "session_id": "92c0cbff-7779-4068-ac5b-5a061f578d1e",
+        "session_key": "agent:marketing-manager:main",
+        "account_id": "marketing-manager",
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "assistant_event_id": "5708e17a-7fb3-4248-9906-5e131edde49c",
+        "assistant_stop_reason": "stop",
+        "user_nonce_event_id": "4d768ae4-49af-4dee-97a7-21a583fe5f38",
+        "assistant_text_sha256": "115622d7e7f05b3ef3a4e95890b4e53cbbf485278c42ed463550f77a47499b52",
+        "slack_reply_text_sha256": "115622d7e7f05b3ef3a4e95890b4e53cbbf485278c42ed463550f77a47499b52"
+      }
+    },
+    {
+      "account_id": "product-lead-agentpod",
+      "nonce": "migration-slack-20261115T171041Z-343255-product-lead-agentpod",
+      "dm_id": "D0C8FQUH8CA",
+      "bot_user_id": "U0C9ABK06JC",
+      "request": {
+        "channel_id": "D0C8FQUH8CA",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T171041Z-343255-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794762649.735769",
+        "user": "U0ABQ4MC1NC"
+      },
+      "reply": {
+        "bot_id": "B0C8KLKUSH2",
+        "text": "migration-slack-20261115T171041Z-343255-product-lead-agentpod",
+        "thread_ts": "1794762649.735769",
+        "ts": "1794762769.050319",
+        "user": "U0C9ABK06JC"
+      },
+      "reused_existing_message": false,
+      "verified_exact_pair": true,
+      "observations": [
+        {
+          "observed_at": "2026-11-15T16:51:29.930725+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        }
+      ],
+      "status": "VERIFIED",
+      "model_source": {
+        "database": "/home/engineer/.openclaw/agents/product-lead-agentpod/agent/openclaw-agent.sqlite",
+        "session_id": "ea62cace-e40a-4397-bab6-0cb107b76e0f",
+        "session_key": "agent:product-lead-agentpod:main",
+        "account_id": "product-lead-agentpod",
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "assistant_event_id": "d1c9825a-9679-4d45-b691-a1f59a654a9b",
+        "assistant_stop_reason": "stop",
+        "user_nonce_event_id": "b5ba9ef0-5fbd-489f-8933-e404dbe27f85",
+        "user_event_origin_kind": "channel-user:v1",
+        "assistant_text_sha256": "f34ea205787c76cf68a5f7307d2f28a14e58f6571750c990c31a7596960660da",
+        "slack_reply_text_sha256": "f34ea205787c76cf68a5f7307d2f28a14e58f6571750c990c31a7596960660da"
+      },
+      "final_readback": {
+        "checked_at": "2026-11-15T16:57:04.307Z",
+        "fresh_nonce_history_matches": [
+          {
+            "text": "Connectivity check only. Reply exactly with migration-slack-20261115T165111Z-5d446a-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+            "ts": "1794761479.562169",
+            "user": "U0ABQ4MC1NC"
+          }
+        ],
+        "history_has_more": false,
+        "messages_sent": 0,
+        "request": {
+          "channel_id": "D0C8FQUH8CA",
+          "text": "Connectivity check only. Reply exactly with migration-slack-20261115T165111Z-5d446a-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794761479.562169",
+          "user": "U0ABQ4MC1NC"
+        },
+        "state": "complete",
+        "thread_bot_replies": [],
+        "thread_has_more": false,
+        "thread_message_count": 1
+      },
+      "native_account_metadata": {
+        "account_id": "product-lead-agentpod",
+        "nonce": "migration-slack-20261115T165111Z-5d446a-product-lead-agentpod",
+        "matching_ingress_metadata": [
+          {
+            "event_id": "Ev0CHQMRRAQ3",
+            "channel_id": "slack",
+            "account_id": "product-lead-agentpod",
+            "status": "claimed",
+            "lane_key": "team:T0AAEBU7831:conversation:D0C8FQUH8CA",
+            "received_at": 1794761479864,
+            "completed_at": null,
+            "failed_reason": null
+          }
+        ],
+        "agent_database_exists": true,
+        "matching_indexed_transcript_metadata": [],
+        "matching_sessions": [],
+        "matching_plain_transcript_metadata": [],
+        "matched_turn_tool_metadata": [],
+        "matching_delivery_metadata": [],
+        "indexed_user_and_assistant_nonce_match": false
+      },
+      "latency_seconds": 119.315,
+      "reconciled_after_polling_timeout": true
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "nonce": "migration-slack-20261115T165111Z-5d446a-product-lead-vibebrowser",
+      "dm_id": "D0AKUT2DJ58",
+      "bot_user_id": "U0AKYF1BQF6",
+      "request": {
+        "channel_id": "D0AKUT2DJ58",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T165111Z-5d446a-product-lead-vibebrowser. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794761479.318169",
+        "user": "U0ABQ4MC1NC"
+      },
+      "reply": {
+        "bot_id": "B0AL7QDAKH7",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T165111Z-5d446a-product-lead-vibebrowser",
+        "thread_ts": "1794761479.318169",
+        "ts": "1794761496.197899",
+        "user": "U0AKYF1BQF6"
+      },
+      "reused_existing_message": false,
+      "verified_exact_pair": true,
+      "observations": [
+        {
+          "observed_at": "2026-11-15T16:51:26.250765+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T16:51:45.941793+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0AL7QDAKH7",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T165111Z-5d446a-product-lead-vibebrowser",
+              "thread_ts": "1794761479.318169",
+              "ts": "1794761496.197899",
+              "user": "U0AKYF1BQF6"
+            }
+          ]
+        }
+      ],
+      "status": "VERIFIED",
+      "model_source": {
+        "database": "/home/engineer/.openclaw/agents/product-lead-vibebrowser/agent/openclaw-agent.sqlite",
+        "session_id": "baa32458-c9a0-43b6-9f27-9df38e2b7f9b",
+        "session_key": "agent:product-lead-vibebrowser:main",
+        "account_id": "product-lead-vibebrowser",
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "assistant_event_id": "862cb9bb-e4fa-49ae-9357-36b6dd0091ee",
+        "assistant_stop_reason": "stop",
+        "user_nonce_event_id": "51c1f3fc-5d3f-4106-97e7-56c297dcf613",
+        "assistant_text_sha256": "2e1f797869343390b3660ad4a83c0bd697aba5f88a79fb134a6a5d63dfdd0fa4",
+        "slack_reply_text_sha256": "2e1f797869343390b3660ad4a83c0bd697aba5f88a79fb134a6a5d63dfdd0fa4"
+      }
+    },
+    {
+      "account_id": "software-engineer",
+      "nonce": "migration-slack-20261115T165111Z-5d446a-software-engineer",
+      "dm_id": "D0AKGR7SA3F",
+      "bot_user_id": "U0AK4QJ90QP",
+      "request": {
+        "channel_id": "D0AKGR7SA3F",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T165111Z-5d446a-software-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794761537.026709",
+        "user": "U0ABQ4MC1NC"
+      },
+      "reply": {
+        "bot_id": "B0ALEG6UD32",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T165111Z-5d446a-software-engineer",
+        "thread_ts": "1794761537.026709",
+        "ts": "1794761546.785089"
+      },
+      "reused_existing_message": false,
+      "verified_exact_pair": true,
+      "observations": [
+        {
+          "observed_at": "2026-11-15T16:52:24.365365+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T16:52:34.447677+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0ALEG6UD32",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T165111Z-5d446a-software-engineer",
+              "thread_ts": "1794761537.026709",
+              "ts": "1794761546.785089"
+            }
+          ]
+        }
+      ],
+      "status": "VERIFIED",
+      "model_source": {
+        "database": "/home/engineer/.openclaw/agents/software-engineer/agent/openclaw-agent.sqlite",
+        "session_id": "bbc35e9b-0c1d-4238-97ab-eb55515701a9",
+        "session_key": "agent:software-engineer:main",
+        "account_id": "software-engineer",
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "assistant_event_id": "dcce0d41-8f7f-4127-99df-5308da9a08b2",
+        "assistant_stop_reason": "stop",
+        "user_nonce_event_id": "8941176e-8dd6-4e10-9eb7-18a9282a96d6",
+        "assistant_text_sha256": "0c5faf41c6d71d91c4464a89c752b7c6725454c214fad58173d9e99e4d19903a",
+        "slack_reply_text_sha256": "0c5faf41c6d71d91c4464a89c752b7c6725454c214fad58173d9e99e4d19903a"
+      }
+    },
+    {
+      "account_id": "support-engineer",
+      "nonce": "migration-slack-20261115T165111Z-5d446a-support-engineer",
+      "dm_id": "D0AKJAG75NJ",
+      "bot_user_id": "U0AKE0SAWH1",
+      "request": {
+        "channel_id": "D0AKJAG75NJ",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T165111Z-5d446a-support-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794761583.022739",
+        "user": "U0ABQ4MC1NC"
+      },
+      "reply": {
+        "bot_id": "B0AKQ0BLHFE",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T165111Z-5d446a-support-engineer",
+        "thread_ts": "1794761583.022739",
+        "ts": "1794761593.719749",
+        "user": "U0AKE0SAWH1"
+      },
+      "reused_existing_message": false,
+      "verified_exact_pair": true,
+      "observations": [
+        {
+          "observed_at": "2026-11-15T16:53:09.740599+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T16:53:19.582179+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0AKQ0BLHFE",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T165111Z-5d446a-support-engineer",
+              "thread_ts": "1794761583.022739",
+              "ts": "1794761593.719749",
+              "user": "U0AKE0SAWH1"
+            }
+          ]
+        }
+      ],
+      "status": "VERIFIED",
+      "model_source": {
+        "database": "/home/engineer/.openclaw/agents/support-engineer/agent/openclaw-agent.sqlite",
+        "session_id": "6e899759-be44-44f8-99ca-a8b332391297",
+        "session_key": "agent:support-engineer:main",
+        "account_id": "support-engineer",
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "assistant_event_id": "8796fbde-4f61-49f3-9de3-16bdf92fe4dd",
+        "assistant_stop_reason": "stop",
+        "user_nonce_event_id": "8e637e07-956c-4e9f-9f18-ab35dd651017",
+        "assistant_text_sha256": "3d77abd42365be8291911bd3e337365c1aab912d5886e9a0fec5f4428fa930f7",
+        "slack_reply_text_sha256": "3d77abd42365be8291911bd3e337365c1aab912d5886e9a0fec5f4428fa930f7"
+      }
+    }
+  ],
+  "original_uncertain_agentpod_nonce": {
+    "nonce": "migration-slack-20261115T154905Z-b40549-product-lead-agentpod",
+    "disposition": "No accepted message found after complete DM history, exact workspace search and native metadata lookup; never resent. A distinct fresh diagnostic request was then used.",
+    "dm_history": {
+      "account_id": "product-lead-agentpod",
+      "channel_id": "D0C8FQUH8CA",
+      "checked_at": "2026-11-15T16:48:19.060Z",
+      "history_coverage_complete": true,
+      "history_messages_examined": 0,
+      "history_pages": 1,
+      "messages_sent": 0,
+      "nonce": "migration-slack-20261115T154905Z-b40549-product-lead-agentpod",
+      "real_user_id": "U0ABQ4MC1NC",
+      "replies": [],
+      "requests": [],
+      "state": "complete",
+      "workspace_id": "T0AAEBU7831"
+    },
+    "workspace_search": {
+      "checked_at": "2026-11-15T16:49:43.958Z",
+      "exact_nonce_matches": [],
+      "messages_sent": 0,
+      "ok": true,
+      "state": "complete",
+      "total": 0
+    },
+    "native_metadata": {
+      "account_id": "product-lead-agentpod",
+      "nonce": "migration-slack-20261115T154905Z-b40549-product-lead-agentpod",
+      "matching_ingress_metadata": [],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [],
+      "matching_sessions": [],
+      "matching_plain_transcript_metadata": [],
+      "matched_turn_tool_metadata": [],
+      "matching_delivery_metadata": [],
+      "indexed_user_and_assistant_nonce_match": false
+    },
+    "original_nonce_resent": false
+  },
+  "reused_channel_proof": {
+    "exact_nonce_pass_count": 6,
+    "native_accounts_with_user_and_assistant_nonce": 6,
+    "includes_successful_agentpod_channel_route": true,
+    "source_files": [
+      "slack-channel-mention-test.json",
+      "slack-channel-mention-openclaw-correlation.json"
+    ]
+  },
+  "new_sends_this_resumed_unit": 4,
+  "existing_pairs_reused_without_resend": 2,
+  "max_inflight_bots": 2,
+  "config_changes_in_resumed_unit": false,
+  "new_apps_or_browser_framework": false,
+  "final_post_cutover_proof": false,
+  "historical_failure_before_new_doc_proof": {
+    "account_id": "product-lead-agentpod",
+    "dm_id": "D0C8FQUH8CA",
+    "accepted_request_ts": "1794761479.562169",
+    "nonce": "migration-slack-20261115T165111Z-5d446a-product-lead-agentpod",
+    "last_slack_read_at": "2026-11-15T16:57:04.307Z",
+    "thread_messages": 1,
+    "bot_reply_count": 0,
+    "intended_native_input_observed": false,
+    "all_located_openclaw_agent_databases_exact_nonce_or_pending_input_matches": [],
+    "native_audit_diagnostic_metadata": {
+      "request_ts": "1794761479.562169",
+      "matching_native_audit_metadata": [],
+      "matching_native_diagnostic_metadata": [],
+      "readonly_only": true
+    },
+    "cause": "Not established. Slack accepted the real-user DM, but no corresponding OpenClaw input/run/reply was observed. No provider-auth failure inferred.",
+    "resend_attempted": false
+  },
+  "baseline_requirement_met": true,
+  "doc_routing_inspection": {
+    "live_manifest_comparison": {
+      "live_manifest_comparison": [
+        {
+          "account_id": "product-lead-agentpod",
+          "app_id": "A0C89NW13GT",
+          "export_ok": true,
+          "error": null,
+          "app_home": {
+            "home_tab_enabled": false,
+            "messages_tab_enabled": true,
+            "messages_tab_read_only_enabled": false
+          },
+          "bot_events": [
+            "app_mention",
+            "message.channels",
+            "message.groups",
+            "message.im",
+            "message.mpim"
+          ],
+          "bot_scopes": [
+            "app_mentions:read",
+            "channels:history",
+            "channels:read",
+            "chat:write",
+            "files:read",
+            "files:write",
+            "groups:history",
+            "groups:read",
+            "im:history",
+            "im:read",
+            "im:write",
+            "mpim:history",
+            "mpim:read",
+            "reactions:write",
+            "users:read"
+          ],
+          "has_message_im": true,
+          "has_im_history": true,
+          "socket_mode_enabled": true
+        },
+        {
+          "account_id": "marketing-manager",
+          "app_id": "A0AK4QBCH39",
+          "export_ok": true,
+          "error": null,
+          "app_home": {
+            "home_tab_enabled": false,
+            "messages_tab_enabled": true,
+            "messages_tab_read_only_enabled": false
+          },
+          "bot_events": [
+            "app_mention",
+            "message.channels",
+            "message.groups",
+            "message.im",
+            "message.mpim"
+          ],
+          "bot_scopes": [
+            "app_mentions:read",
+            "channels:history",
+            "channels:read",
+            "chat:write",
+            "files:read",
+            "files:write",
+            "groups:history",
+            "groups:read",
+            "im:history",
+            "im:read",
+            "im:write",
+            "mpim:history",
+            "mpim:read",
+            "reactions:write",
+            "users:read"
+          ],
+          "has_message_im": true,
+          "has_im_history": true,
+          "socket_mode_enabled": true
+        }
+      ],
+      "mutations": 0
+    },
+    "effective_dm_policy": "allowlist",
+    "exact_company_user_allowed": true,
+    "wildcard_allowed": false,
+    "account_dm_policy_override": null,
+    "doc_pending_pairing_requests": 0,
+    "doc_app_token_embedded_app_id": "A0C89NW13GT",
+    "doc_binding_agent_id": "product-lead-agentpod",
+    "configuration_changes_needed_or_made": false
+  },
+  "doc_account_reconnect": {
+    "account_id": "product-lead-agentpod",
+    "idle_checks": {
+      "running_session_windows": 0,
+      "pending_inputs": 0,
+      "active_tasks": 0,
+      "pending_slack_deliveries": 0
+    },
+    "rpc_params": {
+      "channel": "slack",
+      "accountId": "product-lead-agentpod"
+    },
+    "stop_result": {
+      "channel": "slack",
+      "accountId": "product-lead-agentpod",
+      "stopped": false
+    },
+    "stop_error": null,
+    "start_result": {
+      "channel": "slack",
+      "accountId": "product-lead-agentpod",
+      "started": true
+    },
+    "before_accounts": [
+      {
+        "accountId": "corporate-lawyer",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447152,
+        "lastStopAt": null,
+        "lastInboundAt": null,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "corporate-lawyer",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447152,
+        "lastStopAt": null,
+        "lastInboundAt": null,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "marketing-manager",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447153,
+        "lastStopAt": null,
+        "lastInboundAt": null,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "product-lead-agentpod",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447160,
+        "lastStopAt": null,
+        "lastInboundAt": 1794762941374,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "product-lead-vibebrowser",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447579,
+        "lastStopAt": null,
+        "lastInboundAt": null,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "software-engineer",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447617,
+        "lastStopAt": null,
+        "lastInboundAt": 1794762938310,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "support-engineer",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447617,
+        "lastStopAt": null,
+        "lastInboundAt": null,
+        "lastOutboundAt": null
+      }
+    ],
+    "after_accounts": [
+      {
+        "accountId": "corporate-lawyer",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447152,
+        "lastStopAt": null,
+        "lastInboundAt": null,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "corporate-lawyer",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447152,
+        "lastStopAt": null,
+        "lastInboundAt": null,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "marketing-manager",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447153,
+        "lastStopAt": null,
+        "lastInboundAt": null,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "product-lead-agentpod",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762969382,
+        "lastStopAt": null,
+        "lastInboundAt": 1794762973370,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "product-lead-vibebrowser",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447579,
+        "lastStopAt": null,
+        "lastInboundAt": null,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "software-engineer",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447617,
+        "lastStopAt": null,
+        "lastInboundAt": 1794762938310,
+        "lastOutboundAt": null
+      },
+      {
+        "accountId": "support-engineer",
+        "running": true,
+        "connected": true,
+        "lastStartAt": 1794762447617,
+        "lastStopAt": null,
+        "lastInboundAt": null,
+        "lastOutboundAt": null
+      }
+    ],
+    "gateway_pid_before": 3678028,
+    "gateway_pid_after": 3678028,
+    "gateway_pid_unchanged": true,
+    "other_slack_account_start_times_unchanged": true,
+    "only_account_reconnect_requested": true,
+    "config_or_service_restart_requested": false
+  },
+  "helper_polling_fix": {
+    "proven_blind_spot": "A real Doc reply arrived 119.315 seconds after the request, between the last polling read and the 120-second deadline. The helper reported a timeout despite later positive Slack/native evidence.",
+    "changes": [
+      "One final read of the same outgoing timestamp after the bounded window; never resend.",
+      "If an exact nonce is observed but quiescence was not established, record EXACT_NONCE_OBSERVED_NOT_SETTLED instead of a false no-reply failure."
+    ],
+    "offline_resume_and_deadline_tests": {
+      "passed": 4,
+      "failed": 0
+    },
+    "offline_canary_guard_tests": {
+      "passed": 9,
+      "failed": 0
+    }
+  },
+  "additional_post_reconnect_probe": {
+    "account_id": "product-lead-agentpod",
+    "nonce": "migration-slack-20261115T171801Z-97b86b-product-lead-agentpod",
+    "request": {
+      "channel_id": "D0C8FQUH8CA",
+      "text": "Connectivity check only. Reply exactly with migration-slack-20261115T171801Z-97b86b-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+      "ts": "1794763091.240819",
+      "user": "U0ABQ4MC1NC"
+    },
+    "slack_reply": null,
+    "last_checked_at": "2026-11-15T17:44:56.097Z",
+    "slack_read_more_available": false,
+    "native_user_and_assistant_nonce_present": true,
+    "native_session_metadata": [
+      {
+        "session_id": "ea62cace-e40a-4397-bab6-0cb107b76e0f",
+        "session_key": "agent:product-lead-agentpod:main",
+        "channel": "slack",
+        "account_id": "product-lead-agentpod",
+        "primary_conversation_id": null,
+        "model_provider": "openai",
+        "model": "gpt-6.1-sol",
+        "status": "done",
+        "transcript_updated_at": 1794763168173
+      }
+    ],
+    "native_assistant_metadata": [
+      {
+        "session_id": "ea62cace-e40a-4397-bab6-0cb107b76e0f",
+        "seq": 4680,
+        "created_at": 1794763168141,
+        "role": "assistant",
+        "event_id": "f0c01a13-7297-4e08-8431-4d590e49ee95",
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "stop_reason": "stop"
+      }
+    ],
+    "status": "NATIVE_COMPLETED_BUT_SLACK_DELIVERY_NOT_OBSERVED",
+    "resend_attempted": false,
+    "root_cause": "Not established; not a missing message.im subscription, DM allowlist/pairing problem, or absent model completion."
+  },
+  "further_reconnect_safety_gate": {
+    "unfinished_doc_runs_since_adapter_start": 3,
+    "unfinished_main_runs": 0,
+    "unfinished_other_doc_sessions": 3,
+    "action": "No further channel stop/start attempted while other Doc sessions are active; no full gateway restart during parent backup."
+  },
+  "routing_unit_new_send_count": 2,
+  "routing_unit_config_changes": false,
+  "routing_unit_full_gateway_restart": false,
+  "final_worker_checkpoint": {
+    "file": "slack-worker-final-checkpoint.json",
+    "status": "FINISHED_WITH_UNVERIFIED_SLACK_DELIVERY",
+    "pending_accepted_request_ts": "1794763091.240819",
+    "new_sends_or_runtime_mutations_authorized": false,
+    "restart_owner": "parent"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "agents": [
+    {
+      "account_id": "software-engineer",
+      "api_app_id": "A0AKPQJGM44",
+      "bot_id": "B0ALEG6UD32",
+      "deleted": false,
+      "display_name": "",
+      "id": "U0AK4QJ90QP",
+      "is_bot": true,
+      "name": "gilfoyle",
+      "real_name": "Gilfoyle"
+    },
+    {
+      "account_id": "marketing-manager",
+      "api_app_id": "A0AK4QBCH39",
+      "bot_id": "B0AKZ78N75F",
+      "deleted": false,
+      "display_name": "",
+      "id": "U0AK4RYDHJT",
+      "is_bot": true,
+      "name": "openclaw_marketingman",
+      "real_name": "Emily"
+    },
+    {
+      "account_id": "support-engineer",
+      "api_app_id": "A0ALEFNDLNL",
+      "bot_id": "B0AKQ0BLHFE",
+      "deleted": false,
+      "display_name": "",
+      "id": "U0AKE0SAWH1",
+      "is_bot": true,
+      "name": "openclaw_supportengin",
+      "real_name": "Jared"
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "api_app_id": "A0ALEFSSFHN",
+      "bot_id": "B0AL7QDAKH7",
+      "deleted": false,
+      "display_name": "",
+      "id": "U0AKYF1BQF6",
+      "is_bot": true,
+      "name": "openclaw_growthmanage",
+      "real_name": "Monica"
+    },
+    {
+      "account_id": "corporate-lawyer",
+      "api_app_id": "A0BNGAWG5PF",
+      "bot_id": "B0BNMNUQ11P",
+      "deleted": false,
+      "display_name": "",
+      "id": "U0BNKQD1JP4",
+      "is_bot": true,
+      "name": "harvey",
+      "real_name": "Harvey"
+    },
+    {
+      "account_id": "product-lead-agentpod",
+      "api_app_id": "A0C89NW13GT",
+      "bot_id": "B0C8KLKUSH2",
+      "deleted": false,
+      "display_name": "",
+      "id": "U0C9ABK06JC",
+      "is_bot": true,
+      "name": "doc",
+      "real_name": "Doc"
+    }
+  ],
+  "checked_at": "2026-11-15T15:25:22.110Z",
+  "conversation_list_complete": true,
+  "conversation_pages": 1,
+  "conversations": [
+    {
+      "id": "C0C81EV5ZJT",
+      "is_im": false,
+      "is_member": true,
+      "is_private": false,
+      "name": "vibebrowser"
+    },
+    {
+      "id": "C0C9B7N2GHE",
+      "is_im": false,
+      "is_member": true,
+      "is_private": false,
+      "name": "agentpod"
+    },
+    {
+      "id": "D0C8FQUH8CA",
+      "is_im": true,
+      "user": "U0C9ABK06JC"
+    },
+    {
+      "id": "D0BNGB1SSG5",
+      "is_im": true,
+      "user": "U0BNKQD1JP4"
+    },
+    {
+      "id": "D0ALEHQ92Q0",
+      "is_im": true,
+      "user": "U0AK4RYDHJT"
+    },
+    {
+      "id": "D0AKUT2DJ58",
+      "is_im": true,
+      "user": "U0AKYF1BQF6"
+    },
+    {
+      "id": "D0AKJAG75NJ",
+      "is_im": true,
+      "user": "U0AKE0SAWH1"
+    },
+    {
+      "id": "D0AKGR7SA3F",
+      "is_im": true,
+      "user": "U0AK4QJ90QP"
+    }
+  ],
+  "dm_routes": [
+    {
+      "account_id": "software-engineer",
+      "bot_active": true,
+      "bot_user_id": "U0AK4QJ90QP",
+      "channel_id": "D0AKGR7SA3F",
+      "is_im": true,
+      "peer_matches": true
+    },
+    {
+      "account_id": "marketing-manager",
+      "bot_active": true,
+      "bot_user_id": "U0AK4RYDHJT",
+      "channel_id": "D0ALEHQ92Q0",
+      "is_im": true,
+      "peer_matches": true
+    },
+    {
+      "account_id": "support-engineer",
+      "bot_active": true,
+      "bot_user_id": "U0AKE0SAWH1",
+      "channel_id": "D0AKJAG75NJ",
+      "is_im": true,
+      "peer_matches": true
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "bot_active": true,
+      "bot_user_id": "U0AKYF1BQF6",
+      "channel_id": "D0AKUT2DJ58",
+      "is_im": true,
+      "peer_matches": true
+    },
+    {
+      "account_id": "corporate-lawyer",
+      "bot_active": true,
+      "bot_user_id": "U0BNKQD1JP4",
+      "channel_id": "D0BNGB1SSG5",
+      "is_im": true,
+      "peer_matches": true
+    },
+    {
+      "account_id": "product-lead-agentpod",
+      "bot_active": true,
+      "bot_user_id": "U0C9ABK06JC",
+      "channel_id": "D0C8FQUH8CA",
+      "is_im": true,
+      "peer_matches": true
+    }
+  ],
+  "messages_read": 0,
+  "messages_sent": 0,
+  "real_user": {
+    "id": "U0ABQ4MC1NC",
+    "is_bot": false,
+    "name": "vibeteaichnologies"
+  },
+  "state": "complete",
+  "user_list_complete": true,
+  "user_pages": 1,
+  "workspace": {
+    "team": "vibetechnologies",
+    "team_id": "T0AAEBU7831",
+    "url": "https://vibetechnologieshq.slack.com/"
+  }
+}

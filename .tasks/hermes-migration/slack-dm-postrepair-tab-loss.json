@@ -1,0 +1,462 @@
+{
+  "kind": "early-diagnostic-baseline-not-final-post-restart-proof",
+  "started_at": "2026-11-15T15:49:02.849917+00:00",
+  "task_page_id": "1033244632",
+  "workspace_id": "T0AAEBU7831",
+  "real_user_id": "U0ABQ4MC1NC",
+  "max_concurrent_bots": 2,
+  "route_kind": "dm",
+  "authorized_one_send_per_account": true,
+  "accounts": [
+    {
+      "account_id": "corporate-lawyer",
+      "nonce": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+      "validated_route": {
+        "account_id": "corporate-lawyer",
+        "bot_active": true,
+        "bot_user_id": "U0BNKQD1JP4",
+        "channel_id": "D0BNGB1SSG5",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "prepare": {
+        "account_id": "corporate-lawyer",
+        "action": "prepare",
+        "bot_id": "B0BNMNUQ11P",
+        "bot_user_id": "U0BNKQD1JP4",
+        "channel_id": "D0BNGB1SSG5",
+        "checked_at": "2026-11-15T15:49:08.459Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:49:10.188311+00:00",
+      "send_dispatch": {
+        "account_id": "corporate-lawyer",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T154905Z-b40549-corporate-lawyer\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "corporate-lawyer",
+        "action": "send-authorized",
+        "attempted_request": {
+          "channel_id": "D0BNGB1SSG5",
+          "client_msg_id": "166438d7-3b34-4824-9b3d-96b080af919b",
+          "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0BNMNUQ11P",
+        "bot_user_id": "U0BNKQD1JP4",
+        "channel_id": "D0BNGB1SSG5",
+        "checked_at": "2026-11-15T15:49:13.277Z",
+        "client_msg_id": "166438d7-3b34-4824-9b3d-96b080af919b",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+        "outgoing": {
+          "channel_id": "D0BNGB1SSG5",
+          "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757753.526029",
+          "user": "U0ABQ4MC1NC"
+        },
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "waiting-for-reply"
+      },
+      "attempted_request": {
+        "channel_id": "D0BNGB1SSG5",
+        "client_msg_id": "166438d7-3b34-4824-9b3d-96b080af919b",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+        "unfurl_links": false,
+        "unfurl_media": false,
+        "user": "U0ABQ4MC1NC"
+      },
+      "outgoing": {
+        "channel_id": "D0BNGB1SSG5",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757753.526029",
+        "user": "U0ABQ4MC1NC"
+      },
+      "latest_state": {
+        "account_id": "corporate-lawyer",
+        "action": "read",
+        "attempted_request": {
+          "channel_id": "D0BNGB1SSG5",
+          "client_msg_id": "166438d7-3b34-4824-9b3d-96b080af919b",
+          "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0BNMNUQ11P",
+        "bot_user_id": "U0BNKQD1JP4",
+        "channel_id": "D0BNGB1SSG5",
+        "checked_at": "2026-11-15T15:49:48.031Z",
+        "client_msg_id": "166438d7-3b34-4824-9b3d-96b080af919b",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+        "outgoing": {
+          "channel_id": "D0BNGB1SSG5",
+          "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757753.526029",
+          "user": "U0ABQ4MC1NC"
+        },
+        "read_more_available": false,
+        "real_user_id": "U0ABQ4MC1NC",
+        "replies": [
+          {
+            "bot_id": "B0BNMNUQ11P",
+            "contains_nonce": true,
+            "correlation": "request-thread",
+            "text": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+            "thread_ts": "1794757753.526029",
+            "ts": "1794757767.082339",
+            "user": "U0BNKQD1JP4"
+          }
+        ],
+        "state": "correlated-reply-received"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-11-15T15:49:19.945903+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T15:49:29.830721+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0BNMNUQ11P",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+              "thread_ts": "1794757753.526029",
+              "ts": "1794757767.082339",
+              "user": "U0BNKQD1JP4"
+            }
+          ]
+        }
+      ],
+      "result": "PASS_EXACT_NONCE",
+      "final_reply": {
+        "bot_id": "B0BNMNUQ11P",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+        "thread_ts": "1794757753.526029",
+        "ts": "1794757767.082339",
+        "user": "U0BNKQD1JP4"
+      },
+      "settled_seconds": 20.1,
+      "completed_at": "2026-11-15T15:49:49.927835+00:00"
+    },
+    {
+      "account_id": "marketing-manager",
+      "nonce": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+      "validated_route": {
+        "account_id": "marketing-manager",
+        "bot_active": true,
+        "bot_user_id": "U0AK4RYDHJT",
+        "channel_id": "D0ALEHQ92Q0",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "prepare": {
+        "account_id": "marketing-manager",
+        "action": "prepare",
+        "bot_id": "B0AKZ78N75F",
+        "bot_user_id": "U0AK4RYDHJT",
+        "channel_id": "D0ALEHQ92Q0",
+        "checked_at": "2026-11-15T15:49:08.283Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:49:10.034721+00:00",
+      "send_dispatch": {
+        "account_id": "marketing-manager",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T154905Z-b40549-marketing-manager\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "marketing-manager",
+        "action": "send-authorized",
+        "attempted_request": {
+          "channel_id": "D0ALEHQ92Q0",
+          "client_msg_id": "1715ab90-fc33-4d93-ab1f-d9a4798cfdda",
+          "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0AKZ78N75F",
+        "bot_user_id": "U0AK4RYDHJT",
+        "channel_id": "D0ALEHQ92Q0",
+        "checked_at": "2026-11-15T15:49:12.985Z",
+        "client_msg_id": "1715ab90-fc33-4d93-ab1f-d9a4798cfdda",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+        "outgoing": {
+          "channel_id": "D0ALEHQ92Q0",
+          "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757753.226869",
+          "user": "U0ABQ4MC1NC"
+        },
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "waiting-for-reply"
+      },
+      "attempted_request": {
+        "channel_id": "D0ALEHQ92Q0",
+        "client_msg_id": "1715ab90-fc33-4d93-ab1f-d9a4798cfdda",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+        "unfurl_links": false,
+        "unfurl_media": false,
+        "user": "U0ABQ4MC1NC"
+      },
+      "outgoing": {
+        "channel_id": "D0ALEHQ92Q0",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757753.226869",
+        "user": "U0ABQ4MC1NC"
+      },
+      "latest_state": {
+        "account_id": "marketing-manager",
+        "action": "read",
+        "attempted_request": {
+          "channel_id": "D0ALEHQ92Q0",
+          "client_msg_id": "1715ab90-fc33-4d93-ab1f-d9a4798cfdda",
+          "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+          "unfurl_links": false,
+          "unfurl_media": false,
+          "user": "U0ABQ4MC1NC"
+        },
+        "bot_id": "B0AKZ78N75F",
+        "bot_user_id": "U0AK4RYDHJT",
+        "channel_id": "D0ALEHQ92Q0",
+        "checked_at": "2026-11-15T15:49:47.487Z",
+        "client_msg_id": "1715ab90-fc33-4d93-ab1f-d9a4798cfdda",
+        "messages_sent": 1,
+        "nonce": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+        "outgoing": {
+          "channel_id": "D0ALEHQ92Q0",
+          "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+          "ts": "1794757753.226869",
+          "user": "U0ABQ4MC1NC"
+        },
+        "read_more_available": false,
+        "real_user_id": "U0ABQ4MC1NC",
+        "replies": [
+          {
+            "bot_id": "B0AKZ78N75F",
+            "contains_nonce": true,
+            "correlation": "request-thread",
+            "text": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+            "thread_ts": "1794757753.226869",
+            "ts": "1794757762.621419",
+            "user": "U0AK4RYDHJT"
+          }
+        ],
+        "state": "correlated-reply-received"
+      },
+      "observations": [
+        {
+          "observed_at": "2026-11-15T15:49:19.677080+00:00",
+          "state": "waiting-for-reply",
+          "replies": []
+        },
+        {
+          "observed_at": "2026-11-15T15:49:29.610914+00:00",
+          "state": "correlated-reply-received",
+          "replies": [
+            {
+              "bot_id": "B0AKZ78N75F",
+              "contains_nonce": true,
+              "correlation": "request-thread",
+              "text": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+              "thread_ts": "1794757753.226869",
+              "ts": "1794757762.621419",
+              "user": "U0AK4RYDHJT"
+            }
+          ]
+        }
+      ],
+      "read_errors": [
+        {
+          "at": "2026-11-15T15:49:56.831256+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:50:04.727594+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:50:12.096962+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:50:19.550390+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:50:27.214597+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:50:34.749113+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:50:42.254538+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:50:49.697038+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:50:57.259911+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:51:05.115187+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:51:12.605828+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:51:20.149420+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:51:27.551036+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:51:34.956020+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:51:42.540215+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:51:50.165897+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:51:58.253417+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:52:05.850380+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        },
+        {
+          "at": "2026-11-15T15:52:13.911192+00:00",
+          "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying."
+        }
+      ],
+      "final_reply": {
+        "bot_id": "B0AKZ78N75F",
+        "contains_nonce": true,
+        "correlation": "request-thread",
+        "text": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+        "thread_ts": "1794757753.226869",
+        "ts": "1794757762.621419",
+        "user": "U0AK4RYDHJT"
+      },
+      "result": "FAIL_NO_EXACT_FINAL_NONCE",
+      "observation_deadline_seconds": 180,
+      "completed_at": "2026-11-15T15:52:18.916937+00:00"
+    },
+    {
+      "account_id": "product-lead-agentpod",
+      "nonce": "migration-slack-20261115T154905Z-b40549-product-lead-agentpod",
+      "validated_route": {
+        "account_id": "product-lead-agentpod",
+        "bot_active": true,
+        "bot_user_id": "U0C9ABK06JC",
+        "channel_id": "D0C8FQUH8CA",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "prepare": {
+        "account_id": "product-lead-agentpod",
+        "action": "prepare",
+        "bot_id": "B0C8KLKUSH2",
+        "bot_user_id": "U0C9ABK06JC",
+        "channel_id": "D0C8FQUH8CA",
+        "checked_at": "2026-11-15T15:49:52.893Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T154905Z-b40549-product-lead-agentpod",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:49:54.709966+00:00",
+      "result": "FAIL_SEND_OR_ROUTE",
+      "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying.",
+      "completed_at": "2026-11-15T15:49:57.160261+00:00",
+      "no_resend_attempted": true
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "nonce": "migration-slack-20261115T154905Z-b40549-product-lead-vibebrowser",
+      "validated_route": {
+        "account_id": "product-lead-vibebrowser",
+        "bot_active": true,
+        "bot_user_id": "U0AKYF1BQF6",
+        "channel_id": "D0AKUT2DJ58",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "result": "FAIL_SEND_OR_ROUTE",
+      "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying.",
+      "completed_at": "2026-11-15T15:49:59.729073+00:00",
+      "no_resend_attempted": true
+    },
+    {
+      "account_id": "software-engineer",
+      "nonce": "migration-slack-20261115T154905Z-b40549-software-engineer",
+      "validated_route": {
+        "account_id": "software-engineer",
+        "bot_active": true,
+        "bot_user_id": "U0AK4QJ90QP",
+        "channel_id": "D0AKGR7SA3F",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "result": "FAIL_SEND_OR_ROUTE",
+      "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying.",
+      "completed_at": "2026-11-15T15:50:02.385098+00:00",
+      "no_resend_attempted": true
+    },
+    {
+      "account_id": "support-engineer",
+      "nonce": "migration-slack-20261115T154905Z-b40549-support-engineer",
+      "validated_route": {
+        "account_id": "support-engineer",
+        "bot_active": true,
+        "bot_user_id": "U0AKE0SAWH1",
+        "channel_id": "D0AKJAG75NJ",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "result": "FAIL_SEND_OR_ROUTE",
+      "error": "Error: JavaScript injection failed: Tab 1033244632 not found. Use list_pages to choose a valid tab before retrying.",
+      "completed_at": "2026-11-15T15:50:05.140957+00:00",
+      "no_resend_attempted": true
+    }
+  ],
+  "completed_at": "2026-11-15T15:52:18.919732+00:00",
+  "exact_nonce_pass_count": 1,
+  "confirmed_outgoing_count": 2
+}

@@ -1,0 +1,64 @@
+{
+  "verified_default_chain": ["openai/gpt-6.1-sol", "opencode-go/deepseek-v4.1-flash", "openrouter/nvidia/nemotron-3.5-super-vl:free"],
+  "verified_model_params_thinking": {"openai/gpt-6.1-sol": "high", "opencode-go/deepseek-v4.1-flash": "max"},
+  "createdAt": "2026-11-15T18:12:30.110959+00:00",
+  "evidence_path": "/home/engineer/.local/state/hermes-migration/cross-provider-fallback-20261115-v3/warm-canary-evidence-2d61c1a0c255915b.json",
+  "canaries": {
+    "go_fallback": {
+      "passed": true,
+      "jobId": "44c886ca-a8d7-4e35-bab8-eb8cabe1a490",
+      "marker": "GO_FALLBACK_CANARY_2d61c1a0c255915b",
+      "cleanup": "removed and verified absent",
+      "settings": {
+        "enabled": false,
+        "session": "isolated",
+        "toolsAllow": [],
+        "delivery": "none",
+        "model": "opencode-go/deepseek-v4.1-flash@opencode-go:default",
+        "fallbacks": [
+          "openrouter/nvidia/nemotron-3.5-super-vl:free"
+        ],
+        "thinking": null
+      },
+      "go429Evidence": "correlated gateway log identifies opencode-go and 429",
+      "run": {
+        "jobId": "44c886ca-a8d7-4e35-bab8-eb8cabe1a490",
+        "runId": "cron-request.b126bee1-950d-4460-b467-d51d4e79f796",
+        "action": "finished",
+        "status": "ok",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "summary": "GO_FALLBACK_CANARY_2d61c1a0c255915b",
+        "deliveryStatus": "not-requested",
+        "runAtMs": 1794766405709
+      }
+    },
+    "gpt_high": {
+      "passed": true,
+      "jobId": "b4c2e1a9-2e19-4b53-b71e-6f797f746674",
+      "marker": "GPT_HIGH_CANARY_2d61c1a0c255915b",
+      "cleanup": "removed and verified absent",
+      "settings": {
+        "enabled": false,
+        "session": "isolated",
+        "toolsAllow": [],
+        "delivery": "none",
+        "model": "openai/gpt-6.1-sol",
+        "fallbacks": null,
+        "thinking": "high"
+      },
+      "go429Evidence": null,
+      "run": {
+        "jobId": "b4c2e1a9-2e19-4b53-b71e-6f797f746674",
+        "runId": "cron-request.2a50dcd3-22df-4afc-8876-208f38fb16f0",
+        "action": "finished",
+        "status": "ok",
+        "provider": "openai",
+        "model": "gpt-6.1-sol",
+        "summary": "GPT_HIGH_CANARY_2d61c1a0c255915b",
+        "deliveryStatus": "not-requested",
+        "runAtMs": 1794766511204
+      }
+    }
+  }
+}

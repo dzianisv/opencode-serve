@@ -1,0 +1,10 @@
+{
+  "page_id": "1033244676",
+  "page_kind": "task-owned tab in retained bundled CLI extension session",
+  "pid": 64871,
+  "socket_path": "/Users/engineer/.local/state/slack-channel-verification/vibe-cli.sock",
+  "cli_module": "/Users/engineer/.npm/_npx/b04e35d74ef75359/node_modules/@vibebrowser/cli/dist/browser-cli.js",
+  "devtools": false,
+  "user_owned_tab_scripted": false,
+  "state": "ready"
+}

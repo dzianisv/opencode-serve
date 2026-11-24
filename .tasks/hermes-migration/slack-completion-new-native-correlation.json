@@ -1,0 +1,246 @@
+{
+  "method": "SQLite mode=ro + PRAGMA query_only=ON; exact nonce search; metadata/hash output only",
+  "scope": "OpenClaw only; no Hermes access",
+  "results": [
+    {
+      "account_id": "product-lead-agentpod",
+      "nonce": "migration-slack-20261115T165111Z-5d446a-product-lead-agentpod",
+      "matching_ingress_metadata": [
+        {
+          "event_id": "Ev0CHQMRRAQ3",
+          "channel_id": "slack",
+          "account_id": "product-lead-agentpod",
+          "status": "claimed",
+          "lane_key": "team:T0AAEBU7831:conversation:D0C8FQUH8CA",
+          "received_at": 1794761479864,
+          "completed_at": null,
+          "failed_reason": null
+        }
+      ],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [],
+      "matching_sessions": [],
+      "matching_plain_transcript_metadata": [],
+      "matched_turn_tool_metadata": [],
+      "matching_delivery_metadata": [],
+      "indexed_user_and_assistant_nonce_match": false
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "nonce": "migration-slack-20261115T165111Z-5d446a-product-lead-vibebrowser",
+      "matching_ingress_metadata": [],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [
+        {
+          "session_id": "baa32458-c9a0-43b6-9f27-9df38e2b7f9b",
+          "message_id": "51c1f3fc-5d3f-4106-97e7-56c297dcf613",
+          "role": "user",
+          "timestamp": 1794761481456.0,
+          "text_exact_nonce": false,
+          "text_sha256": "b88135fbe53c527c3ddb4a3c93f0bc5116f35232689fa985d27c79f676e0e202"
+        },
+        {
+          "session_id": "baa32458-c9a0-43b6-9f27-9df38e2b7f9b",
+          "message_id": "862cb9bb-e4fa-49ae-9357-36b6dd0091ee",
+          "role": "assistant",
+          "timestamp": 1794761495197.0,
+          "text_exact_nonce": true,
+          "text_sha256": "2e1f797869343390b3660ad4a83c0bd697aba5f88a79fb134a6a5d63dfdd0fa4"
+        }
+      ],
+      "matching_sessions": [
+        {
+          "session_id": "baa32458-c9a0-43b6-9f27-9df38e2b7f9b",
+          "session_key": "agent:product-lead-vibebrowser:main",
+          "channel": "slack",
+          "account_id": "product-lead-vibebrowser",
+          "primary_conversation_id": null,
+          "model_provider": "openai",
+          "model": "gpt-6.1-sol",
+          "status": "done",
+          "transcript_updated_at": 1794761495236
+        }
+      ],
+      "matching_plain_transcript_metadata": [
+        {
+          "session_id": "baa32458-c9a0-43b6-9f27-9df38e2b7f9b",
+          "seq": 262,
+          "created_at": 1794761481456,
+          "role": "user",
+          "event_id": "51c1f3fc-5d3f-4106-97e7-56c297dcf613",
+          "provider": null,
+          "model": null,
+          "stop_reason": null
+        },
+        {
+          "session_id": "baa32458-c9a0-43b6-9f27-9df38e2b7f9b",
+          "seq": 265,
+          "created_at": 1794761495197,
+          "role": "assistant",
+          "event_id": "862cb9bb-e4fa-49ae-9357-36b6dd0091ee",
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "stop_reason": "stop"
+        }
+      ],
+      "matched_turn_tool_metadata": [
+        {
+          "session_id": "baa32458-c9a0-43b6-9f27-9df38e2b7f9b",
+          "first_user_seq": 262,
+          "final_assistant_seq": 265,
+          "plain_event_coverage_complete": false,
+          "tool_call_count": 0,
+          "tool_names": [],
+          "tool_result_count": 0
+        }
+      ],
+      "matching_delivery_metadata": [],
+      "indexed_user_and_assistant_nonce_match": true
+    },
+    {
+      "account_id": "software-engineer",
+      "nonce": "migration-slack-20261115T165111Z-5d446a-software-engineer",
+      "matching_ingress_metadata": [],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [
+        {
+          "session_id": "bbc35e9b-0c1d-4238-97ab-eb55515701a9",
+          "message_id": "8941176e-8dd6-4e10-9eb7-18a9282a96d6",
+          "role": "user",
+          "timestamp": 1794761539734.0,
+          "text_exact_nonce": false,
+          "text_sha256": "2fd5fbc458bab434079686251758e31e866013bc925e3fdc994205bbfff2b673"
+        },
+        {
+          "session_id": "bbc35e9b-0c1d-4238-97ab-eb55515701a9",
+          "message_id": "dcce0d41-8f7f-4127-99df-5308da9a08b2",
+          "role": "assistant",
+          "timestamp": 1794761545144.0,
+          "text_exact_nonce": true,
+          "text_sha256": "0c5faf41c6d71d91c4464a89c752b7c6725454c214fad58173d9e99e4d19903a"
+        }
+      ],
+      "matching_sessions": [
+        {
+          "session_id": "bbc35e9b-0c1d-4238-97ab-eb55515701a9",
+          "session_key": "agent:software-engineer:main",
+          "channel": "slack",
+          "account_id": "software-engineer",
+          "primary_conversation_id": null,
+          "model_provider": "openai",
+          "model": "gpt-6.1-sol",
+          "status": "done",
+          "transcript_updated_at": 1794761545211
+        }
+      ],
+      "matching_plain_transcript_metadata": [
+        {
+          "session_id": "bbc35e9b-0c1d-4238-97ab-eb55515701a9",
+          "seq": 1,
+          "created_at": 1794761539734,
+          "role": "user",
+          "event_id": "8941176e-8dd6-4e10-9eb7-18a9282a96d6",
+          "provider": null,
+          "model": null,
+          "stop_reason": null
+        },
+        {
+          "session_id": "bbc35e9b-0c1d-4238-97ab-eb55515701a9",
+          "seq": 6,
+          "created_at": 1794761545144,
+          "role": "assistant",
+          "event_id": "dcce0d41-8f7f-4127-99df-5308da9a08b2",
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "stop_reason": "stop"
+        }
+      ],
+      "matched_turn_tool_metadata": [
+        {
+          "session_id": "bbc35e9b-0c1d-4238-97ab-eb55515701a9",
+          "first_user_seq": 1,
+          "final_assistant_seq": 6,
+          "plain_event_coverage_complete": false,
+          "tool_call_count": 0,
+          "tool_names": [],
+          "tool_result_count": 0
+        }
+      ],
+      "matching_delivery_metadata": [],
+      "indexed_user_and_assistant_nonce_match": true
+    },
+    {
+      "account_id": "support-engineer",
+      "nonce": "migration-slack-20261115T165111Z-5d446a-support-engineer",
+      "matching_ingress_metadata": [],
+      "agent_database_exists": true,
+      "matching_indexed_transcript_metadata": [
+        {
+          "session_id": "6e899759-be44-44f8-99ca-a8b332391297",
+          "message_id": "8e637e07-956c-4e9f-9f18-ab35dd651017",
+          "role": "user",
+          "timestamp": 1794761586763.0,
+          "text_exact_nonce": false,
+          "text_sha256": "b8a60b208cb0c6685548ef3bfb7a8116fd1d162b80eeabe8661a7aebfe3c8754"
+        },
+        {
+          "session_id": "6e899759-be44-44f8-99ca-a8b332391297",
+          "message_id": "8796fbde-4f61-49f3-9de3-16bdf92fe4dd",
+          "role": "assistant",
+          "timestamp": 1794761592419.0,
+          "text_exact_nonce": true,
+          "text_sha256": "3d77abd42365be8291911bd3e337365c1aab912d5886e9a0fec5f4428fa930f7"
+        }
+      ],
+      "matching_sessions": [
+        {
+          "session_id": "6e899759-be44-44f8-99ca-a8b332391297",
+          "session_key": "agent:support-engineer:main",
+          "channel": "slack",
+          "account_id": "support-engineer",
+          "primary_conversation_id": null,
+          "model_provider": "openai",
+          "model": "gpt-6.1-sol",
+          "status": "done",
+          "transcript_updated_at": 1794761592445
+        }
+      ],
+      "matching_plain_transcript_metadata": [
+        {
+          "session_id": "6e899759-be44-44f8-99ca-a8b332391297",
+          "seq": 1,
+          "created_at": 1794761586763,
+          "role": "user",
+          "event_id": "8e637e07-956c-4e9f-9f18-ab35dd651017",
+          "provider": null,
+          "model": null,
+          "stop_reason": null
+        },
+        {
+          "session_id": "6e899759-be44-44f8-99ca-a8b332391297",
+          "seq": 6,
+          "created_at": 1794761592419,
+          "role": "assistant",
+          "event_id": "8796fbde-4f61-49f3-9de3-16bdf92fe4dd",
+          "provider": "openai",
+          "model": "gpt-6.1-sol",
+          "stop_reason": "stop"
+        }
+      ],
+      "matched_turn_tool_metadata": [
+        {
+          "session_id": "6e899759-be44-44f8-99ca-a8b332391297",
+          "first_user_seq": 1,
+          "final_assistant_seq": 6,
+          "plain_event_coverage_complete": false,
+          "tool_call_count": 0,
+          "tool_names": [],
+          "tool_result_count": 0
+        }
+      ],
+      "matching_delivery_metadata": [],
+      "indexed_user_and_assistant_nonce_match": true
+    }
+  ],
+  "unrelated_message_bodies_output": 0
+}

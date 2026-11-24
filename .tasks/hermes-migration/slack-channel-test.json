@@ -1,0 +1,681 @@
+{
+  "kind": "early-diagnostic-baseline-not-final-post-restart-proof",
+  "started_at": "2026-11-15T15:34:04.099033+00:00",
+  "task_page_id": "1033244632",
+  "workspace_id": "T0AAEBU7831",
+  "real_user_id": "U0ABQ4MC1NC",
+  "max_concurrent_bots": 2,
+  "authorized_one_send_per_account": true,
+  "accounts": [
+    {
+      "account_id": "corporate-lawyer",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-corporate-lawyer",
+      "validated_route": {
+        "account_id": "corporate-lawyer",
+        "bot_active": true,
+        "bot_user_id": "U0BNKQD1JP4",
+        "channel_id": "D0BNGB1SSG5",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "prepare": {
+        "account_id": "corporate-lawyer",
+        "action": "prepare",
+        "bot_id": "B0BNMNUQ11P",
+        "bot_user_id": "U0BNKQD1JP4",
+        "channel_id": "D0BNGB1SSG5",
+        "checked_at": "2026-11-15T15:34:13.419Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-corporate-lawyer",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:34:16.306280+00:00",
+      "send_dispatch": {
+        "account_id": "corporate-lawyer",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-corporate-lawyer",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T153408Z-d008c1-corporate-lawyer\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "corporate-lawyer",
+        "action": "send-authorized",
+        "bot_id": "B0BNMNUQ11P",
+        "bot_user_id": "U0BNKQD1JP4",
+        "channel_id": "D0BNGB1SSG5",
+        "checked_at": "2026-11-15T15:34:19.764Z",
+        "client_msg_id": "f698a286-50d4-4f99-a03f-37074c15d200",
+        "do_not_resend": true,
+        "error": "chat.postMessage:restricted_action_read_only_channel",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-corporate-lawyer",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "failed"
+      },
+      "outgoing": null,
+      "result": "FAIL_SEND_OR_ROUTE",
+      "error": "no_confirmed_outgoing_do_not_resend:chat.postMessage:restricted_action_read_only_channel",
+      "completed_at": "2026-11-15T15:34:21.694412+00:00",
+      "no_resend_attempted": true,
+      "attempted_request_nonsecret": {
+        "channel": "D0BNGB1SSG5",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T153408Z-d008c1-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+        "client_msg_id": "f698a286-50d4-4f99-a03f-37074c15d200",
+        "unfurl_links": "false",
+        "unfurl_media": "false"
+      },
+      "request_text_provenance": "Executed helper template plus recorded nonce; no accepted Slack message exists.",
+      "slack_api_error": "restricted_action_read_only_channel",
+      "outgoing_message_id": null,
+      "final_reply": null,
+      "bot_reply_not_observable_reason": "Slack rejected the POST; no accepted outgoing message/thread to poll."
+    },
+    {
+      "account_id": "marketing-manager",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-marketing-manager",
+      "validated_route": {
+        "account_id": "marketing-manager",
+        "bot_active": true,
+        "bot_user_id": "U0AK4RYDHJT",
+        "channel_id": "D0ALEHQ92Q0",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "prepare": {
+        "account_id": "marketing-manager",
+        "action": "prepare",
+        "bot_id": "B0AKZ78N75F",
+        "bot_user_id": "U0AK4RYDHJT",
+        "channel_id": "D0ALEHQ92Q0",
+        "checked_at": "2026-11-15T15:34:13.055Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-marketing-manager",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:34:15.967694+00:00",
+      "send_dispatch": {
+        "account_id": "marketing-manager",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-marketing-manager",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T153408Z-d008c1-marketing-manager\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "marketing-manager",
+        "action": "send-authorized",
+        "bot_id": "B0AKZ78N75F",
+        "bot_user_id": "U0AK4RYDHJT",
+        "channel_id": "D0ALEHQ92Q0",
+        "checked_at": "2026-11-15T15:34:19.514Z",
+        "client_msg_id": "9606edc7-aa44-4c6a-bda5-f46f535043e4",
+        "do_not_resend": true,
+        "error": "chat.postMessage:restricted_action_read_only_channel",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-marketing-manager",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "failed"
+      },
+      "outgoing": null,
+      "result": "FAIL_SEND_OR_ROUTE",
+      "error": "no_confirmed_outgoing_do_not_resend:chat.postMessage:restricted_action_read_only_channel",
+      "completed_at": "2026-11-15T15:34:21.325819+00:00",
+      "no_resend_attempted": true,
+      "attempted_request_nonsecret": {
+        "channel": "D0ALEHQ92Q0",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T153408Z-d008c1-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+        "client_msg_id": "9606edc7-aa44-4c6a-bda5-f46f535043e4",
+        "unfurl_links": "false",
+        "unfurl_media": "false"
+      },
+      "request_text_provenance": "Executed helper template plus recorded nonce; no accepted Slack message exists.",
+      "slack_api_error": "restricted_action_read_only_channel",
+      "outgoing_message_id": null,
+      "final_reply": null,
+      "bot_reply_not_observable_reason": "Slack rejected the POST; no accepted outgoing message/thread to poll."
+    },
+    {
+      "account_id": "product-lead-agentpod",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-agentpod",
+      "validated_route": {
+        "account_id": "product-lead-agentpod",
+        "bot_active": true,
+        "bot_user_id": "U0C9ABK06JC",
+        "channel_id": "D0C8FQUH8CA",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "prepare": {
+        "account_id": "product-lead-agentpod",
+        "action": "prepare",
+        "bot_id": "B0C8KLKUSH2",
+        "bot_user_id": "U0C9ABK06JC",
+        "channel_id": "D0C8FQUH8CA",
+        "checked_at": "2026-11-15T15:34:24.335Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-agentpod",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:34:26.204037+00:00",
+      "send_dispatch": {
+        "account_id": "product-lead-agentpod",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-agentpod",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T153408Z-d008c1-product-lead-agentpod\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "product-lead-agentpod",
+        "action": "send-authorized",
+        "bot_id": "B0C8KLKUSH2",
+        "bot_user_id": "U0C9ABK06JC",
+        "channel_id": "D0C8FQUH8CA",
+        "checked_at": "2026-11-15T15:34:29.683Z",
+        "client_msg_id": "e5cccc88-e2a5-4309-947c-12f788cff06b",
+        "do_not_resend": true,
+        "error": "chat.postMessage:restricted_action_read_only_channel",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-agentpod",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "failed"
+      },
+      "outgoing": null,
+      "result": "FAIL_SEND_OR_ROUTE",
+      "error": "no_confirmed_outgoing_do_not_resend:chat.postMessage:restricted_action_read_only_channel",
+      "completed_at": "2026-11-15T15:34:32.488740+00:00",
+      "no_resend_attempted": true,
+      "attempted_request_nonsecret": {
+        "channel": "D0C8FQUH8CA",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T153408Z-d008c1-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+        "client_msg_id": "e5cccc88-e2a5-4309-947c-12f788cff06b",
+        "unfurl_links": "false",
+        "unfurl_media": "false"
+      },
+      "request_text_provenance": "Executed helper template plus recorded nonce; no accepted Slack message exists.",
+      "slack_api_error": "restricted_action_read_only_channel",
+      "outgoing_message_id": null,
+      "final_reply": null,
+      "bot_reply_not_observable_reason": "Slack rejected the POST; no accepted outgoing message/thread to poll."
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-vibebrowser",
+      "validated_route": {
+        "account_id": "product-lead-vibebrowser",
+        "bot_active": true,
+        "bot_user_id": "U0AKYF1BQF6",
+        "channel_id": "D0AKUT2DJ58",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "prepare": {
+        "account_id": "product-lead-vibebrowser",
+        "action": "prepare",
+        "bot_id": "B0AL7QDAKH7",
+        "bot_user_id": "U0AKYF1BQF6",
+        "channel_id": "D0AKUT2DJ58",
+        "checked_at": "2026-11-15T15:34:24.716Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-vibebrowser",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:34:26.594095+00:00",
+      "send_dispatch": {
+        "account_id": "product-lead-vibebrowser",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-vibebrowser",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T153408Z-d008c1-product-lead-vibebrowser\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "product-lead-vibebrowser",
+        "action": "send-authorized",
+        "bot_id": "B0AL7QDAKH7",
+        "bot_user_id": "U0AKYF1BQF6",
+        "channel_id": "D0AKUT2DJ58",
+        "checked_at": "2026-11-15T15:34:29.836Z",
+        "client_msg_id": "cc513cb2-4289-4178-ac43-1f2bb9b761b2",
+        "do_not_resend": true,
+        "error": "chat.postMessage:restricted_action_read_only_channel",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-vibebrowser",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "failed"
+      },
+      "outgoing": null,
+      "result": "FAIL_SEND_OR_ROUTE",
+      "error": "no_confirmed_outgoing_do_not_resend:chat.postMessage:restricted_action_read_only_channel",
+      "completed_at": "2026-11-15T15:34:32.647546+00:00",
+      "no_resend_attempted": true,
+      "attempted_request_nonsecret": {
+        "channel": "D0AKUT2DJ58",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T153408Z-d008c1-product-lead-vibebrowser. Do not use tools, schedule work, change files, or contact anyone.",
+        "client_msg_id": "cc513cb2-4289-4178-ac43-1f2bb9b761b2",
+        "unfurl_links": "false",
+        "unfurl_media": "false"
+      },
+      "request_text_provenance": "Executed helper template plus recorded nonce; no accepted Slack message exists.",
+      "slack_api_error": "restricted_action_read_only_channel",
+      "outgoing_message_id": null,
+      "final_reply": null,
+      "bot_reply_not_observable_reason": "Slack rejected the POST; no accepted outgoing message/thread to poll."
+    },
+    {
+      "account_id": "software-engineer",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-software-engineer",
+      "validated_route": {
+        "account_id": "software-engineer",
+        "bot_active": true,
+        "bot_user_id": "U0AK4QJ90QP",
+        "channel_id": "D0AKGR7SA3F",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "prepare": {
+        "account_id": "software-engineer",
+        "action": "prepare",
+        "bot_id": "B0ALEG6UD32",
+        "bot_user_id": "U0AK4QJ90QP",
+        "channel_id": "D0AKGR7SA3F",
+        "checked_at": "2026-11-15T15:34:36.076Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-software-engineer",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:34:38.864979+00:00",
+      "send_dispatch": {
+        "account_id": "software-engineer",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-software-engineer",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T153408Z-d008c1-software-engineer\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "software-engineer",
+        "action": "send-authorized",
+        "bot_id": "B0ALEG6UD32",
+        "bot_user_id": "U0AK4QJ90QP",
+        "channel_id": "D0AKGR7SA3F",
+        "checked_at": "2026-11-15T15:34:42.403Z",
+        "client_msg_id": "713759b4-35df-4268-938a-fa595aacef83",
+        "do_not_resend": true,
+        "error": "chat.postMessage:restricted_action_read_only_channel",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-software-engineer",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "failed"
+      },
+      "outgoing": null,
+      "result": "FAIL_SEND_OR_ROUTE",
+      "error": "no_confirmed_outgoing_do_not_resend:chat.postMessage:restricted_action_read_only_channel",
+      "completed_at": "2026-11-15T15:34:45.281636+00:00",
+      "no_resend_attempted": true,
+      "attempted_request_nonsecret": {
+        "channel": "D0AKGR7SA3F",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T153408Z-d008c1-software-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+        "client_msg_id": "713759b4-35df-4268-938a-fa595aacef83",
+        "unfurl_links": "false",
+        "unfurl_media": "false"
+      },
+      "request_text_provenance": "Executed helper template plus recorded nonce; no accepted Slack message exists.",
+      "slack_api_error": "restricted_action_read_only_channel",
+      "outgoing_message_id": null,
+      "final_reply": null,
+      "bot_reply_not_observable_reason": "Slack rejected the POST; no accepted outgoing message/thread to poll."
+    },
+    {
+      "account_id": "support-engineer",
+      "nonce": "migration-slack-20261115T153408Z-d008c1-support-engineer",
+      "validated_route": {
+        "account_id": "support-engineer",
+        "bot_active": true,
+        "bot_user_id": "U0AKE0SAWH1",
+        "channel_id": "D0AKJAG75NJ",
+        "is_im": true,
+        "peer_matches": true
+      },
+      "prepare": {
+        "account_id": "support-engineer",
+        "action": "prepare",
+        "bot_id": "B0AKQ0BLHFE",
+        "bot_user_id": "U0AKE0SAWH1",
+        "channel_id": "D0AKJAG75NJ",
+        "checked_at": "2026-11-15T15:34:36.000Z",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-support-engineer",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "prepared"
+      },
+      "send_dispatched_at": "2026-11-15T15:34:38.935287+00:00",
+      "send_dispatch": {
+        "account_id": "support-engineer",
+        "action": "send-authorized",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-support-engineer",
+        "result_expression": "window.__migrationSlackCanaries[\"migration-slack-20261115T153408Z-d008c1-support-engineer\"]",
+        "state": "started"
+      },
+      "after_send": {
+        "account_id": "support-engineer",
+        "action": "send-authorized",
+        "bot_id": "B0AKQ0BLHFE",
+        "bot_user_id": "U0AKE0SAWH1",
+        "channel_id": "D0AKJAG75NJ",
+        "checked_at": "2026-11-15T15:34:42.401Z",
+        "client_msg_id": "477af4e6-f003-4a67-92d2-7b97f9612efd",
+        "do_not_resend": true,
+        "error": "chat.postMessage:restricted_action_read_only_channel",
+        "messages_sent": 0,
+        "nonce": "migration-slack-20261115T153408Z-d008c1-support-engineer",
+        "real_user_id": "U0ABQ4MC1NC",
+        "state": "failed"
+      },
+      "outgoing": null,
+      "result": "FAIL_SEND_OR_ROUTE",
+      "error": "no_confirmed_outgoing_do_not_resend:chat.postMessage:restricted_action_read_only_channel",
+      "completed_at": "2026-11-15T15:34:45.283075+00:00",
+      "no_resend_attempted": true,
+      "attempted_request_nonsecret": {
+        "channel": "D0AKJAG75NJ",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T153408Z-d008c1-support-engineer. Do not use tools, schedule work, change files, or contact anyone.",
+        "client_msg_id": "477af4e6-f003-4a67-92d2-7b97f9612efd",
+        "unfurl_links": "false",
+        "unfurl_media": "false"
+      },
+      "request_text_provenance": "Executed helper template plus recorded nonce; no accepted Slack message exists.",
+      "slack_api_error": "restricted_action_read_only_channel",
+      "outgoing_message_id": null,
+      "final_reply": null,
+      "bot_reply_not_observable_reason": "Slack rejected the POST; no accepted outgoing message/thread to poll."
+    }
+  ],
+  "completed_at": "2026-11-15T15:34:45.283641+00:00",
+  "exact_nonce_pass_count": 0,
+  "confirmed_outgoing_count": 0,
+  "api_post_attempt_count": 6,
+  "accepted_send_count": 0,
+  "bot_runtime_exercised": false,
+  "failure_stage": "Slack real-user chat.postMessage rejected before inbound delivery",
+  "underlying_restriction_cause": "NOT_DETERMINED: API error is factual; DM/app/workspace policy versus request semantics not distinguished",
+  "slack_readonly_diagnosis": {
+    "checked_at": "2026-11-15T15:35:44.835Z",
+    "messages_sent": 0,
+    "real_user_role_flags": {
+      "deleted": false,
+      "id": "U0ABQ4MC1NC",
+      "is_admin": true,
+      "is_bot": false,
+      "is_owner": true,
+      "is_primary_owner": true,
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "routes": [
+      {
+        "account_id": "software-engineer",
+        "channel_key_names": [
+          "id",
+          "created",
+          "is_org_shared",
+          "is_im",
+          "is_archived",
+          "context_team_id",
+          "updated",
+          "is_frozen",
+          "is_slackbot_channel_enabled",
+          "is_slackbot_channel_eligible",
+          "user",
+          "last_read",
+          "is_open",
+          "priority",
+          "unread_count",
+          "unread_count_display",
+          "properties",
+          "latest"
+        ],
+        "channel_metadata": {
+          "context_team_id": "T0AAEBU7831",
+          "id": "D0AKGR7SA3F",
+          "is_archived": false,
+          "is_frozen": false,
+          "is_im": true,
+          "is_open": true,
+          "user": "U0AK4QJ90QP"
+        },
+        "http": 200,
+        "ok": true
+      },
+      {
+        "account_id": "marketing-manager",
+        "channel_key_names": [
+          "id",
+          "created",
+          "is_org_shared",
+          "is_im",
+          "is_archived",
+          "context_team_id",
+          "updated",
+          "is_frozen",
+          "is_slackbot_channel_enabled",
+          "is_slackbot_channel_eligible",
+          "user",
+          "last_read",
+          "is_open",
+          "priority",
+          "unread_count",
+          "unread_count_display",
+          "latest"
+        ],
+        "channel_metadata": {
+          "context_team_id": "T0AAEBU7831",
+          "id": "D0ALEHQ92Q0",
+          "is_archived": false,
+          "is_frozen": false,
+          "is_im": true,
+          "is_open": false,
+          "user": "U0AK4RYDHJT"
+        },
+        "http": 200,
+        "ok": true
+      },
+      {
+        "account_id": "support-engineer",
+        "channel_key_names": [
+          "id",
+          "created",
+          "is_org_shared",
+          "is_im",
+          "is_archived",
+          "context_team_id",
+          "updated",
+          "is_frozen",
+          "is_slackbot_channel_enabled",
+          "is_slackbot_channel_eligible",
+          "user",
+          "last_read",
+          "is_open",
+          "priority",
+          "unread_count",
+          "unread_count_display",
+          "latest"
+        ],
+        "channel_metadata": {
+          "context_team_id": "T0AAEBU7831",
+          "id": "D0AKJAG75NJ",
+          "is_archived": false,
+          "is_frozen": false,
+          "is_im": true,
+          "is_open": false,
+          "user": "U0AKE0SAWH1"
+        },
+        "http": 200,
+        "ok": true
+      },
+      {
+        "account_id": "product-lead-vibebrowser",
+        "channel_key_names": [
+          "id",
+          "created",
+          "is_org_shared",
+          "is_im",
+          "is_archived",
+          "context_team_id",
+          "updated",
+          "is_frozen",
+          "is_slackbot_channel_enabled",
+          "is_slackbot_channel_eligible",
+          "user",
+          "last_read",
+          "is_open",
+          "priority",
+          "unread_count",
+          "unread_count_display",
+          "latest"
+        ],
+        "channel_metadata": {
+          "context_team_id": "T0AAEBU7831",
+          "id": "D0AKUT2DJ58",
+          "is_archived": false,
+          "is_frozen": false,
+          "is_im": true,
+          "is_open": false,
+          "user": "U0AKYF1BQF6"
+        },
+        "http": 200,
+        "ok": true
+      },
+      {
+        "account_id": "corporate-lawyer",
+        "channel_key_names": [
+          "id",
+          "created",
+          "is_org_shared",
+          "is_im",
+          "is_archived",
+          "context_team_id",
+          "updated",
+          "is_frozen",
+          "is_slackbot_channel_enabled",
+          "is_slackbot_channel_eligible",
+          "user",
+          "last_read",
+          "is_open",
+          "priority",
+          "unread_count",
+          "unread_count_display",
+          "latest"
+        ],
+        "channel_metadata": {
+          "context_team_id": "T0AAEBU7831",
+          "id": "D0BNGB1SSG5",
+          "is_archived": false,
+          "is_frozen": false,
+          "is_im": true,
+          "is_open": true,
+          "user": "U0BNKQD1JP4"
+        },
+        "http": 200,
+        "ok": true
+      },
+      {
+        "account_id": "product-lead-agentpod",
+        "channel_key_names": [
+          "id",
+          "created",
+          "is_org_shared",
+          "is_im",
+          "is_archived",
+          "context_team_id",
+          "updated",
+          "is_frozen",
+          "is_slackbot_channel_enabled",
+          "is_slackbot_channel_eligible",
+          "user",
+          "last_read",
+          "is_open",
+          "priority",
+          "unread_count",
+          "unread_count_display",
+          "properties",
+          "latest"
+        ],
+        "channel_metadata": {
+          "context_team_id": "T0AAEBU7831",
+          "id": "D0C8FQUH8CA",
+          "is_archived": false,
+          "is_frozen": false,
+          "is_im": true,
+          "is_open": true,
+          "user": "U0C9ABK06JC"
+        },
+        "http": 200,
+        "ok": true
+      }
+    ],
+    "state": "complete"
+  },
+  "openclaw_readonly_correlation": {
+    "method": "SQLite URI mode=ro plus PRAGMA query_only=ON; exact nonce searches; metadata-only output",
+    "scope": "OpenClaw only; no Hermes access",
+    "results": [
+      {
+        "account_id": "corporate-lawyer",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-corporate-lawyer",
+        "matching_ingress_metadata": [],
+        "agent_database_exists": true,
+        "matching_indexed_transcript_metadata": [],
+        "matching_plain_transcript_metadata": [],
+        "matching_delivery_metadata": []
+      },
+      {
+        "account_id": "marketing-manager",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-marketing-manager",
+        "matching_ingress_metadata": [],
+        "agent_database_exists": true,
+        "matching_indexed_transcript_metadata": [],
+        "matching_plain_transcript_metadata": [],
+        "matching_delivery_metadata": []
+      },
+      {
+        "account_id": "product-lead-agentpod",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-agentpod",
+        "matching_ingress_metadata": [],
+        "agent_database_exists": true,
+        "matching_indexed_transcript_metadata": [],
+        "matching_plain_transcript_metadata": [],
+        "matching_delivery_metadata": []
+      },
+      {
+        "account_id": "product-lead-vibebrowser",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-product-lead-vibebrowser",
+        "matching_ingress_metadata": [],
+        "agent_database_exists": true,
+        "matching_indexed_transcript_metadata": [],
+        "matching_plain_transcript_metadata": [],
+        "matching_delivery_metadata": []
+      },
+      {
+        "account_id": "software-engineer",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-software-engineer",
+        "matching_ingress_metadata": [],
+        "agent_database_exists": true,
+        "matching_indexed_transcript_metadata": [],
+        "matching_plain_transcript_metadata": [],
+        "matching_delivery_metadata": []
+      },
+      {
+        "account_id": "support-engineer",
+        "nonce": "migration-slack-20261115T153408Z-d008c1-support-engineer",
+        "matching_ingress_metadata": [],
+        "agent_database_exists": true,
+        "matching_indexed_transcript_metadata": [],
+        "matching_plain_transcript_metadata": [],
+        "matching_delivery_metadata": []
+      }
+    ],
+    "unrelated_message_bodies_output": 0
+  }
+}

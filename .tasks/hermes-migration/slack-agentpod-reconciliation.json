@@ -1,0 +1,15 @@
+{
+  "account_id": "product-lead-agentpod",
+  "channel_id": "D0C8FQUH8CA",
+  "checked_at": "2026-11-15T16:48:19.060Z",
+  "history_coverage_complete": true,
+  "history_messages_examined": 0,
+  "history_pages": 1,
+  "messages_sent": 0,
+  "nonce": "migration-slack-20261115T154905Z-b40549-product-lead-agentpod",
+  "real_user_id": "U0ABQ4MC1NC",
+  "replies": [],
+  "requests": [],
+  "state": "complete",
+  "workspace_id": "T0AAEBU7831"
+}

@@ -1,0 +1,49 @@
+{
+  "status": "incomplete_do_not_delete_hermes",
+  "board_archive": "/home/engineer/.local/share/openclaw-board-archive",
+  "board_archive_type": "SQLite online backups and supporting assets, read-only historical snapshot; not a live task dispatcher",
+  "guards": [
+    {
+      "source_id": "b88e6704c4e0",
+      "name": "Disk floor guard",
+      "disposition": "partial_replacement_not_retired",
+      "openclaw_id": "b4dd5dcd-3af5-4a68-acb5-dad34137d44b",
+      "schedule": "every 30m",
+      "counterpart": "Non-destructive 6 GiB floor monitor; reports to original Slack destination",
+      "gap": "Does not self-reclaim. Legacy deletion code can remove user work; no equivalent safe reclamation proved. Scheduler delivery not yet verified."
+    },
+    {
+      "source_id": "dfeee0422eab",
+      "name": "Credential shadow guard",
+      "disposition": "partial_replacement_not_retired",
+      "openclaw_id": "5c045a1c-ae75-47a1-b24a-ab81695942a5",
+      "schedule": "every 120m",
+      "counterpart": "Checks inherited gateway gh auth and VibeBrowser github.env gh auth; never prints tokens",
+      "gap": "Does not cover every agent-specific credential source or prove scheduler runtime environment and delivery."
+    },
+    {
+      "source_id": "7330023db63d",
+      "name": "Kanban workspace guard",
+      "disposition": "partial_replacement_not_retired",
+      "openclaw_id": "679e11d2-8ca8-43bd-825f-260554f0693e",
+      "schedule": "every 120m",
+      "counterpart": "Checks ready/running/scheduled worktree records in the preserved board snapshots and reports missing, inaccessible or VibeWebAgent stub workspaces",
+      "gap": "Snapshot is not a live native task store; this does not guard newly created GitHub/OpenClaw workspaces, and many historical paths still reside under Hermes."
+    }
+  ],
+  "restored_openclaw_jobs": [
+    "167ef677-4747-4916-b309-1608ff38d8e9",
+    "aa69c35f-8c09-45eb-9b76-9ef37d41cca1",
+    "ab6d5c14-2050-4019-bb94-146847eaeaac",
+    "a248489e-e028-4d7b-b524-217afeee4be7"
+  ],
+  "marketing_job": "31c07006-1121-4905-8537-c590c91b4bb6",
+  "restoration_proof": "OpenAI GPT-6.1-sol high no-delivery agent canary succeeded; real CI, Sentry, Chatwoot read-only probes succeeded. Scheduled post-migration runs and delivery are not yet verified.",
+  "blocked": [
+    "X-Sense automation d390da7d-ed69-408b-82b5-c36143553b2a remains Hermes-dependent and belongs to stream B; not edited under the disjoint job-ID instruction.",
+    "76 unfinished board records reference Hermes workspaces: 36 paths exist, 14 are missing, and 26 are inaccessible to engineer. Do not delete source; independently preserve and verify the existing worktrees and Git metadata, then recover missing records as appropriate.",
+    "Only a static snapshot has been copied; native task ownership and evidence of end-to-end X-Sense handoff are not established.",
+    "Host free space was about 2.7 GiB, below 6 GiB floor; source board workspace trees occupy approximately 6.3 GiB.",
+    "The devops port checks native automation failures, CI, Sentry, CWS listing and enabled publish jobs; original CWS email check and self-repair behavior are not yet equivalent."
+  ]
+}

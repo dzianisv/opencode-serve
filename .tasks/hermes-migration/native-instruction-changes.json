@@ -1,0 +1,156 @@
+{
+  "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115",
+  "files_changed": 25,
+  "files": [
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/product-lead-agentpod/AGENTS.md",
+      "before_sha256": "2e4cc496a04d6cc51569fd2a3cb7158f5153731d9e5dc43ec3b303b401effefb",
+      "after_sha256": "b527a5d71eafa6df787ac2721d512d60105e6a19687885f70ee5f077af84691b"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/product-lead-vibebrowser/AGENTS.md",
+      "before_sha256": "edcfa0cdf71e0d0bbf0692c61cbe7c326f9958f9cdfa029e679f6859473709e4",
+      "after_sha256": "4987cec97dfc749b498c43ae052439e4b6c66f74bf3661f2cce069949dbb73c5"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/software-engineer/AGENTS.md",
+      "before_sha256": "f6eb3dbbe2064f6a2cb0d1a519fc81c87686fb5255af8f4f86d153bb6c8278cd",
+      "after_sha256": "586d37c2807f03cf7b2a979118a0fbb2f114d4f2ae762d859a2701faa826d103"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/support-engineer/AGENTS.md",
+      "before_sha256": "075c55f53cf455aae8270434f1dadacbbfd9675240ef225ee98269eec0cd40c1",
+      "after_sha256": "f3ec18e6ad848ae311f10faac15afb556c0f264fb6df18e4914ff446f55bc824"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/corporate-lawyer/AGENTS.md",
+      "before_sha256": "0aa4ae3d4af9385c884f0e4edd7319b413b577daf68a5d3cc81a3475347608f0",
+      "after_sha256": "77084ee9a4282a19a63a9ee0be2a10e88b1ce001ea5978404af683f255359b7f"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/marketing-manager/AGENTS.md",
+      "before_sha256": "0aa4ae3d4af9385c884f0e4edd7319b413b577daf68a5d3cc81a3475347608f0",
+      "after_sha256": "77084ee9a4282a19a63a9ee0be2a10e88b1ce001ea5978404af683f255359b7f"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/alfred/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/alfred/AGENTS.md",
+      "before_sha256": "d4f184f63238d888fea01bf6f2bf1bbc81b28e346bf4a7043e5c871bf7162634",
+      "after_sha256": "00cc3982c1eb1a349d1e4c1da34f5a105f1e9113ad3843be872360546db2f112"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/financial-advisor/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/financial-advisor/AGENTS.md",
+      "before_sha256": "dd9ab8778a1274d3c8c5852f5f02bc3f05d8119c96e877b0d9e7a3e109fceaeb",
+      "after_sha256": "64d5729c6f8bc7155fdd1c90ab374ac3fd580a14e088f0c24931d9fd1d5f54cf"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/swe-architect/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/swe-architect/AGENTS.md",
+      "before_sha256": "dd9ab8778a1274d3c8c5852f5f02bc3f05d8119c96e877b0d9e7a3e109fceaeb",
+      "after_sha256": "64d5729c6f8bc7155fdd1c90ab374ac3fd580a14e088f0c24931d9fd1d5f54cf"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/swe-architect-reviewer/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/swe-architect-reviewer/AGENTS.md",
+      "before_sha256": "dd9ab8778a1274d3c8c5852f5f02bc3f05d8119c96e877b0d9e7a3e109fceaeb",
+      "after_sha256": "64d5729c6f8bc7155fdd1c90ab374ac3fd580a14e088f0c24931d9fd1d5f54cf"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/reviewer/AGENTS.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/reviewer/AGENTS.md",
+      "before_sha256": "dd9ab8778a1274d3c8c5852f5f02bc3f05d8119c96e877b0d9e7a3e109fceaeb",
+      "after_sha256": "64d5729c6f8bc7155fdd1c90ab374ac3fd580a14e088f0c24931d9fd1d5f54cf"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-agentpod/skills/hermes-kanban-delegation/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/product-lead-agentpod/skills/hermes-kanban-delegation/SKILL.md",
+      "before_sha256": "8d1cf3a164bb5b5339ad839bd228a1f216c469af27214e2a8c5578e595883117",
+      "after_sha256": "9104240f5acd5a5df2dd6317b4786f210862c8c384d9a1cba1efea5b0706f6bb"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/skills/hermes-kanban-delegation/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/product-lead-vibebrowser/skills/hermes-kanban-delegation/SKILL.md",
+      "before_sha256": "1a39be91a5ca0321c5f4b5bc462f5fc06d07b71c72f143da44ecf87cd34798f5",
+      "after_sha256": "9104240f5acd5a5df2dd6317b4786f210862c8c384d9a1cba1efea5b0706f6bb"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/skills/hermes-kanban-delegation/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/software-engineer/skills/hermes-kanban-delegation/SKILL.md",
+      "before_sha256": "33a00492a020f408beb5a36a54b6a9a91d26ffa13c215e31ef0f1f7e927f1d2c",
+      "after_sha256": "9104240f5acd5a5df2dd6317b4786f210862c8c384d9a1cba1efea5b0706f6bb"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/skills/hermes-kanban-delegation/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/support-engineer/skills/hermes-kanban-delegation/SKILL.md",
+      "before_sha256": "69d182f12c0e52410f3aef7b6629abe5446373f0ea72febd0d02f7e344dfb2de",
+      "after_sha256": "9104240f5acd5a5df2dd6317b4786f210862c8c384d9a1cba1efea5b0706f6bb"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/skills/hermes-kanban-delegation/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/corporate-lawyer/skills/hermes-kanban-delegation/SKILL.md",
+      "before_sha256": "69d182f12c0e52410f3aef7b6629abe5446373f0ea72febd0d02f7e344dfb2de",
+      "after_sha256": "9104240f5acd5a5df2dd6317b4786f210862c8c384d9a1cba1efea5b0706f6bb"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/skills/hermes-kanban-delegation/SKILL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/marketing-manager/skills/hermes-kanban-delegation/SKILL.md",
+      "before_sha256": "69d182f12c0e52410f3aef7b6629abe5446373f0ea72febd0d02f7e344dfb2de",
+      "after_sha256": "9104240f5acd5a5df2dd6317b4786f210862c8c384d9a1cba1efea5b0706f6bb"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/software-engineer/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/software-engineer/SOUL.md",
+      "before_sha256": "a7a4125eb8626610d162b44334a95a90510c7dee5d1ff9cfda265458cd306d64",
+      "after_sha256": "0c853d91840f1308674e3f347435fa678435b5a13a3c1e3f6a08a778cd7b7333"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/support-engineer/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/support-engineer/SOUL.md",
+      "before_sha256": "31d58fcd49452eec042e4a833636cfbf3d92174225459731a876db18dc37e27b",
+      "after_sha256": "2862a55c4346db5f1f3eb6bf9c325af0aa599c4e31432471931217b5cbe3ab16"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/corporate-lawyer/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/corporate-lawyer/SOUL.md",
+      "before_sha256": "6f6fc0636cc2176f749c4e85be8fad247cabf5cbc41b9e97b9936d5dff84d72c",
+      "after_sha256": "9141864be79c06b255617e470eea7dd52429696ac8a33c96393fcbc0ed4188a9"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/marketing-manager/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/marketing-manager/SOUL.md",
+      "before_sha256": "053c75751a13bedd7f8f6fda71628a13a0948f06dfa23e14a80a6f99ac4ba05c",
+      "after_sha256": "8f437322d5a37fca598f10c23cf1ffbced4aa97b9a67caf0d1a5046138d989a7"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/product-lead-vibebrowser/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/product-lead-vibebrowser/SOUL.md",
+      "before_sha256": "93c084a88e272e2e83cd415ba830d32b1869e4145be348b0c09565f564cafb23",
+      "after_sha256": "b0a83921b6bbb552555934aca216dce8d8b0bcbf62e230f12dc1d0b56987cdab"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/reviewer/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/reviewer/SOUL.md",
+      "before_sha256": "2481715c58d5e4ba3966a694d3fa5b4f039b92a10f139e098c1685404e3f17aa",
+      "after_sha256": "50844d21a7433803fff821eeb96ac747f5f8a37a637c771f48be2f5f5e3867c4"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/swe-architect/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/swe-architect/SOUL.md",
+      "before_sha256": "33a8c7914d018caec0b243aa2f3b77480d7177e89d1f9ccb8e2f655589186225",
+      "after_sha256": "8c14a7070d8fda636c03b9aa2285a48a19320c2eda1c269cd40e3e58c5f56da4"
+    },
+    {
+      "path": "/home/engineer/.openclaw/workspaces/swe-architect-reviewer/SOUL.md",
+      "backup": "/home/engineer/.local/state/hermes-migration/native-instruction-backup-20261115/swe-architect-reviewer/SOUL.md",
+      "before_sha256": "33a8c7914d018caec0b243aa2f3b77480d7177e89d1f9ccb8e2f655589186225",
+      "after_sha256": "8c14a7070d8fda636c03b9aa2285a48a19320c2eda1c269cd40e3e58c5f56da4"
+    }
+  ]
+}

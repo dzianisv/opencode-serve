@@ -1,0 +1,29 @@
+{
+  "account_id": "product-lead-agentpod",
+  "action": "read",
+  "attempted_request": {
+    "channel_id": "D0C8FQUH8CA",
+    "client_msg_id": "68faacde-203c-4e53-adc9-e92f4c7196d9",
+    "text": "Connectivity check only. Reply exactly with migration-slack-20261115T171801Z-97b86b-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+    "unfurl_links": false,
+    "unfurl_media": false,
+    "user": "U0ABQ4MC1NC"
+  },
+  "bot_id": "B0C8KLKUSH2",
+  "bot_user_id": "U0C9ABK06JC",
+  "channel_id": "D0C8FQUH8CA",
+  "checked_at": "2026-11-15T17:44:56.097Z",
+  "client_msg_id": "68faacde-203c-4e53-adc9-e92f4c7196d9",
+  "messages_sent": 1,
+  "nonce": "migration-slack-20261115T171801Z-97b86b-product-lead-agentpod",
+  "outgoing": {
+    "channel_id": "D0C8FQUH8CA",
+    "text": "Connectivity check only. Reply exactly with migration-slack-20261115T171801Z-97b86b-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+    "ts": "1794763091.240819",
+    "user": "U0ABQ4MC1NC"
+  },
+  "read_more_available": false,
+  "real_user_id": "U0ABQ4MC1NC",
+  "replies": [],
+  "state": "waiting-for-reply"
+}

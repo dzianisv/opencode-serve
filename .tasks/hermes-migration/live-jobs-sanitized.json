@@ -1,0 +1,680 @@
+[
+  {
+    "id": "4cf1b1d7-73fd-420b-8e04-04b5128fef65",
+    "name": "Agoda refund escalation monitor",
+    "key": "hermes-migration:67f28f3299f8",
+    "enabled": true,
+    "agent": "alfred",
+    "schedule": {
+      "kind": "cron",
+      "expr": "0 9 * * *",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "default",
+      "threadId": 632861
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": null,
+    "lastError": ""
+  },
+  {
+    "id": "ab6d5c14-2050-4019-bb94-146847eaeaac",
+    "name": "vibebrowser/devops \u2014 owner <@U0AKYF1BQF6>",
+    "key": null,
+    "enabled": true,
+    "agent": "product-lead-vibebrowser",
+    "schedule": {
+      "kind": "every",
+      "everyMs": 1200000,
+      "anchorMs": 1794598456034
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "product-lead-vibebrowser",
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "error",
+    "lastError": "Gateway stopping."
+  },
+  {
+    "id": "b4dd5dcd-3af5-4a68-acb5-dad34137d44b",
+    "name": "Platform disk floor guard \u2014 owner <@U0AKYF1BQF6>",
+    "key": "hermes-migration:b88e6704c4e0",
+    "enabled": true,
+    "agent": "product-lead-vibebrowser",
+    "schedule": {
+      "kind": "every",
+      "everyMs": 1800000,
+      "anchorMs": 1794757586339
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "product-lead-vibebrowser",
+      "threadId": "1794244872.166789"
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "command",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "aa69c35f-8c09-45eb-9b76-9ef37d41cca1",
+    "name": "vibebrowser/support \u2014 owner <@U0AKYF1BQF6>",
+    "key": null,
+    "enabled": true,
+    "agent": "product-lead-vibebrowser",
+    "schedule": {
+      "kind": "every",
+      "everyMs": 900000,
+      "anchorMs": 1794598484932
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "product-lead-vibebrowser",
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "a248489e-e028-4d7b-b524-217afeee4be7",
+    "name": "VibeBrowser triage (mention-triggered) \u2014 owner <@U0AKYF1BQF6>",
+    "key": "triage:vibebrowser:mention",
+    "enabled": true,
+    "agent": "product-lead-vibebrowser",
+    "schedule": {
+      "kind": "every",
+      "everyMs": 3600000,
+      "anchorMs": 1794590470092
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "product-lead-vibebrowser",
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "37be6fc5-d3fb-4a3f-838c-2788069f27bb",
+    "name": "E2E Prod quota watch \u2014 owner <@U0AKYF1BQF6>",
+    "key": null,
+    "enabled": true,
+    "agent": "product-lead-vibebrowser",
+    "schedule": {
+      "kind": "every",
+      "everyMs": 3600000,
+      "anchorMs": 1794590465753
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "product-lead-vibebrowser",
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "command",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "167ef677-4747-4916-b309-1608ff38d8e9",
+    "name": "vibebrowser/em \u2014 owner <@U0AKYF1BQF6>",
+    "key": null,
+    "enabled": true,
+    "agent": "product-lead-vibebrowser",
+    "schedule": {
+      "kind": "every",
+      "everyMs": 6120000,
+      "anchorMs": 1794598471037
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "product-lead-vibebrowser",
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "error",
+    "lastError": "\u26a0\ufe0f The AI service needs a short break. Please try again in a few minutes. | 429"
+  },
+  {
+    "id": "1a2c68ea-6354-4b59-b406-1fbfb8c751de",
+    "name": "heartbeat-product-lead-agentpod",
+    "key": "heartbeat:product-lead-agentpod",
+    "enabled": true,
+    "agent": "product-lead-agentpod",
+    "schedule": {
+      "kind": "every",
+      "everyMs": 1800000,
+      "anchorMs": 200965
+    },
+    "delivery": {
+      "mode": null,
+      "channel": null,
+      "accountId": null,
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "heartbeat",
+    "lastStatus": "skipped",
+    "lastError": "heartbeat skipped: cron-in-progress"
+  },
+  {
+    "id": "5c045a1c-ae75-47a1-b24a-ab81695942a5",
+    "name": "Platform credential shadow guard \u2014 owner <@U0AKYF1BQF6>",
+    "key": "hermes-migration:dfeee0422eab",
+    "enabled": true,
+    "agent": "product-lead-vibebrowser",
+    "schedule": {
+      "kind": "every",
+      "everyMs": 7200000,
+      "anchorMs": 1794757596820
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "product-lead-vibebrowser",
+      "threadId": "1791789833.942019"
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "command",
+    "lastStatus": null,
+    "lastError": ""
+  },
+  {
+    "id": "679e11d2-8ca8-43bd-825f-260554f0693e",
+    "name": "Platform workspace guard \u2014 owner <@U0AKYF1BQF6>",
+    "key": "hermes-migration:7330023db63d",
+    "enabled": true,
+    "agent": "product-lead-vibebrowser",
+    "schedule": {
+      "kind": "every",
+      "everyMs": 7200000,
+      "anchorMs": 1794757608298
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "product-lead-vibebrowser",
+      "threadId": "1791789833.942019"
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "command",
+    "lastStatus": null,
+    "lastError": ""
+  },
+  {
+    "id": "34213a6c-8398-4a69-8334-791b3222e00e",
+    "name": "Memory Dreaming Promotion",
+    "key": "memory-core:memory-dreaming-promotion",
+    "enabled": true,
+    "agent": "product-lead-agentpod",
+    "schedule": {
+      "kind": "cron",
+      "expr": "0 3 * * *"
+    },
+    "delivery": {
+      "mode": "none",
+      "channel": null,
+      "accountId": null,
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "d7ef9dfc-9f0b-4b51-8170-2dbeb2e8adf0",
+    "name": "mkt price alerts check (TSM tranches / GOOG stop)",
+    "key": "hermes-migration:8477068304b0",
+    "enabled": true,
+    "agent": "financial-advisor",
+    "schedule": {
+      "kind": "cron",
+      "expr": "*/15 6-13 * * 1-5",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "financial-advisor",
+      "threadId": 690257
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "command",
+    "lastStatus": null,
+    "lastError": ""
+  },
+  {
+    "id": "e26ad9ef-9511-496e-8c3a-8007acac48b4",
+    "name": "Crypto Daily \u2014 6-school panel brief + @CryptoAiInvestor publish",
+    "key": "hermes-migration:52abbbcae041",
+    "enabled": true,
+    "agent": "financial-advisor",
+    "schedule": {
+      "kind": "cron",
+      "expr": "30 7 * * *",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "none",
+      "channel": "last",
+      "accountId": null,
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": null,
+    "lastError": ""
+  },
+  {
+    "id": "6079c2b4-f869-45b3-8fd5-66cb503a03fb",
+    "name": "Weekly portfolio panel (stocks-advisor)",
+    "key": "hermes-migration:3fef6f8a4782",
+    "enabled": true,
+    "agent": "financial-advisor",
+    "schedule": {
+      "kind": "cron",
+      "expr": "0 8 * * 1",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "financial-advisor",
+      "threadId": 612556
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": null,
+    "lastError": ""
+  },
+  {
+    "id": "d390da7d-ed69-408b-82b5-c36143553b2a",
+    "name": "X-Sense daily log audit",
+    "key": "hermes-migration:818f36264fd5",
+    "enabled": true,
+    "agent": "alfred",
+    "schedule": {
+      "kind": "cron",
+      "expr": "30 8 * * *",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "default",
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "error",
+    "lastError": "Automation has no recorded inference account. Explicitly select its account with a model@profile update before running it."
+  },
+  {
+    "id": "31c07006-1121-4905-8537-c590c91b4bb6",
+    "name": "vibebrowser/marketing \u2014 owner <@U0AKYF1BQF6>",
+    "key": null,
+    "enabled": true,
+    "agent": "product-lead-vibebrowser",
+    "schedule": {
+      "kind": "cron",
+      "expr": "0 9 * * 1",
+      "tz": "America/Los_Angeles"
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "product-lead-vibebrowser",
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "7a2c857d-e83f-425a-8fd9-91f079ea8084",
+    "name": "N-400 tracker (Seattle/Miami/NYC/SF)",
+    "key": "hermes-migration:a5a913c3cada",
+    "enabled": true,
+    "agent": "alfred",
+    "schedule": {
+      "kind": "cron",
+      "expr": "0 9 * * 1",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "default",
+      "threadId": 627409
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": null,
+    "lastError": ""
+  },
+  {
+    "id": "92178298-c906-41d7-96a5-3e09da3a7f1f",
+    "name": "SF traffic citation check (WA DL)",
+    "key": "hermes-migration:469f77e4b702",
+    "enabled": true,
+    "agent": "alfred",
+    "schedule": {
+      "kind": "cron",
+      "expr": "0 9 * * *",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "default",
+      "threadId": 700857
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "command",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "c1744aef-d010-4e88-b5e8-7bd3dcd69d1a",
+    "name": "EVA refund daily check",
+    "key": "hermes-migration:d7337276beb8",
+    "enabled": true,
+    "agent": "alfred",
+    "schedule": {
+      "kind": "cron",
+      "expr": "0 9 * * *",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "default",
+      "threadId": 725817
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "4b00eeea-59b8-4799-8cbd-12217f6de889",
+    "name": "Weekly TSLA + ROBO review",
+    "key": "hermes-migration:9efccbd54211",
+    "enabled": true,
+    "agent": "alfred",
+    "schedule": {
+      "kind": "cron",
+      "expr": "15 17 * * 1",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "default",
+      "threadId": 632546
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": null,
+    "lastError": ""
+  },
+  {
+    "id": "47a3aa29-2201-4931-8d56-116db0880ddb",
+    "name": "migration scheduler canary financial-advisor",
+    "key": "migration-rehearsal:financial-advisor:20261115",
+    "enabled": true,
+    "agent": "financial-advisor",
+    "schedule": {
+      "kind": "at",
+      "at": "2026-11-22T17:11:41.939Z"
+    },
+    "delivery": {
+      "mode": "none",
+      "channel": "last",
+      "accountId": null,
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "6cfade55-3768-44fe-ae2d-97e6eaf9c717",
+    "name": "Estimated tax T-7 reminder",
+    "key": "hermes-migration:c97a23972c95",
+    "enabled": true,
+    "agent": "alfred",
+    "schedule": {
+      "kind": "cron",
+      "expr": "0 9 8 1,4,6,9 *",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "default",
+      "threadId": 625994
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": null,
+    "lastError": ""
+  },
+  {
+    "id": "cd0ac657-b70b-4f81-bfd8-e4f9434405c5",
+    "name": "Estimated tax T-1 final reminder",
+    "key": "hermes-migration:37e6a50d809e",
+    "enabled": true,
+    "agent": "alfred",
+    "schedule": {
+      "kind": "cron",
+      "expr": "0 10 14 1,4,6,9 *",
+      "tz": "America/Los_Angeles",
+      "staggerMs": 0
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "default",
+      "threadId": 625994
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": null,
+    "lastError": ""
+  },
+  {
+    "id": "07eae0e1-d2cf-4299-b155-0498c1ff5e34",
+    "name": "migration delivery proof financial-advisor",
+    "key": "migration-delivery-proof:financial-advisor:20261115",
+    "enabled": false,
+    "agent": "financial-advisor",
+    "schedule": {
+      "kind": "at",
+      "at": "2026-11-22T17:05:59.016Z"
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "financial-advisor",
+      "threadId": 690257
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "command",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "1def2ef7-6b48-4363-beb6-721e34bbf538",
+    "name": "migration delivery proof alfred",
+    "key": "migration-delivery-proof:alfred:20261115",
+    "enabled": false,
+    "agent": "alfred",
+    "schedule": {
+      "kind": "at",
+      "at": "2026-11-22T17:05:17.089Z"
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "telegram",
+      "accountId": "default",
+      "threadId": 625994
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "command",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "32e0478a-82ea-420b-ba11-f39cc2f5bbe7",
+    "name": "migration scheduler no-effect canary",
+    "key": "migration-rehearsal:alfred-no-effects-20261115",
+    "enabled": false,
+    "agent": "alfred",
+    "schedule": {
+      "kind": "at",
+      "at": "2026-11-22T17:04:48.389Z"
+    },
+    "delivery": {
+      "mode": "none",
+      "channel": "last",
+      "accountId": null,
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "52bd1b50-c4cb-426e-8db8-a40bf8d45e46",
+    "name": "vibebrowser/acp consuming lane",
+    "key": null,
+    "enabled": false,
+    "agent": "product-lead-vibebrowser",
+    "schedule": {
+      "kind": "every",
+      "everyMs": 21600000,
+      "anchorMs": 1794598492678
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "product-lead-vibebrowser",
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "agentTurn",
+    "lastStatus": "ok",
+    "lastError": ""
+  },
+  {
+    "id": "5320ce89-d504-4394-9bdc-e1b5698a7a92",
+    "name": "paperclip pg bloat guard",
+    "key": null,
+    "enabled": false,
+    "agent": "software-engineer",
+    "schedule": {
+      "kind": "cron",
+      "expr": "0 7 * * *",
+      "tz": "America/Los_Angeles"
+    },
+    "delivery": {
+      "mode": "announce",
+      "channel": "slack",
+      "accountId": "software-engineer",
+      "threadId": null
+    },
+    "model": null,
+    "fallbacks": null,
+    "thinking": null,
+    "kind": "command",
+    "lastStatus": null,
+    "lastError": ""
+  }
+]

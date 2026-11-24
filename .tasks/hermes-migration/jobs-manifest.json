@@ -1,0 +1,1016 @@
+{
+  "source_jobs": [
+    {
+      "profile": "alfred",
+      "id": "a59cbeaae2f6",
+      "name": "Agoda duplicate booking refund chat",
+      "enabled": false,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 30,
+        "display": "every 30m"
+      },
+      "source_prompt_sha256": "a0080635912491501a499be8f47a14c7fe011bcb4d240bbc2c8c96479e822ac1",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "origin",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "c97a23972c95",
+      "name": "Estimated tax T-7 reminder",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 8 1,4,6,9 *",
+        "display": "0 9 8 1,4,6,9 *"
+      },
+      "source_prompt_sha256": "362496df98e3092d1e8b100287e71894b3f58a5af966174f1d2b6149432276eb",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": null
+    },
+    {
+      "profile": "alfred",
+      "id": "37e6a50d809e",
+      "name": "Estimated tax T-1 final reminder",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 14 1,4,6,9 *",
+        "display": "0 10 14 1,4,6,9 *"
+      },
+      "source_prompt_sha256": "3a8c6ff83eea640fec612620ce716893e1b9f13dddfdec7de10fe61da4f24786",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "error"
+    },
+    {
+      "profile": "alfred",
+      "id": "a5a913c3cada",
+      "name": "N-400 tracker (Seattle/Miami/NYC/SF)",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * 1",
+        "display": "0 9 * * 1"
+      },
+      "source_prompt_sha256": "6b7c773c2aaa18aef9bcc6d0c78fcb444f39671186c0051750fa2cd6186716bf",
+      "skills": [],
+      "script": "uscis_n400.sh",
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "008ea3f99fa3",
+      "name": "TrustedHousesitters \u2014 SF Tech Week 2026",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "display": "0 9 * * *"
+      },
+      "source_prompt_sha256": "2f3f72754e8f3ad0a07aa7fec01dd4e542633e1fee328e5a41ef70360f0c1749",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "error"
+    },
+    {
+      "profile": "alfred",
+      "id": "d5f3dde517db",
+      "name": "AgentPod daily 24h delta",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 7 * * *",
+        "display": "0 7 * * *"
+      },
+      "source_prompt_sha256": "00353cec60866a272ced5afdafc2f2e20e5d59a63240345188e572d2f67ae579",
+      "skills": [
+        "monitoring-signal-integrity"
+      ],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "2c4433e92c62",
+      "name": "Weekday stock screen \u2014 TSLA/GOOG/BTC/PLTR/SPCX/INTC/TSM/ASML/AMAT",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "15 17 * * 1-5",
+        "display": "15 17 * * 1-5"
+      },
+      "source_prompt_sha256": "699eb04d8f13956ad53f2e650fee4184902e0c191f5c447ddf790676d00bfc8a",
+      "skills": [
+        "stocks-advisor-fast",
+        "web-news-research"
+      ],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "delivery_queued"
+    },
+    {
+      "profile": "alfred",
+      "id": "67f28f3299f8",
+      "name": "Agoda refund escalation monitor",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "display": "0 9 * * *"
+      },
+      "source_prompt_sha256": "c937ea426ecd0b278fa8e6832a17b6ec3eb9939fa74f1561653f3403568d0e73",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "error"
+    },
+    {
+      "profile": "alfred",
+      "id": "7b9cc4c3e90b",
+      "name": "Daily iPhone 15 Pro local hunt \u2014 Facebook + Craigslist [DISABLED by user \u2014 iPhone search task moved off Hermes]",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 6 * * *",
+        "display": "30 6 * * *"
+      },
+      "source_prompt_sha256": "ebcb0a1d647cd3b15b0c15b0d586e4229b46b8b6dc802b0d51c5a19e6a471eb6",
+      "skills": [
+        "active-browser-control",
+        "product-price-monitor"
+      ],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "error"
+    },
+    {
+      "profile": "alfred",
+      "id": "3aed87d17fa5",
+      "name": "Daily moderate-portfolio review",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 17 * * 1-5",
+        "display": "30 17 * * 1-5"
+      },
+      "source_prompt_sha256": "b08af89474e03ff94000be76138cf38a0495f054e07c1f50025c8156a07a8deb",
+      "skills": [
+        "stocks-advisor-fast",
+        "web-news-research"
+      ],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "998336ad32ed",
+      "name": "daily-craigslist-apartment-reply-check",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "display": "0 9 * * *"
+      },
+      "source_prompt_sha256": "30c5e3562dce22882c3ad914e7c2e8c0c9323cc6a3b2094c1ceb869942544339",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "error"
+    },
+    {
+      "profile": "alfred",
+      "id": "e599c70c4d7c",
+      "name": "Hermes config git backup",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 3 * * *",
+        "display": "0 3 * * *"
+      },
+      "source_prompt_sha256": "a504297fe04d959d412fe2aff0cc23d766c0ebb5ddb54ef264e17b52637f355d",
+      "skills": [],
+      "script": "backup-hermes-config.sh",
+      "no_agent": true,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "f55e9d6c8940",
+      "name": "Agent supervisor: goal loop + heartbeats + idle sessions (hourly)",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 * * * *",
+        "display": "0 * * * *"
+      },
+      "source_prompt_sha256": "583bb70b37c03f9ea23ea57679fe623cfac69d148ffadfd687df99c1f2370482",
+      "skills": [
+        "telegram-cli"
+      ],
+      "script": "agent_session_audit.py",
+      "no_agent": false,
+      "delivery_kind": "origin",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "935dfc7c05bc",
+      "name": "Heartbeat guard (auto-repair session_switch breakage)",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "*/15 * * * *",
+        "display": "*/15 * * * *"
+      },
+      "source_prompt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "skills": [],
+      "script": "heartbeat_guard.sh",
+      "no_agent": true,
+      "delivery_kind": "origin",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "469f77e4b702",
+      "name": "SF traffic citation check (WA DL)",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "display": "0 9 * * *"
+      },
+      "source_prompt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "skills": [],
+      "script": "sf_citation_check_cron3.sh",
+      "no_agent": true,
+      "delivery_kind": "origin",
+      "origin_platform": "telegram",
+      "last_status": "error"
+    },
+    {
+      "profile": "alfred",
+      "id": "e12e64c43bf6",
+      "name": "Substack: publish next Hermes-series post (weekly)",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * 5",
+        "display": "every friday 9am"
+      },
+      "source_prompt_sha256": "01354eb52a01f90cd1e14c3b654bc55f7d712933cae22364c1f97ccfbc2cf77b",
+      "skills": [],
+      "script": "substack_publish.py",
+      "no_agent": false,
+      "delivery_kind": "origin",
+      "origin_platform": "telegram",
+      "last_status": null
+    },
+    {
+      "profile": "alfred",
+      "id": "4fd00aba65a6",
+      "name": "SRS Acquiom reply watch (Point Wild $40,994.40)",
+      "enabled": false,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 120,
+        "display": "every 120m"
+      },
+      "source_prompt_sha256": "ffae17119b6f4260cc9fd2d04aee30964894e11d9336ab257526b537c71dadb2",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "968c0f3580d9",
+      "name": "Goal-loop invariant probe (script-gated)",
+      "enabled": false,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 10,
+        "display": "every 10m"
+      },
+      "source_prompt_sha256": "0dcd392b09b4b9627e82af9f46b8631cf11b6491071651a2dbb1e374937fb9db",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "71c08e246a40",
+      "name": "host-watchdog-cp-db-restore-drill",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "17 7 * * *",
+        "display": "17 7 * * *"
+      },
+      "source_prompt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "skills": [],
+      "script": "cp-db-restore-drill-watchdog.sh",
+      "no_agent": true,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "d8ed649fc818",
+      "name": "Bounded Hermes fleet and task-flow verification",
+      "enabled": false,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 10,
+        "display": "every 10m"
+      },
+      "source_prompt_sha256": "3f8b5be7f60eadfd48498d2273a35e31807330a9b54d96d9719261fd2e604400",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "d7337276beb8",
+      "name": "EVA refund daily check",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "display": "every day at 9am"
+      },
+      "source_prompt_sha256": "d456f127527b1846905f311d2f9569bd279f50764cd901e2bb4738b2a1b575fd",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "origin",
+      "origin_platform": "telegram",
+      "last_status": "error"
+    },
+    {
+      "profile": "alfred",
+      "id": "9efccbd54211",
+      "name": "Weekly TSLA + ROBO review",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "15 17 * * 1",
+        "display": "15 17 * * 1"
+      },
+      "source_prompt_sha256": "6935d030f23eef302ac8f7d0c5eb908c63193a9849165191764c917b35969119",
+      "skills": [
+        "stocks-advisor-fast",
+        "web-news-research"
+      ],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "ok"
+    },
+    {
+      "profile": "alfred",
+      "id": "818f36264fd5",
+      "name": "X-Sense daily log audit",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 8 * * *",
+        "display": "30 8 * * *"
+      },
+      "source_prompt_sha256": "414e98ba528f467ac30811a6f93621fcb58763ed2a318cd0ed2307232c144f82",
+      "skills": [],
+      "script": "xsense_daily_audit.py",
+      "no_agent": false,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "error"
+    },
+    {
+      "profile": "financial-advisor",
+      "id": "52abbbcae041",
+      "name": "Crypto Daily \u2014 6-school panel brief + @CryptoAiInvestor publish",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 7 * * *",
+        "display": "every day at 07:30"
+      },
+      "source_prompt_sha256": "4099f30c57c9f6a35a8217e3bb2620a92e678c91e95cb28e07c7e4bc2e25abb0",
+      "skills": [
+        "crypto-daily",
+        "analyse-technical",
+        "crypto-advisor",
+        "read-news",
+        "skeptic"
+      ],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "bot-chat",
+      "origin_platform": "telegram",
+      "last_status": "error"
+    },
+    {
+      "profile": "financial-advisor",
+      "id": "3fef6f8a4782",
+      "name": "Weekly portfolio panel (stocks-advisor)",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 8 * * 1",
+        "display": "every monday 8am"
+      },
+      "source_prompt_sha256": "824f646e9eab921e53cb3504bccac5650e003f500ce8a05c2f7bd55d36d72f28",
+      "skills": [
+        "stocks-advisor"
+      ],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "origin",
+      "origin_platform": "telegram",
+      "last_status": "delivery_failed"
+    },
+    {
+      "profile": "financial-advisor",
+      "id": "8477068304b0",
+      "name": "mkt price alerts check (TSM tranches / GOOG stop)",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "*/15 6-13 * * 1-5",
+        "display": "*/15 6-13 * * 1-5"
+      },
+      "source_prompt_sha256": "a3e4cb02ccd1d529a20faf852762c3cd8a00895e7e8d5d5e47a80fd879341b77",
+      "skills": [],
+      "script": "mkt_action.py",
+      "no_agent": true,
+      "delivery_kind": "telegram",
+      "origin_platform": "telegram",
+      "last_status": "error"
+    },
+    {
+      "profile": "product-lead-vibebrowser",
+      "id": "b88e6704c4e0",
+      "name": "Disk floor guard (Linux, self-reclaiming)",
+      "enabled": true,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 30,
+        "display": "every 30m"
+      },
+      "source_prompt_sha256": "e50bee2371428c5ca5baa52fb66e8e3c5dff742b7f08e6fb67d4bb967ee8804e",
+      "skills": [],
+      "script": "disk-floor-guard-linux.sh",
+      "no_agent": true,
+      "delivery_kind": "origin",
+      "origin_platform": "slack",
+      "last_status": "error"
+    },
+    {
+      "profile": "product-lead-vibebrowser",
+      "id": "dfeee0422eab",
+      "name": "Credential shadow guard (worker gh auth)",
+      "enabled": true,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 120,
+        "display": "every 120m"
+      },
+      "source_prompt_sha256": "2b8c9dfc4a1e58e780256bb9d9f86bd9e3b961c7d8e84e96510c90335fb525c8",
+      "skills": [],
+      "script": "gh_token_shadow_guard.py",
+      "no_agent": true,
+      "delivery_kind": "origin",
+      "origin_platform": "slack",
+      "last_status": "error"
+    },
+    {
+      "profile": "product-lead-vibebrowser",
+      "id": "7330023db63d",
+      "name": "Kanban workspace stub guard",
+      "enabled": true,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 120,
+        "display": "every 120m"
+      },
+      "source_prompt_sha256": "afff4effe397810b47ef1a1fa285fc02e0d3f07880be9888eae20472c64ab43b",
+      "skills": [],
+      "script": "kanban_workspace_stub_guard.py",
+      "no_agent": true,
+      "delivery_kind": "origin",
+      "origin_platform": "slack",
+      "last_status": "error"
+    },
+    {
+      "profile": "product-lead-vibebrowser",
+      "id": "78125e82f3fa",
+      "name": "harness-diag",
+      "enabled": false,
+      "schedule": {
+        "kind": "once",
+        "run_at": "2026-11-11T12:01:38.925567-08:00",
+        "display": "once in 1m"
+      },
+      "source_prompt_sha256": "5276c9ec07fba6744e0a34a46e6777162b9707bb3fd17818067e0e8184f88ee0",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "origin",
+      "origin_platform": "slack",
+      "last_status": "error"
+    },
+    {
+      "profile": "product-lead-vibebrowser",
+      "id": "b8d43d693f67",
+      "name": "hermes-pm-repair",
+      "enabled": false,
+      "schedule": {
+        "kind": "once",
+        "run_at": "2026-11-11T12:07:33.230438-08:00",
+        "display": "once in 1m"
+      },
+      "source_prompt_sha256": "20afdd5de144cb70e8d1d91b3913007d90659b0469dae65dfc22044821de1a75",
+      "skills": [],
+      "script": null,
+      "no_agent": false,
+      "delivery_kind": "local",
+      "origin_platform": "slack",
+      "last_status": "error"
+    },
+    {
+      "profile": "software-engineer",
+      "id": "7cd5a7f20660",
+      "name": "org-actions-storage-stopgap",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "*/3 * * * *",
+        "display": "*/3 * * * *"
+      },
+      "source_prompt_sha256": "e754d3fb8506287cabbb4a22ee9e8281de9a22f81a7a59be29e1fee694b5cc3e",
+      "skills": [],
+      "script": "actions-storage-prune.sh",
+      "no_agent": true,
+      "delivery_kind": "local",
+      "origin_platform": null,
+      "last_status": "ok"
+    }
+  ],
+  "migrated_jobs": [
+    {
+      "id": "d390da7d-ed69-408b-82b5-c36143553b2a",
+      "name": "X-Sense daily log audit",
+      "enabled": true,
+      "agent": "alfred",
+      "status": null,
+      "auto_disabled": false,
+      "declaration_key": "hermes-migration:818f36264fd5",
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 8 * * *",
+        "tz": "America/Los_Angeles",
+        "staggerMs": 0
+      },
+      "next_run_ms": 1794760200000,
+      "delivery_channel": "telegram",
+      "delivery_account": "default",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "92178298-c906-41d7-96a5-3e09da3a7f1f",
+      "name": "SF traffic citation check (WA DL)",
+      "enabled": true,
+      "agent": "alfred",
+      "status": null,
+      "auto_disabled": false,
+      "declaration_key": "hermes-migration:469f77e4b702",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "tz": "America/Los_Angeles",
+        "staggerMs": 0
+      },
+      "next_run_ms": 1794762000000,
+      "delivery_channel": "telegram",
+      "delivery_account": "default",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "c1744aef-d010-4e88-b5e8-7bd3dcd69d1a",
+      "name": "EVA refund daily check",
+      "enabled": true,
+      "agent": "alfred",
+      "status": null,
+      "auto_disabled": false,
+      "declaration_key": "hermes-migration:d7337276beb8",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "tz": "America/Los_Angeles",
+        "staggerMs": 0
+      },
+      "next_run_ms": 1794762000000,
+      "delivery_channel": "telegram",
+      "delivery_account": "default",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "d7ef9dfc-9f0b-4b51-8170-2dbeb2e8adf0",
+      "name": "mkt price alerts check (TSM tranches / GOOG stop)",
+      "enabled": true,
+      "agent": "financial-advisor",
+      "status": null,
+      "auto_disabled": false,
+      "declaration_key": "hermes-migration:8477068304b0",
+      "schedule": {
+        "kind": "cron",
+        "expr": "*/15 6-13 * * 1-5",
+        "tz": "America/Los_Angeles",
+        "staggerMs": 0
+      },
+      "next_run_ms": 1794837600000,
+      "delivery_channel": "telegram",
+      "delivery_account": "financial-advisor",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "7a2c857d-e83f-425a-8fd9-91f079ea8084",
+      "name": "N-400 tracker (Seattle/Miami/NYC/SF)",
+      "enabled": true,
+      "agent": "alfred",
+      "status": null,
+      "auto_disabled": false,
+      "declaration_key": "hermes-migration:a5a913c3cada",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * 1",
+        "tz": "America/Los_Angeles",
+        "staggerMs": 0
+      },
+      "next_run_ms": 1794848400000,
+      "delivery_channel": "telegram",
+      "delivery_account": "default",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "4b00eeea-59b8-4799-8cbd-12217f6de889",
+      "name": "Weekly TSLA + ROBO review",
+      "enabled": true,
+      "agent": "alfred",
+      "status": null,
+      "auto_disabled": false,
+      "declaration_key": "hermes-migration:9efccbd54211",
+      "schedule": {
+        "kind": "cron",
+        "expr": "15 17 * * 1",
+        "tz": "America/Los_Angeles",
+        "staggerMs": 0
+      },
+      "next_run_ms": 1794878100000,
+      "delivery_channel": "telegram",
+      "delivery_account": "default",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "6cfade55-3768-44fe-ae2d-97e6eaf9c717",
+      "name": "Estimated tax T-7 reminder",
+      "enabled": true,
+      "agent": "alfred",
+      "status": null,
+      "auto_disabled": false,
+      "declaration_key": "hermes-migration:c97a23972c95",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 8 1,4,6,9 *",
+        "tz": "America/Los_Angeles",
+        "staggerMs": 0
+      },
+      "next_run_ms": 1799427600000,
+      "delivery_channel": "telegram",
+      "delivery_account": "default",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "cd0ac657-b70b-4f81-bfd8-e4f9434405c5",
+      "name": "Estimated tax T-1 final reminder",
+      "enabled": true,
+      "agent": "alfred",
+      "status": null,
+      "auto_disabled": false,
+      "declaration_key": "hermes-migration:37e6a50d809e",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 14 1,4,6,9 *",
+        "tz": "America/Los_Angeles",
+        "staggerMs": 0
+      },
+      "next_run_ms": 1799949600000,
+      "delivery_channel": "telegram",
+      "delivery_account": "default",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    }
+  ],
+  "preexisting_openclaw_jobs": [
+    {
+      "id": "1a2c68ea-6354-4b59-b406-1fbfb8c751de",
+      "name": "heartbeat-product-lead-agentpod",
+      "enabled": true,
+      "agent": "product-lead-agentpod",
+      "status": "ok",
+      "auto_disabled": false,
+      "declaration_key": "heartbeat:product-lead-agentpod",
+      "schedule": {
+        "kind": "every",
+        "everyMs": 1800000,
+        "anchorMs": 200965
+      },
+      "next_run_ms": 1794758718770,
+      "delivery_channel": null,
+      "delivery_account": null,
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "main"
+    },
+    {
+      "id": "37be6fc5-d3fb-4a3f-838c-2788069f27bb",
+      "name": "E2E Prod quota watch",
+      "enabled": true,
+      "agent": "product-lead-vibebrowser",
+      "status": "ok",
+      "auto_disabled": false,
+      "declaration_key": null,
+      "schedule": {
+        "kind": "every",
+        "everyMs": 3600000,
+        "anchorMs": 1794590465753
+      },
+      "next_run_ms": 1794759740611,
+      "delivery_channel": "slack",
+      "delivery_account": "product-lead-vibebrowser",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "52bd1b50-c4cb-426e-8db8-a40bf8d45e46",
+      "name": "vibebrowser/acp consuming lane",
+      "enabled": true,
+      "agent": "product-lead-vibebrowser",
+      "status": "ok",
+      "auto_disabled": false,
+      "declaration_key": null,
+      "schedule": {
+        "kind": "every",
+        "everyMs": 21600000,
+        "anchorMs": 1794598492678
+      },
+      "next_run_ms": 1794771297749,
+      "delivery_channel": "slack",
+      "delivery_account": "product-lead-vibebrowser",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "34213a6c-8398-4a69-8334-791b3222e00e",
+      "name": "Memory Dreaming Promotion",
+      "enabled": true,
+      "agent": null,
+      "status": "ok",
+      "auto_disabled": false,
+      "declaration_key": "memory-core:memory-dreaming-promotion",
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 3 * * *"
+      },
+      "next_run_ms": 1794826800000,
+      "delivery_channel": null,
+      "delivery_account": null,
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "31c07006-1121-4905-8537-c590c91b4bb6",
+      "name": "vibebrowser/marketing",
+      "enabled": true,
+      "agent": "product-lead-vibebrowser",
+      "status": "ok",
+      "auto_disabled": false,
+      "declaration_key": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * 1",
+        "tz": "America/Los_Angeles"
+      },
+      "next_run_ms": 1794848400000,
+      "delivery_channel": "slack",
+      "delivery_account": "product-lead-vibebrowser",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "167ef677-4747-4916-b309-1608ff38d8e9",
+      "name": "vibebrowser/em",
+      "enabled": false,
+      "agent": "product-lead-vibebrowser",
+      "status": "error",
+      "auto_disabled": true,
+      "declaration_key": null,
+      "schedule": {
+        "kind": "every",
+        "everyMs": 6120000,
+        "anchorMs": 1794598471037
+      },
+      "next_run_ms": null,
+      "delivery_channel": "slack",
+      "delivery_account": "product-lead-vibebrowser",
+      "model_override": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "5320ce89-d504-4394-9bdc-e1b5698a7a92",
+      "name": "paperclip pg bloat guard",
+      "enabled": false,
+      "agent": "software-engineer",
+      "status": null,
+      "auto_disabled": false,
+      "declaration_key": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 7 * * *",
+        "tz": "America/Los_Angeles"
+      },
+      "next_run_ms": null,
+      "delivery_channel": "slack",
+      "delivery_account": "software-engineer",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "a248489e-e028-4d7b-b524-217afeee4be7",
+      "name": "VibeBrowser triage (mention-triggered)",
+      "enabled": false,
+      "agent": "product-lead-vibebrowser",
+      "status": "error",
+      "auto_disabled": true,
+      "declaration_key": "triage:vibebrowser:mention",
+      "schedule": {
+        "kind": "every",
+        "everyMs": 3600000,
+        "anchorMs": 1794590470092
+      },
+      "next_run_ms": null,
+      "delivery_channel": "slack",
+      "delivery_account": "product-lead-vibebrowser",
+      "model_override": null,
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "aa69c35f-8c09-45eb-9b76-9ef37d41cca1",
+      "name": "vibebrowser/support",
+      "enabled": false,
+      "agent": "product-lead-vibebrowser",
+      "status": "error",
+      "auto_disabled": true,
+      "declaration_key": null,
+      "schedule": {
+        "kind": "every",
+        "everyMs": 900000,
+        "anchorMs": 1794598484932
+      },
+      "next_run_ms": null,
+      "delivery_channel": "slack",
+      "delivery_account": "product-lead-vibebrowser",
+      "model_override": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    },
+    {
+      "id": "ab6d5c14-2050-4019-bb94-146847eaeaac",
+      "name": "vibebrowser/devops",
+      "enabled": false,
+      "agent": "product-lead-vibebrowser",
+      "status": "error",
+      "auto_disabled": true,
+      "declaration_key": null,
+      "schedule": {
+        "kind": "every",
+        "everyMs": 1200000,
+        "anchorMs": 1794598456034
+      },
+      "next_run_ms": null,
+      "delivery_channel": "slack",
+      "delivery_account": "product-lead-vibebrowser",
+      "model_override": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+      "fallback_overrides": null,
+      "thinking_override": null,
+      "session_target": "isolated"
+    }
+  ],
+  "active_work_handoffs": [
+    {
+      "task_id": "t_23515464",
+      "parent_task_id": "t_3d5d45f8",
+      "parent_status": "done",
+      "agent": "software-engineer",
+      "status": "blocked",
+      "step": "ci-recovery",
+      "worker": "absent",
+      "related_pr": 2495,
+      "handoff_path": "/home/engineer/.local/state/hermes-migration/stream-c-20261115T151112Z/HANDOFF.txt",
+      "agent_pointer": "/home/engineer/.openclaw/workspaces/software-engineer/MEMORY.md",
+      "preserved": [
+        "task checkpoint",
+        "kanban snapshot",
+        "worker log",
+        "workspace with independent Git directory",
+        "verified HEAD bundle",
+        "working and index diffs"
+      ],
+      "resumption": "Check current ownership, GitHub state, blocker and Git LFS instructions before resuming; do not auto-complete."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-11-15T16:51:52.923Z",
+  "messages_sent": 0,
+  "pairs": [
+    {
+      "account_id": "corporate-lawyer",
+      "bot_id": "B0BNMNUQ11P",
+      "bot_user_id": "U0BNKQD1JP4",
+      "channel_id": "D0BNGB1SSG5",
+      "nonce": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+      "read_more_available": false,
+      "reply": {
+        "bot_id": "B0BNMNUQ11P",
+        "text": "migration-slack-20261115T154905Z-b40549-corporate-lawyer",
+        "thread_ts": "1794757753.526029",
+        "ts": "1794757767.082339",
+        "user": "U0BNKQD1JP4"
+      },
+      "reply_ts": "1794757767.082339",
+      "request": {
+        "channel_id": "D0BNGB1SSG5",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-corporate-lawyer. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757753.526029",
+        "user": "U0ABQ4MC1NC"
+      },
+      "request_ts": "1794757753.526029",
+      "verified_exact_pair": true
+    },
+    {
+      "account_id": "marketing-manager",
+      "bot_id": "B0AKZ78N75F",
+      "bot_user_id": "U0AK4RYDHJT",
+      "channel_id": "D0ALEHQ92Q0",
+      "nonce": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+      "read_more_available": false,
+      "reply": {
+        "bot_id": "B0AKZ78N75F",
+        "text": "migration-slack-20261115T154905Z-b40549-marketing-manager",
+        "thread_ts": "1794757753.226869",
+        "ts": "1794757762.621419",
+        "user": "U0AK4RYDHJT"
+      },
+      "reply_ts": "1794757762.621419",
+      "request": {
+        "channel_id": "D0ALEHQ92Q0",
+        "text": "Connectivity check only. Reply exactly with migration-slack-20261115T154905Z-b40549-marketing-manager. Do not use tools, schedule work, change files, or contact anyone.",
+        "ts": "1794757753.226869",
+        "user": "U0ABQ4MC1NC"
+      },
+      "request_ts": "1794757753.226869",
+      "verified_exact_pair": true
+    }
+  ],
+  "state": "complete"
+}

@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-11-15T16:57:04.307Z",
+  "fresh_nonce_history_matches": [
+    {
+      "text": "Connectivity check only. Reply exactly with migration-slack-20261115T165111Z-5d446a-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+      "ts": "1794761479.562169",
+      "user": "U0ABQ4MC1NC"
+    }
+  ],
+  "history_has_more": false,
+  "messages_sent": 0,
+  "request": {
+    "channel_id": "D0C8FQUH8CA",
+    "text": "Connectivity check only. Reply exactly with migration-slack-20261115T165111Z-5d446a-product-lead-agentpod. Do not use tools, schedule work, change files, or contact anyone.",
+    "ts": "1794761479.562169",
+    "user": "U0ABQ4MC1NC"
+  },
+  "state": "complete",
+  "thread_bot_replies": [],
+  "thread_has_more": false,
+  "thread_message_count": 1
+}

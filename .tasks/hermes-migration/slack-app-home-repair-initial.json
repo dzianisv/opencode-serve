@@ -1,0 +1,36 @@
+{
+  "configuration_token_ready": true,
+  "repair_authorized": true,
+  "token_refresh_metadata": null,
+  "backup_directory": "/Users/engineer/.local/state/slack-migration-manifests/20261115T154545Z",
+  "apps": [
+    {
+      "account_id": "corporate-lawyer",
+      "app_id": "A0BNGAWG5PF",
+      "export_ok": true,
+      "before_manifest_sha256": "df489c278f7ec1aebaa7a78dd5783df9e4efd8f465cd7488ce2fec4f01664e19",
+      "before_app_home": null,
+      "bot_events": [
+        "app_mention",
+        "message.channels",
+        "message.groups",
+        "message.im",
+        "message.mpim"
+      ],
+      "socket_mode_enabled": true,
+      "backup_file": "/Users/engineer/.local/state/slack-migration-manifests/20261115T154545Z/A0BNGAWG5PF-before.json",
+      "validate_ok": true,
+      "update_ok": true,
+      "update_error": null,
+      "permissions_updated": false,
+      "readback_ok": true,
+      "after_app_home": {
+        "home_tab_enabled": false,
+        "messages_tab_enabled": true,
+        "messages_tab_read_only_enabled": false
+      },
+      "after_manifest_sha256": "f0b9d6089ff1a3b77c64c91e0141c3ac20bd22cf79ae4df26a4c8156a77de9db",
+      "all_other_fields_preserved": false
+    }
+  ]
+}

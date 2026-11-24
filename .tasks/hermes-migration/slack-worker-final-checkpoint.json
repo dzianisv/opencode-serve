@@ -1,0 +1,94 @@
+{
+  "saved_at": "2026-11-15T17:57:19.724253+00:00",
+  "worker_status": "FINISHED_WITH_UNVERIFIED_SLACK_DELIVERY",
+  "checkpoint_scope": "Local evidence only; no new browser or remote runtime reads or mutations after the stop order.",
+  "retained_proof": {
+    "baseline_dm_pairs_verified": 6,
+    "channel_mentions_verified": 6,
+    "source": "slack-completion.json",
+    "final_post_cutover_proof": false
+  },
+  "pending_delivery": {
+    "account_id": "product-lead-agentpod",
+    "workspace_id": "T0AAEBU7831",
+    "real_user_id": "U0ABQ4MC1NC",
+    "dm_id": "D0C8FQUH8CA",
+    "accepted_request_ts": "1794763091.240819",
+    "client_msg_id": "68faacde-203c-4e53-adc9-e92f4c7196d9",
+    "nonce": "migration-slack-20261115T171801Z-97b86b-product-lead-agentpod",
+    "expected_bot_user_id": "U0C9ABK06JC",
+    "expected_bot_id": "B0C8KLKUSH2",
+    "app_id": "A0C89NW13GT",
+    "slack_reply_ts": null,
+    "last_slack_read_at": "2026-11-15T17:44:56.097Z",
+    "status": "NATIVE_COMPLETED_BUT_SLACK_DELIVERY_NOT_OBSERVED",
+    "resend_attempted": false,
+    "source": "slack-doc-after-reconnect-last-state.json"
+  },
+  "native_provenance": {
+    "session_id": "ea62cace-e40a-4397-bab6-0cb107b76e0f",
+    "session_key": "agent:product-lead-agentpod:main",
+    "run_id": "654c13c3-f720-4db5-965f-7d15aabe4ffc",
+    "user_event_id": "3e9803cb-ad91-4f22-914f-8d4ba3212ad7",
+    "user_event_origin_kind": "channel-user:v1",
+    "assistant_event_id": "f0c01a13-7297-4e08-8431-4d590e49ee95",
+    "assistant_exact_nonce": true,
+    "assistant_text_sha256": "ea078fffcb47a026441ccc728b8191216f33a9933eff3732dc93a141edacf178",
+    "provider": "openai",
+    "model": "gpt-6.1-sol",
+    "stop_reason": "stop",
+    "transcript_source": "slack-doc-routing-native-correlation.json",
+    "audit_source": "Historical read-only native audit query in this worker's conversation; not re-queried after the stop order.",
+    "audit_events": [
+      {
+        "event_id": "ed119634-8cde-4cf4-88a2-0d9a6c3e5597",
+        "occurred_at_ms": 1794763162297,
+        "action": "agent.run.started",
+        "status": "started"
+      },
+      {
+        "event_id": "8ab5ccd0-69ae-43bb-900d-bf660ce2813a",
+        "occurred_at_ms": 1794763168468,
+        "action": "agent.run.finished",
+        "status": "succeeded"
+      }
+    ],
+    "native_success_proves_slack_delivery": false
+  },
+  "other_doc_requests_not_to_resend": [
+    {
+      "accepted_request_ts": "1794761479.562169",
+      "nonce": "migration-slack-20261115T165111Z-5d446a-product-lead-agentpod",
+      "disposition": "Historical accepted request without observed ingress/reply; retained without resend."
+    },
+    {
+      "accepted_request_ts": "1794762649.735769",
+      "reply_ts": "1794762769.050319",
+      "nonce": "migration-slack-20261115T171041Z-343255-product-lead-agentpod",
+      "disposition": "Verified baseline pair; reused without resend."
+    },
+    {
+      "accepted_request_ts": null,
+      "nonce": "migration-slack-20261115T154905Z-b40549-product-lead-agentpod",
+      "disposition": "Earlier uncertain send reconciled as absent; never resent."
+    }
+  ],
+  "stop_order": {
+    "new_channel_stop_start_allowed": false,
+    "new_app_changes_allowed": false,
+    "new_nonces_or_browser_sends_allowed": false,
+    "future_send_authorization": "Parent authorization only, after its coordinated restart and confirmation that the old path is absent.",
+    "restart_owner": "parent",
+    "pending_id_reconciliation_owner": "parent; read-only",
+    "new_workers_spawned": 0,
+    "browser_sends_after_stop": 0,
+    "runtime_calls_after_stop": 0,
+    "hermes_access_after_stop": false,
+    "waiting_for_outbound": false
+  },
+  "parent_reported_context_not_reverified": {
+    "fallback_patch": "Hash-guarded patch staged, not live; parent owns one coordinated gateway restart.",
+    "cron": "Paused.",
+    "archive_writer": "Identified by parent as an OpenClaw spawn-broker descendant; investigation remains with parent."
+  }
+}

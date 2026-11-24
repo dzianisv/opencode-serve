@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "dev": 2049,
+    "ino": 2774,
+    "size": 6657371905,
+    "mtime_ns": 1794770206479656870
+  },
+  "sha256": "9b180bc5537edacf90c533d44067298d1c6f926e5bab342b21c25fcf78b1474f",
+  "ciphertext_prefix_sha256": "c2b98ab089754e39c7da55042f47f4fb8524161e426a37ae0ab37b09852ac276",
+  "after_manifest": "/var/backups/hermes/dev-1/run-tr7gmndn/after.jsonl",
+  "archive_private_mode": "0o600",
+  "verified_at": "2026-11-16T16:27:05.871008+00:00",
+  "archive_host": "root@169.58.222.249",
+  "archive_path": "/var/backups/hermes/dev-1/hermes-20261115.tar.bz2.age",
+  "entries": 456662,
+  "regular_data_bytes": 21629594013,
+  "remote_full_content_authentication_verified": true,
+  "permanent_laptop_key_prefix_verified": true,
+  "permanent_laptop_key_full_archive_decrypt_performed": false,
+  "compressed_plaintext_prefix_bytes": 1048576,
+  "compressed_plaintext_prefix_sha256": "b8ae2ac8c54315b332dd059e267048eb8606b8ae7793899611c2244da4c3e4d4",
+  "truncated_age_exit": 1
+}

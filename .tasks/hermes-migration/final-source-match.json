@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-11-16T18:04:49.119565+00:00",
+  "source_entries": 456667,
+  "all_metadata_records_equal": true,
+  "canonical_metadata_sha256": "e3ad0156d8a44a6ab353b38f419e089741954ef2e2fb5643a619ab6c574a5911",
+  "archive_sha256": "9b180bc5537edacf90c533d44067298d1c6f926e5bab342b21c25fcf78b1474f",
+  "file_content_rehashed_in_this_check": false,
+  "board_delta_sha256": "e974063785931fd08f3acc2d7359cf91099aa53d12382d9e2e6b7d4fc737328d",
+  "method": "Every source metadata record matched the authenticated full snapshot, or its explicitly verified board delta replacement; full content was authenticated by the archive verifier."
+}

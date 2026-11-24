@@ -1,0 +1,195 @@
+{
+  "configuration_token_ready": true,
+  "repair_authorized": true,
+  "token_refresh_metadata": null,
+  "backup_directory": "/Users/engineer/.local/state/slack-migration-manifests/20261115T154639Z",
+  "apps": [
+    {
+      "account_id": "corporate-lawyer",
+      "app_id": "A0BNGAWG5PF",
+      "export_ok": true,
+      "before_manifest_sha256": "f0b9d6089ff1a3b77c64c91e0141c3ac20bd22cf79ae4df26a4c8156a77de9db",
+      "before_app_home": {
+        "home_tab_enabled": false,
+        "messages_tab_enabled": true,
+        "messages_tab_read_only_enabled": false
+      },
+      "bot_events": [
+        "app_mention",
+        "message.channels",
+        "message.groups",
+        "message.im",
+        "message.mpim"
+      ],
+      "socket_mode_enabled": true,
+      "backup_file": "/Users/engineer/.local/state/slack-migration-manifests/20261115T154639Z/A0BNGAWG5PF-before.json",
+      "update_skipped_already_correct": true,
+      "readback_ok": true,
+      "after_app_home": {
+        "home_tab_enabled": false,
+        "messages_tab_enabled": true,
+        "messages_tab_read_only_enabled": false
+      },
+      "after_manifest_sha256": "f0b9d6089ff1a3b77c64c91e0141c3ac20bd22cf79ae4df26a4c8156a77de9db",
+      "all_other_fields_semantically_preserved": true,
+      "oauth_config_exactly_preserved": true,
+      "event_subscriptions_exactly_preserved": true,
+      "home_tab_disabled_default_materialized": false
+    },
+    {
+      "account_id": "marketing-manager",
+      "app_id": "A0AK4QBCH39",
+      "export_ok": true,
+      "before_manifest_sha256": "11ec87ce6976747277a67a47440ce818d9396a14910601ea1fc7f17a1cec3ea3",
+      "before_app_home": null,
+      "bot_events": [
+        "app_mention",
+        "message.channels",
+        "message.groups",
+        "message.im",
+        "message.mpim"
+      ],
+      "socket_mode_enabled": true,
+      "backup_file": "/Users/engineer/.local/state/slack-migration-manifests/20261115T154639Z/A0AK4QBCH39-before.json",
+      "validate_ok": true,
+      "update_ok": true,
+      "update_error": null,
+      "permissions_updated": false,
+      "readback_ok": true,
+      "after_app_home": {
+        "home_tab_enabled": false,
+        "messages_tab_enabled": true,
+        "messages_tab_read_only_enabled": false
+      },
+      "after_manifest_sha256": "242fa326ff0cfedba2fea2fecd5436852e45921201154a1c21a2ff6b90cdbf35",
+      "all_other_fields_semantically_preserved": true,
+      "oauth_config_exactly_preserved": true,
+      "event_subscriptions_exactly_preserved": true,
+      "home_tab_disabled_default_materialized": true
+    },
+    {
+      "account_id": "product-lead-agentpod",
+      "app_id": "A0C89NW13GT",
+      "export_ok": true,
+      "before_manifest_sha256": "06057ee5b8382528ca4cd4e0e9e429b307646b4076953e80a003c8b647708a63",
+      "before_app_home": null,
+      "bot_events": [
+        "app_mention",
+        "message.channels",
+        "message.groups",
+        "message.im",
+        "message.mpim"
+      ],
+      "socket_mode_enabled": true,
+      "backup_file": "/Users/engineer/.local/state/slack-migration-manifests/20261115T154639Z/A0C89NW13GT-before.json",
+      "validate_ok": true,
+      "update_ok": true,
+      "update_error": null,
+      "permissions_updated": false,
+      "readback_ok": true,
+      "after_app_home": {
+        "home_tab_enabled": false,
+        "messages_tab_enabled": true,
+        "messages_tab_read_only_enabled": false
+      },
+      "after_manifest_sha256": "74aa387a177c46d0d14c2a9f8ae32be54162edb7c50d8fe7f659a3efac7b40d1",
+      "all_other_fields_semantically_preserved": true,
+      "oauth_config_exactly_preserved": true,
+      "event_subscriptions_exactly_preserved": true,
+      "home_tab_disabled_default_materialized": true
+    },
+    {
+      "account_id": "product-lead-vibebrowser",
+      "app_id": "A0ALEFSSFHN",
+      "export_ok": true,
+      "before_manifest_sha256": "c49ed07e8558567171b231d59466a8c6b2b373d86d1816d740b2359d1c02dd22",
+      "before_app_home": null,
+      "bot_events": [
+        "app_mention",
+        "message.channels",
+        "message.groups",
+        "message.im",
+        "message.mpim"
+      ],
+      "socket_mode_enabled": true,
+      "backup_file": "/Users/engineer/.local/state/slack-migration-manifests/20261115T154639Z/A0ALEFSSFHN-before.json",
+      "validate_ok": true,
+      "update_ok": true,
+      "update_error": null,
+      "permissions_updated": false,
+      "readback_ok": true,
+      "after_app_home": {
+        "home_tab_enabled": false,
+        "messages_tab_enabled": true,
+        "messages_tab_read_only_enabled": false
+      },
+      "after_manifest_sha256": "70b8269ce37caf55c6ce2ff06babc773b33b1ebe3f124dc4664ddeea1a7cec53",
+      "all_other_fields_semantically_preserved": true,
+      "oauth_config_exactly_preserved": true,
+      "event_subscriptions_exactly_preserved": true,
+      "home_tab_disabled_default_materialized": true
+    },
+    {
+      "account_id": "software-engineer",
+      "app_id": "A0AKPQJGM44",
+      "export_ok": true,
+      "before_manifest_sha256": "78ed34337e7522d2ee4678b4efee74b80bcda9e7c9a6bd4f726183f7456fc4d6",
+      "before_app_home": null,
+      "bot_events": [
+        "app_mention",
+        "message.channels",
+        "message.groups",
+        "message.im",
+        "message.mpim"
+      ],
+      "socket_mode_enabled": true,
+      "backup_file": "/Users/engineer/.local/state/slack-migration-manifests/20261115T154639Z/A0AKPQJGM44-before.json",
+      "validate_ok": true,
+      "update_ok": true,
+      "update_error": null,
+      "permissions_updated": false,
+      "readback_ok": true,
+      "after_app_home": {
+        "home_tab_enabled": false,
+        "messages_tab_enabled": true,
+        "messages_tab_read_only_enabled": false
+      },
+      "after_manifest_sha256": "2e9da3dfce202e1da20818866f7aca13568c65c044242b8663f75af18c2a9f81",
+      "all_other_fields_semantically_preserved": true,
+      "oauth_config_exactly_preserved": true,
+      "event_subscriptions_exactly_preserved": true,
+      "home_tab_disabled_default_materialized": true
+    },
+    {
+      "account_id": "support-engineer",
+      "app_id": "A0ALEFNDLNL",
+      "export_ok": true,
+      "before_manifest_sha256": "1b3c55d8ac183b1c56c97a1cdef22e7a18fd834b4a9120559010bf790c025ee2",
+      "before_app_home": null,
+      "bot_events": [
+        "app_mention",
+        "message.channels",
+        "message.groups",
+        "message.im",
+        "message.mpim"
+      ],
+      "socket_mode_enabled": true,
+      "backup_file": "/Users/engineer/.local/state/slack-migration-manifests/20261115T154639Z/A0ALEFNDLNL-before.json",
+      "validate_ok": true,
+      "update_ok": true,
+      "update_error": null,
+      "permissions_updated": false,
+      "readback_ok": true,
+      "after_app_home": {
+        "home_tab_enabled": false,
+        "messages_tab_enabled": true,
+        "messages_tab_read_only_enabled": false
+      },
+      "after_manifest_sha256": "fb4414ac0bc7c167ba666bc4eeaefcded2473faf5bfdaf0fe445fccc0f44c095",
+      "all_other_fields_semantically_preserved": true,
+      "oauth_config_exactly_preserved": true,
+      "event_subscriptions_exactly_preserved": true,
+      "home_tab_disabled_default_materialized": true
+    }
+  ]
+}
